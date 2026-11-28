@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T12:33:04Z",
+ "updated": "2026-11-28T12:37:51Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
+   "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
    "okx_trader": "ok",
-   "pm_trader": "stale"
+   "pm_trader": "ok"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-11-28T12:22:04Z",
-  "age_s": 661.0
+  "age_s": 948.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-11-28T12:33:04Z",
-  "age_s": 1.0
+  "age_s": 288.0
  },
  "scalp": {
   "done": 2682,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-11-28T12:07:26Z",
-  "age_s": 1539.0,
+  "age_s": 1826.0,
   "paper": {
    "equity": 742.06,
    "pnl_pct": -25.79,
@@ -258,8 +258,8 @@
   "open": 0,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 59241.0,
-    "atr": 146.34285714285735,
+    "price": 59245.1,
+    "atr": 145.9857142857145,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -270,8 +270,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1649.8,
-    "atr": 4.969285714285742,
+    "price": 1648.95,
+    "atr": 4.8657142857143105,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -282,14 +282,14 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 70.92,
-    "atr": 0.22571428571428548,
+    "price": 70.87,
+    "atr": 0.2278571428571437,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
-     "sma_revert": 0
+     "sma_revert": -1
     },
     "err": null
    }
@@ -297,8 +297,8 @@
   "paper_positions": {},
   "live_positions": {},
   "errors": null,
-  "updated": "2026-11-28T12:24:12Z",
-  "age_s": 533.0
+  "updated": "2026-11-28T12:37:32Z",
+  "age_s": 20.0
  },
  "clob": {
   "mode": "off",
@@ -306,7 +306,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-11-28T11:35:43Z",
-  "age_s": 3442.0
+  "updated": "2026-11-28T12:37:49Z",
+  "age_s": 3.0
  }
 }
