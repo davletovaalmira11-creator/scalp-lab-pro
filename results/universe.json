@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28T20:15:34Z",
+ "updated": "2026-11-28T20:17:13Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "ok"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-11-28T19:29:02Z",
-  "age_s": 2793.0
+  "age_s": 2891.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-11-28T19:58:45Z",
-  "age_s": 1010.0
+  "age_s": 1108.0
  },
  "scalp": {
   "done": 2682,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-11-28T19:39:01Z",
-  "age_s": 2194.0,
+  "age_s": 2292.0,
   "paper": {
    "equity": 753.43,
    "pnl_pct": -24.66,
@@ -220,8 +220,8 @@
   "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 59331.0,
-    "atr": 129.43571428571366,
+    "price": 59318.9,
+    "atr": 106.84285714285632,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -232,11 +232,11 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1645.97,
-    "atr": 4.345000000000043,
+    "price": 1645.93,
+    "atr": 3.553571428571445,
     "sig": {
      "ema_cross": 0,
-     "momentum": -1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -244,11 +244,11 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 70.42,
-    "atr": 0.2078571428571426,
+    "price": 70.51,
+    "atr": 0.1821428571428559,
     "sig": {
      "ema_cross": 0,
-     "momentum": -1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -300,8 +300,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-11-28T19:24:31Z",
-  "age_s": 3064.0
+  "updated": "2026-11-28T20:17:13Z",
+  "age_s": 0.0
  },
  "clob": {
   "mode": "off",
@@ -310,6 +310,6 @@
   "order": null,
   "error": null,
   "updated": "2026-11-28T20:15:34Z",
-  "age_s": 1.0
+  "age_s": 99.0
  }
 }
