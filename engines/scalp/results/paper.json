@@ -11,8 +11,20 @@
    "opened": "2026-11-28 13:40:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.73,
-   "last_ts": "2026-11-28 16:25:00",
-   "last_px": 0.6581
+   "last_ts": "2026-11-28 17:25:00",
+   "last_px": 0.6577
+  },
+  "bb_maker-NEARUSDT-1m": {
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "1m",
+   "signal": 1.0,
+   "entry": 2.933,
+   "opened": "2026-11-28 17:22:00",
+   "fee_mode": "maker",
+   "oos_sharpe": 2.35,
+   "last_ts": "2026-11-28 17:29:00",
+   "last_px": 2.935
   }
  },
  "closed": [
@@ -4217,15 +4229,15 @@
    "reason": "signal flip"
   }
  ],
- "updated": "2026-11-28T16:32:52Z",
- "runs": 391,
+ "updated": "2026-11-28T17:31:04Z",
+ "runs": 392,
  "seen": {
-  "bb_maker-NEARUSDT-1m": "2026-11-28 16:31:00",
-  "streak_bb-SUIUSDT-5m": "2026-11-28 16:25:00",
-  "wick_vol-OPUSDT-15m": "2026-11-28 16:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-11-28 16:25:00",
-  "wick_vol-AVAXUSDT-15m": "2026-11-28 16:15:00",
-  "funding_revert-ARBUSDT-1m": "2026-11-28 16:31:00"
+  "bb_maker-NEARUSDT-1m": "2026-11-28 17:29:00",
+  "streak_bb-SUIUSDT-5m": "2026-11-28 17:25:00",
+  "wick_vol-OPUSDT-15m": "2026-11-28 17:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-11-28 17:25:00",
+  "wick_vol-AVAXUSDT-15m": "2026-11-28 17:15:00",
+  "funding_revert-ARBUSDT-1m": "2026-11-28 17:29:00"
  },
  "tops": [
   {
@@ -4256,9 +4268,9 @@
    "fee_mode": "maker",
    "oos_sharpe": 2.35,
    "score": 2.17,
-   "signal": 0.0,
-   "sig_last": "2026-11-28 14:28:00",
-   "sig_pct": 43.9
+   "signal": 1.0,
+   "sig_last": "2026-11-28 17:29:00",
+   "sig_pct": 44.18
   },
   {
    "key": "streak_bb-SUIUSDT-5m",
@@ -4274,8 +4286,8 @@
    "oos_sharpe": 1.73,
    "score": 1.73,
    "signal": 1.0,
-   "sig_last": "2026-11-28 16:25:00",
-   "sig_pct": 91.32
+   "sig_last": "2026-11-28 17:25:00",
+   "sig_pct": 91.91
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -4334,14 +4346,14 @@
   "winrate": 57.7,
   "equity": 750.73,
   "pnl_pct": -24.93,
-  "open": 1
+  "open": 2
  },
  "filter_stats": {
   "total": 1860,
   "low_trades": 348,
   "low_folds": 0,
-  "low_pf": 1426,
-  "low_t": 80,
+  "low_pf": 1427,
+  "low_t": 79,
   "no_params": 0,
   "admitted": 6
  },
