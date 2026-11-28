@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-11-28T20:52:50Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 5,
+   "err": null
+  },
+  {
    "ts": "2026-11-28T20:51:47Z",
    "best": {},
    "portfolio": [],
@@ -724,30 +731,9 @@
    ],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-11-27T15:06:03Z",
-   "best": {
-    "ema_fast": 5,
-    "ema_slow": 13,
-    "sl_atr": 1.5,
-    "tp_atr": 3.0,
-    "is_ret": 3.55,
-    "oos_ret": 2.99,
-    "trades": 23,
-    "active_strategies": [
-     "donchian_break"
-    ],
-    "updated": "2026-11-27T15:06:02Z"
-   },
-   "portfolio": [
-    "donchian_break"
-   ],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-11-28T20:51:47Z",
+ "updated": "2026-11-28T20:52:50Z",
  "best_okx": null,
  "strategy_stats": [
   {
@@ -776,24 +762,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": -0.133,
+   "okx_mom_pct": -0.122,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-11-28T20:51:47Z"
+   "ts": "2026-11-28T20:52:50Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 0.026,
+   "okx_mom_pct": 0.019,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-11-28T20:51:47Z"
+   "ts": "2026-11-28T20:52:50Z"
   },
   {
    "coin": "SOL",
    "okx_mom_pct": 0.285,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-11-28T20:51:47Z"
+   "ts": "2026-11-28T20:52:50Z"
   }
  ],
  "golden": [
