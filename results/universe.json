@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T20:53:36Z",
+ "updated": "2026-11-29T20:54:30Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "ok"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-11-29T20:23:34Z",
-  "age_s": 1802.0
+  "age_s": 1856.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-11-29T20:00:06Z",
-  "age_s": 3210.0
+  "age_s": 3264.0
  },
  "scalp": {
   "done": 2682,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-11-29T20:35:32Z",
-  "age_s": 1084.0,
+  "age_s": 1138.0,
   "paper": {
    "equity": 781.99,
    "pnl_pct": -21.8,
@@ -239,11 +239,11 @@
   "open": 2,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 60289.2,
-    "atr": 246.26428571428445,
+    "price": 60221.9,
+    "atr": 217.91428571428438,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": -1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -251,11 +251,11 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1664.6,
-    "atr": 6.4600000000000035,
+    "price": 1664.58,
+    "atr": 5.777857142857134,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": -1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -263,11 +263,11 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 72.03,
-    "atr": 0.3135714285714296,
+    "price": 71.92,
+    "atr": 0.28714285714285886,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": -1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -299,8 +299,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-11-29T20:25:12Z",
-  "age_s": 1704.0
+  "updated": "2026-11-29T20:54:15Z",
+  "age_s": 15.0
  },
  "clob": {
   "mode": "off",
@@ -308,7 +308,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-11-29T20:31:20Z",
-  "age_s": 1336.0
+  "updated": "2026-11-29T20:54:28Z",
+  "age_s": 2.0
  }
 }
