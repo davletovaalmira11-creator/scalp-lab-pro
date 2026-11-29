@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T11:25:42Z",
+ "updated": "2026-11-29T11:33:28Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "stale",
+   "pm_worker": "ok",
    "pm_lab": "ok",
    "scalp_worker": "ok",
    "okx_trader": "stale",
@@ -11,8 +11,8 @@
   }
  },
  "pm": {
-  "equity": 4438.0,
-  "pnl_pct": 343.8,
+  "equity": 4439.42,
+  "pnl_pct": 343.94,
   "trades": 125,
   "winrate": 51.2,
   "open": 1,
@@ -24,8 +24,8 @@
    "brier": 0.2138,
    "acc": 51.2
   },
-  "updated": "2026-11-29T10:38:12Z",
-  "age_s": 2850.0
+  "updated": "2026-11-29T11:33:28Z",
+  "age_s": 0.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-11-29T10:36:57Z",
-  "age_s": 2925.0
+  "age_s": 3391.0
  },
  "scalp": {
   "done": 2682,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-11-29T11:12:08Z",
-  "age_s": 814.0,
+  "age_s": 1280.0,
   "paper": {
    "equity": 754.74,
    "pnl_pct": -24.53,
@@ -309,7 +309,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-11-29T10:40:35Z",
-  "age_s": 2707.0
+  "age_s": 3173.0
  },
  "clob": {
   "mode": "off",
@@ -318,6 +318,6 @@
   "order": null,
   "error": null,
   "updated": "2026-11-29T11:25:42Z",
-  "age_s": 0.0
+  "age_s": 466.0
  }
 }
