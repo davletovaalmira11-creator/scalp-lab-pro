@@ -11,8 +11,20 @@
    "opened": "2026-11-28 22:00:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.82,
-   "last_ts": "2026-11-29 01:30:00",
-   "last_px": 0.0665
+   "last_ts": "2026-11-29 02:45:00",
+   "last_px": 0.0669
+  },
+  "bb_maker-NEARUSDT-1m": {
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "1m",
+   "signal": 1.0,
+   "entry": 2.936,
+   "opened": "2026-11-29 02:37:00",
+   "fee_mode": "maker",
+   "oos_sharpe": 2.35,
+   "last_ts": "2026-11-29 03:11:00",
+   "last_px": 2.944
   }
  },
  "closed": [
@@ -4217,15 +4229,15 @@
    "reason": "flat signal"
   }
  ],
- "updated": "2026-11-29T01:59:10Z",
- "runs": 399,
+ "updated": "2026-11-29T03:12:49Z",
+ "runs": 400,
  "seen": {
-  "bb_maker-NEARUSDT-1m": "2026-11-29 01:58:00",
-  "streak_bb-SUIUSDT-5m": "2026-11-29 01:50:00",
-  "wick_vol-OPUSDT-15m": "2026-11-29 01:30:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-11-29 01:50:00",
-  "wick_vol-AVAXUSDT-15m": "2026-11-29 01:30:00",
-  "funding_revert-SUIUSDT-1m": "2026-11-29 01:57:00"
+  "bb_maker-NEARUSDT-1m": "2026-11-29 03:11:00",
+  "streak_bb-SUIUSDT-5m": "2026-11-29 03:05:00",
+  "wick_vol-OPUSDT-15m": "2026-11-29 02:45:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-11-29 03:05:00",
+  "wick_vol-AVAXUSDT-15m": "2026-11-29 02:45:00",
+  "funding_revert-SUIUSDT-1m": "2026-11-29 03:11:00"
  },
  "tops": [
   {
@@ -4256,9 +4268,9 @@
    "fee_mode": "maker",
    "oos_sharpe": 2.35,
    "score": 2.17,
-   "signal": 0.0,
-   "sig_last": "2026-11-29 01:16:00",
-   "sig_pct": 45.22
+   "signal": 1.0,
+   "sig_last": "2026-11-29 03:11:00",
+   "sig_pct": 46.44
   },
   {
    "key": "streak_bb-SUIUSDT-5m",
@@ -4271,8 +4283,8 @@
     "n_streak": 3
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.73,
-   "score": 1.73,
+   "oos_sharpe": 1.84,
+   "score": 1.84,
    "signal": 0.0,
    "sig_last": "2026-11-29 01:40:00",
    "sig_pct": 90.67
@@ -4287,8 +4299,8 @@
     "vz": 6.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.95,
-   "score": 1.54,
+   "oos_sharpe": 1.93,
+   "score": 1.41,
    "signal": 0.0,
    "sig_last": "2026-11-28 01:00:00",
    "sig_pct": 42.03
@@ -4307,8 +4319,8 @@
    "oos_sharpe": 1.82,
    "score": 1.18,
    "signal": -1.0,
-   "sig_last": "2026-11-29 01:30:00",
-   "sig_pct": 12.34
+   "sig_last": "2026-11-29 02:45:00",
+   "sig_pct": 12.77
   },
   {
    "key": "wick_vol-AVAXUSDT-15m",
@@ -4334,7 +4346,7 @@
   "winrate": 57.7,
   "equity": 750.87,
   "pnl_pct": -24.91,
-  "open": 1
+  "open": 2
  },
  "filter_stats": {
   "total": 1860,
