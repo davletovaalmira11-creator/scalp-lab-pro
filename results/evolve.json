@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-11-29T00:30:06Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 5,
+   "err": null
+  },
+  {
    "ts": "2026-11-28T23:47:20Z",
    "best": {},
    "portfolio": [],
@@ -632,45 +639,29 @@
    ],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-11-27T19:00:07Z",
-   "best": {
-    "ema_fast": 5,
-    "ema_slow": 13,
-    "sl_atr": 1.5,
-    "tp_atr": 3.0,
-    "is_ret": 8.23,
-    "oos_ret": 5.41,
-    "trades": 21,
-    "active_strategies": [
-     "ema_cross",
-     "donchian_break"
-    ],
-    "updated": "2026-11-27T19:00:07Z"
-   },
-   "portfolio": [
-    "ema_cross",
-    "donchian_break"
-   ],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-11-28T23:47:20Z",
+ "updated": "2026-11-29T00:30:06Z",
  "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "ema_cross",
-   "is_ret": -4.1,
-   "oos_ret": -0.75,
-   "trades": 21,
+   "is_ret": -3.67,
+   "oos_ret": -1.27,
+   "trades": 23,
+   "portfolio": false
+  },
+  {
+   "strategy": "momentum",
+   "is_ret": -10.57,
+   "oos_ret": -0.46,
+   "trades": 36,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": 1.46,
-   "oos_ret": -5.56,
+   "is_ret": 0.72,
+   "oos_ret": -3.18,
    "trades": 30,
    "portfolio": false
   },
@@ -693,24 +684,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 0.072,
+   "okx_mom_pct": 0.04,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-11-28T23:47:20Z"
+   "ts": "2026-11-29T00:30:06Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 0.024,
+   "okx_mom_pct": 0.114,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-11-28T23:47:20Z"
+   "ts": "2026-11-29T00:30:06Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 0.071,
+   "okx_mom_pct": 0.057,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-11-28T23:47:20Z"
+   "ts": "2026-11-29T00:30:06Z"
   }
  ],
  "golden": [
@@ -726,18 +717,18 @@
   },
   {
    "src": "walk-forward bt",
+   "name": "bb_maker NEARUSDT 1m",
+   "note": "OOS PF 1.018, Sharpe 3.004"
+  },
+  {
+   "src": "walk-forward bt",
+   "name": "funding_revert SUIUSDT 1m",
+   "note": "OOS PF 1.034, Sharpe 2.774"
+  },
+  {
+   "src": "walk-forward bt",
    "name": "funding_revert ARBUSDT 1m",
    "note": "OOS PF 1.033, Sharpe 2.532"
-  },
-  {
-   "src": "walk-forward bt",
-   "name": "bb_maker NEARUSDT 1m",
-   "note": "OOS PF 1.014, Sharpe 2.352"
-  },
-  {
-   "src": "walk-forward bt",
-   "name": "vol_burst_revert ARBUSDT 5m",
-   "note": "OOS PF 1.028, Sharpe 1.844"
   }
  ],
  "error": null
