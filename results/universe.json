@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30T19:26:38Z",
+ "updated": "2026-11-30T19:54:06Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "ok",
-   "pm_trader": "ok"
+   "okx_trader": "stale",
+   "pm_trader": "stale"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-11-30T18:58:18Z",
-  "age_s": 1700.0
+  "age_s": 3348.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,24 +38,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-11-30T19:15:25Z",
-  "age_s": 673.0
+  "age_s": 2321.0
  },
  "scalp": {
   "done": 2692,
   "total": 2692,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-11-30T18:47:22Z",
-  "age_s": 2356.0,
+  "updated": "2026-11-30T19:53:41Z",
+  "age_s": 25.0,
   "paper": {
    "equity": 784.29,
    "pnl_pct": -21.57,
    "trades": 300,
    "winrate": 57.3,
-   "open": 0,
+   "open": 1,
    "tops": 5
   },
-  "paper_updated": "2026-11-30T18:47:56Z",
+  "paper_updated": "2026-11-30T19:54:06Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -151,25 +151,6 @@
     "monthly_pct": "0.066268",
     "trades_per_day": "2.45",
     "usd_per_month_1000": "66.27"
-   },
-   {
-    "strategy": "funding_revert",
-    "symbol": "SUIUSDT",
-    "tf": "1m",
-    "oos_sharpe": "1.638",
-    "oos_pf": "1.022",
-    "oos_t": "1.07",
-    "trades": "672",
-    "param_stability": "0.32",
-    "is_sharpe_avg": "3.67",
-    "folds": "31",
-    "fee_mode": "maker",
-    "maker_sharpe": "1.6380161577932315",
-    "maker_pf": "1.0220336899764548",
-    "daily_pct": "0.000942",
-    "monthly_pct": "0.028637",
-    "trades_per_day": "3.73",
-    "usd_per_month_1000": "28.64"
    },
    {
     "strategy": "streak_bb",
@@ -321,7 +302,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-11-30T19:12:14Z",
-  "age_s": 864.0
+  "age_s": 2512.0
  },
  "clob": {
   "mode": "off",
@@ -330,6 +311,6 @@
   "order": null,
   "error": null,
   "updated": "2026-11-30T19:26:38Z",
-  "age_s": 0.0
+  "age_s": 1648.0
  }
 }
