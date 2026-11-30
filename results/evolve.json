@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-11-30T10:26:53Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 5,
+   "err": null
+  },
+  {
    "ts": "2026-11-30T09:54:59Z",
    "best": {},
    "portfolio": [],
@@ -732,23 +739,16 @@
    "portfolio": [],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-11-29T01:58:12Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-11-30T09:54:59Z",
+ "updated": "2026-11-30T10:26:53Z",
  "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "ema_cross",
    "is_ret": -0.75,
-   "oos_ret": 4.15,
-   "trades": 23,
+   "oos_ret": 4.95,
+   "trades": 24,
    "portfolio": false
   },
   {
@@ -760,16 +760,16 @@
   },
   {
    "strategy": "donchian_break",
-   "is_ret": 1.44,
-   "oos_ret": 0.07,
-   "trades": 25,
-   "portfolio": true
+   "is_ret": -1.92,
+   "oos_ret": -1.32,
+   "trades": 24,
+   "portfolio": false
   },
   {
    "strategy": "sma_revert",
    "is_ret": -0.78,
-   "oos_ret": -8.01,
-   "trades": 28,
+   "oos_ret": -8.72,
+   "trades": 29,
    "portfolio": false
   }
  ],
@@ -777,24 +777,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": -1.314,
+   "okx_mom_pct": -0.404,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-11-30T09:54:59Z"
+   "ts": "2026-11-30T10:26:53Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -1.379,
+   "okx_mom_pct": -0.365,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-11-30T09:54:59Z"
+   "ts": "2026-11-30T10:26:53Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": -1.0,
+   "okx_mom_pct": -0.459,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-11-30T09:54:59Z"
+   "ts": "2026-11-30T10:26:53Z"
   }
  ],
  "golden": [
@@ -815,13 +815,13 @@
   },
   {
    "src": "walk-forward bt",
-   "name": "bb_maker NEARUSDT 1m",
-   "note": "OOS PF 1.014, Sharpe 2.352"
+   "name": "funding_revert ARBUSDT 1m",
+   "note": "OOS PF 1.033, Sharpe 2.532"
   },
   {
    "src": "walk-forward bt",
-   "name": "funding_revert ARBUSDT 1m",
-   "note": "OOS PF 1.027, Sharpe 2.263"
+   "name": "bb_maker NEARUSDT 1m",
+   "note": "OOS PF 1.014, Sharpe 2.352"
   }
  ],
  "error": null
