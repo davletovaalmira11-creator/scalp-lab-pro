@@ -4204,12 +4204,12 @@
    "reason": "flat signal"
   }
  ],
- "updated": "2026-11-30T12:47:50Z",
- "runs": 428,
+ "updated": "2026-11-30T14:13:17Z",
+ "runs": 429,
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-11-30 12:30:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-11-30 12:40:00",
-  "wick_vol-AVAXUSDT-15m": "2026-11-30 12:30:00"
+  "wick_vol-OPUSDT-15m": "2026-11-30 13:45:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-11-30 14:05:00",
+  "wick_vol-AVAXUSDT-15m": "2026-11-30 13:45:00"
  },
  "tops": [
   {
@@ -4227,7 +4227,24 @@
    "score": 2.06,
    "signal": 0.0,
    "sig_last": "2026-11-29 23:15:00",
-   "sig_pct": 28.41
+   "sig_pct": 26.5
+  },
+  {
+   "key": "wick_vol-OPUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "OPUSDT",
+   "tf": "15m",
+   "params": {
+    "h": 15,
+    "vz": 3.0,
+    "w": 0.4
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 2.22,
+   "score": 2.02,
+   "signal": 0.0,
+   "sig_last": "2026-11-29 02:45:00",
+   "sig_pct": 10.6
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -4244,23 +4261,6 @@
    "signal": 0.0,
    "sig_last": "2026-11-29 18:20:00",
    "sig_pct": 39.55
-  },
-  {
-   "key": "wick_vol-OPUSDT-15m",
-   "strategy": "wick_vol",
-   "symbol": "OPUSDT",
-   "tf": "15m",
-   "params": {
-    "h": 15,
-    "vz": 3.0,
-    "w": 0.4
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 1.82,
-   "score": 1.18,
-   "signal": 0.0,
-   "sig_last": "2026-11-29 02:45:00",
-   "sig_pct": 10.86
   }
  ],
  "stats": {
@@ -4275,8 +4275,8 @@
   "total": 1860,
   "low_trades": 348,
   "low_folds": 0,
-  "low_pf": 1428,
-  "low_t": 81,
+  "low_pf": 1427,
+  "low_t": 82,
   "no_params": 0,
   "admitted": 3
  },
