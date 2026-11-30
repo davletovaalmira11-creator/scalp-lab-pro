@@ -4204,13 +4204,13 @@
    "reason": "flat signal"
   }
  ],
- "updated": "2026-11-30T02:09:30Z",
- "runs": 422,
+ "updated": "2026-11-30T03:27:47Z",
+ "runs": 423,
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-11-30 01:45:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-11-30 02:00:00",
-  "wick_vol-AVAXUSDT-15m": "2026-11-30 01:45:00",
-  "bb_maker-NEARUSDT-1m": "2026-11-30 02:08:00"
+  "wick_vol-OPUSDT-15m": "2026-11-30 03:00:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-11-30 03:20:00",
+  "wick_vol-AVAXUSDT-15m": "2026-11-30 03:00:00",
+  "bb_maker-NEARUSDT-1m": "2026-11-30 03:26:00"
  },
  "tops": [
   {
@@ -4227,7 +4227,7 @@
    "score": 2.17,
    "signal": 0.0,
    "sig_last": "2026-11-29 23:36:00",
-   "sig_pct": 49.08
+   "sig_pct": 47.59
   },
   {
    "key": "wick_vol-AVAXUSDT-15m",
@@ -4349,6 +4349,16 @@
    "reason": "low_trades"
   },
   {
+   "strategy": "funding_revert",
+   "symbol": "ARBUSDT",
+   "tf": "1m",
+   "sharpe": 2.26,
+   "t": 1.48,
+   "pf": 1.027,
+   "stability": 0.39,
+   "reason": "low_t"
+  },
+  {
    "strategy": "spike_follow",
    "symbol": "BTCUSDT",
    "tf": "15m",
@@ -4377,16 +4387,6 @@
    "pf": 1.132,
    "stability": 0.26,
    "reason": "low_trades"
-  },
-  {
-   "strategy": "funding_revert",
-   "symbol": "ARBUSDT",
-   "tf": "1m",
-   "sharpe": 2.18,
-   "t": 1.42,
-   "pf": 1.029,
-   "stability": 0.52,
-   "reason": "low_t"
   },
   {
    "strategy": "spike_revert",
