@@ -1,7 +1,20 @@
 {
  "capital_start": 1000.0,
  "equity": 781.0099270469177,
- "positions": {},
+ "positions": {
+  "bb_maker-NEARUSDT-1m": {
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "1m",
+   "signal": -1.0,
+   "entry": 2.981,
+   "opened": "2026-11-30 17:50:00",
+   "fee_mode": "maker",
+   "oos_sharpe": 2.35,
+   "last_ts": "2026-11-30 17:50:00",
+   "last_px": 2.981
+  }
+ },
  "closed": [
   {
    "key": "bb_maker-NEARUSDT-1m",
@@ -4204,14 +4217,48 @@
    "reason": "rotated out"
   }
  ],
- "updated": "2026-11-30T16:45:13Z",
- "runs": 431,
+ "updated": "2026-11-30T17:51:07Z",
+ "runs": 432,
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-11-30 16:30:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-11-30 16:40:00",
-  "wick_vol-AVAXUSDT-15m": "2026-11-30 16:30:00"
+  "wick_vol-OPUSDT-15m": "2026-11-30 17:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-11-30 17:45:00",
+  "wick_vol-AVAXUSDT-15m": "2026-11-30 17:30:00",
+  "funding_revert-ARBUSDT-1m": "2026-11-30 17:49:00",
+  "bb_maker-NEARUSDT-1m": "2026-11-30 17:50:00"
  },
  "tops": [
+  {
+   "key": "funding_revert-ARBUSDT-1m",
+   "strategy": "funding_revert",
+   "symbol": "ARBUSDT",
+   "tf": "1m",
+   "params": {
+    "h": 30,
+    "z": 1.5
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 2.53,
+   "score": 2.53,
+   "signal": 0.0,
+   "sig_last": "",
+   "sig_pct": 0.0
+  },
+  {
+   "key": "bb_maker-NEARUSDT-1m",
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "1m",
+   "params": {
+    "k": 2.5,
+    "n": 200
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 2.35,
+   "score": 2.17,
+   "signal": -1.0,
+   "sig_last": "2026-11-30 17:50:00",
+   "sig_pct": 46.23
+  },
   {
    "key": "wick_vol-AVAXUSDT-15m",
    "strategy": "wick_vol",
@@ -4230,23 +4277,6 @@
    "sig_pct": 26.5
   },
   {
-   "key": "wick_vol-OPUSDT-15m",
-   "strategy": "wick_vol",
-   "symbol": "OPUSDT",
-   "tf": "15m",
-   "params": {
-    "h": 15,
-    "vz": 3.0,
-    "w": 0.4
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.22,
-   "score": 2.02,
-   "signal": 0.0,
-   "sig_last": "2026-11-29 02:45:00",
-   "sig_pct": 8.69
-  },
-  {
    "key": "vol_burst_revert-ARBUSDT-5m",
    "strategy": "vol_burst_revert",
    "symbol": "ARBUSDT",
@@ -4261,6 +4291,23 @@
    "signal": 0.0,
    "sig_last": "2026-11-29 18:20:00",
    "sig_pct": 39.55
+  },
+  {
+   "key": "wick_vol-OPUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "OPUSDT",
+   "tf": "15m",
+   "params": {
+    "h": 15,
+    "vz": 3.0,
+    "w": 0.4
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 1.82,
+   "score": 1.18,
+   "signal": 0.0,
+   "sig_last": "2026-11-29 02:45:00",
+   "sig_pct": 8.69
   }
  ],
  "stats": {
@@ -4269,16 +4316,16 @@
   "winrate": 57.0,
   "equity": 781.01,
   "pnl_pct": -21.9,
-  "open": 0
+  "open": 1
  },
  "filter_stats": {
   "total": 1860,
   "low_trades": 348,
   "low_folds": 0,
-  "low_pf": 1427,
+  "low_pf": 1425,
   "low_t": 82,
   "no_params": 0,
-  "admitted": 3
+  "admitted": 5
  },
  "candidates": [
   {
@@ -4362,16 +4409,6 @@
    "reason": "low_trades"
   },
   {
-   "strategy": "funding_revert",
-   "symbol": "ARBUSDT",
-   "tf": "1m",
-   "sharpe": 2.18,
-   "t": 1.42,
-   "pf": 1.029,
-   "stability": 0.52,
-   "reason": "low_t"
-  },
-  {
    "strategy": "spike_revert",
    "symbol": "LTCUSDT",
    "tf": "15m",
@@ -4399,6 +4436,16 @@
    "t": 1.8,
    "pf": 1.184,
    "stability": 0.32,
+   "reason": "low_trades"
+  },
+  {
+   "strategy": "squeeze_pop",
+   "symbol": "XRPUSDT",
+   "tf": "5m",
+   "sharpe": 1.88,
+   "t": 1.78,
+   "pf": 1.084,
+   "stability": 0.3,
    "reason": "low_trades"
   }
  ]
