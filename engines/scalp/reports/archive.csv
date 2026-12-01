@@ -1,12 +1,12 @@
 strategy,symbol,tf,oos_sharpe,oos_pf,oos_t,trades,folds,param_stability,days,wave,verdict
 spike_bb,ATOMUSDT,1m,4.666,1.306,3.04,67,31,0.52,180,,filtered
 wick_vol,AVAXUSDT,15m,2.648,1.092,2.43,472,22,0.27,365,,passed
-funding_revert,ARBUSDT,1m,2.532,1.033,1.65,754,31,0.48,180,,passed
 crash_revert,PEPEUSDT,15m,2.512,1.144,2.31,117,22,0.23,365,,filtered
 crash_revert,XRPUSDT,15m,2.45,1.211,2.25,52,22,0.18,365,,filtered
 spike_bb,FILUSDT,1m,2.441,1.142,1.59,84,31,0.39,180,,filtered
 crash_revert,ARBUSDT,1m,2.378,1.394,1.55,16,31,0.32,180,,filtered
 bb_maker,NEARUSDT,1m,2.352,1.014,1.53,3455,31,0.32,180,,passed
+funding_revert,ARBUSDT,1m,2.263,1.027,1.48,796,31,0.39,180,,passed
 crash_revert,SUIUSDT,1m,2.26,1.499,1.47,14,31,0.45,180,,filtered
 spike_follow,BTCUSDT,15m,2.258,1.164,2.07,85,22,0.27,365,,filtered
 spike_revert,SUIUSDT,5m,2.251,1.132,2.14,147,47,0.26,365,,filtered
@@ -586,6 +586,7 @@ crash_revert,ADAUSDT,1m,-0.179,0.952,-0.12,8,31,0.58,180,,filtered
 funding_revert,BTCUSDT,15m,-0.183,0.996,-0.17,406,22,0.32,365,,filtered
 bollinger_reversion,APTUSDT,5m,-0.183,0.997,-0.17,2670,47,0.26,365,,filtered
 spike_follow,DOTUSDT,5m,-0.184,0.991,-0.35,1012,47,0.32,1460,,filtered
+streak_vol,ETHUSDT,15m,-0.187,0.994,-0.24,687,22,0.27,730,,filtered
 ema_snap,OPUSDT,5m,-0.191,0.996,-0.18,1850,47,0.4,365,,filtered
 streak_bb,BTCUSDT,15m,-0.194,0.997,-0.18,725,22,0.45,365,,filtered
 bb_maker,PEPEUSDT,5m,-0.195,0.997,-0.19,1665,47,0.26,365,,filtered
@@ -981,7 +982,6 @@ bb_regime,XRPUSDT,5m,-1.181,0.984,-1.12,1246,47,0.26,365,,filtered
 vwap_reversion,XRPUSDT,15m,-1.182,0.962,-1.09,521,22,0.41,365,,filtered
 vol_pop,OPUSDT,15m,-1.183,0.956,-1.09,416,22,0.32,365,,filtered
 bb_maker,BTCUSDT,5m,-1.184,0.984,-1.12,1693,47,0.28,365,,filtered
-streak_vol,ETHUSDT,15m,-1.197,0.962,-2.2,1480,22,0.18,1460,,filtered
 bb_regime,NEARUSDT,15m,-1.201,0.974,-1.1,314,22,0.23,365,,filtered
 vol_drift,LINKUSDT,5m,-1.202,0.985,-1.14,830,47,0.38,365,,filtered
 funding_revert,BNBUSDT,15m,-1.203,0.967,-1.1,289,22,0.32,365,,filtered
