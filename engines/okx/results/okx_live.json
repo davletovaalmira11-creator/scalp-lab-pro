@@ -32,6 +32,26 @@
     "tp": 74.62285714285716,
     "sl": 72.76571428571428,
     "opened": "2026-12-01T10:41:35Z"
+   },
+   "rsi_revert|BTC-USDT-SWAP": {
+    "strategy": "rsi_revert",
+    "inst": "BTC-USDT-SWAP",
+    "side": 1,
+    "entry": 61095.9,
+    "sz": 8.183855217780572e-05,
+    "tp": 61761.525,
+    "sl": 60430.275,
+    "opened": "2026-12-01T14:51:45Z"
+   },
+   "ema_cross|ETH-USDT-SWAP": {
+    "strategy": "ema_cross",
+    "inst": "ETH-USDT-SWAP",
+    "side": 1,
+    "entry": 1710.65,
+    "sz": 0.0029228655774120945,
+    "tp": 1734.2857142857144,
+    "sl": 1687.0142857142857,
+    "opened": "2026-12-01T14:51:45Z"
    }
   },
   "trades": [
@@ -1154,13 +1174,13 @@
    "pnl": -0.1531,
    "trades": 40,
    "wins": 13,
-   "open": 0
+   "open": 1
   },
   "rsi_revert": {
    "pnl": -0.335,
    "trades": 67,
    "wins": 25,
-   "open": 1
+   "open": 2
   },
   "sma_revert": {
    "pnl": 0.585,
@@ -1175,7 +1195,7 @@
  "start_equity": 1000.0,
  "pnl_pct": 0.29,
  "trades": 100,
- "open": 3,
+ "open": 5,
  "recent_trades": [
   {
    "ts": "2026-12-01T12:58:06Z",
@@ -1730,30 +1750,34 @@
  ],
  "params": {
   "ema_fast": 5,
-  "ema_slow": 13
+  "ema_slow": 34
  },
  "params_source": "evolve",
  "active_strategies": [
-  "ema_cross"
+  "ema_cross",
+  "momentum",
+  "rsi_revert",
+  "donchian_break",
+  "sma_revert"
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 61245.6,
-   "atr": 180.33571428571355,
+   "price": 61095.9,
+   "atr": 266.249999999999,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
-    "rsi_revert": 0,
+    "rsi_revert": 1,
     "donchian_break": 0,
     "sma_revert": 0
    },
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1717.77,
-   "atr": 6.607142857142906,
+   "price": 1710.65,
+   "atr": 9.454285714285707,
    "sig": {
-    "ema_cross": 0,
+    "ema_cross": 1,
     "momentum": 0,
     "rsi_revert": 0,
     "donchian_break": 0,
@@ -1762,17 +1786,17 @@
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "price": 73.93,
-   "atr": 0.2614285714285692,
+   "price": 73.54,
+   "atr": 0.3571428571428541,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
     "rsi_revert": 0,
-    "donchian_break": 1,
+    "donchian_break": 0,
     "sma_revert": 0
    },
    "err": null
   }
  },
- "updated": "2026-12-01T12:58:06Z"
+ "updated": "2026-12-01T14:51:45Z"
 }
