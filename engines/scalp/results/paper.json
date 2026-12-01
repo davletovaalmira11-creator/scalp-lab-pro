@@ -11,8 +11,8 @@
    "opened": "2026-12-01 16:15:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.82,
-   "last_ts": "2026-12-01 20:15:00",
-   "last_px": 0.0734
+   "last_ts": "2026-12-01 22:00:00",
+   "last_px": 0.0729
   }
  },
  "closed": [
@@ -4217,31 +4217,14 @@
    "reason": "flat signal"
   }
  ],
- "updated": "2026-12-01T20:30:41Z",
- "runs": 446,
+ "updated": "2026-12-01T22:24:36Z",
+ "runs": 447,
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-01 20:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-01 20:25:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-01 20:15:00",
-  "bb_maker-NEARUSDT-1m": "2026-12-01 20:29:00"
+  "wick_vol-OPUSDT-15m": "2026-12-01 22:00:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-01 22:15:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-01 22:00:00"
  },
  "tops": [
-  {
-   "key": "bb_maker-NEARUSDT-1m",
-   "strategy": "bb_maker",
-   "symbol": "NEARUSDT",
-   "tf": "1m",
-   "params": {
-    "k": 2.5,
-    "n": 200
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.35,
-   "score": 2.17,
-   "signal": 0.0,
-   "sig_last": "2026-12-01 19:25:00",
-   "sig_pct": 39.6
-  },
   {
    "key": "wick_vol-AVAXUSDT-15m",
    "strategy": "wick_vol",
@@ -4273,8 +4256,8 @@
    "oos_sharpe": 2.22,
    "score": 2.02,
    "signal": -1.0,
-   "sig_last": "2026-12-01 20:15:00",
-   "sig_pct": 8.77
+   "sig_last": "2026-12-01 22:00:00",
+   "sig_pct": 9.38
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -4305,10 +4288,10 @@
   "total": 1860,
   "low_trades": 348,
   "low_folds": 0,
-  "low_pf": 1426,
+  "low_pf": 1427,
   "low_t": 82,
   "no_params": 0,
-  "admitted": 4
+  "admitted": 3
  },
  "candidates": [
   {

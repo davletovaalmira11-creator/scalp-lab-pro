@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:58:27Z",
+ "updated": "2026-12-01T22:24:37Z",
  "health": {
   "overall": "degraded",
   "modules": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-01T18:38:20Z",
-  "age_s": 12008.0
+  "age_s": 13577.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,24 +38,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-01T20:50:12Z",
-  "age_s": 4096.0
+  "age_s": 5665.0
  },
  "scalp": {
   "done": 2692,
   "total": 2692,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-01T20:30:30Z",
-  "age_s": 5278.0,
+  "updated": "2026-12-01T22:24:32Z",
+  "age_s": 5.0,
   "paper": {
    "equity": 768.52,
    "pnl_pct": -23.15,
    "trades": 300,
    "winrate": 59.3,
    "open": 1,
-   "tops": 4
+   "tops": 3
   },
-  "paper_updated": "2026-12-01T20:30:41Z",
+  "paper_updated": "2026-12-01T22:24:36Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -75,25 +75,6 @@
     "monthly_pct": "0.056351",
     "trades_per_day": "1.29",
     "usd_per_month_1000": "56.35"
-   },
-   {
-    "strategy": "bb_maker",
-    "symbol": "NEARUSDT",
-    "tf": "1m",
-    "oos_sharpe": "2.352",
-    "oos_pf": "1.014",
-    "oos_t": "1.53",
-    "trades": "3455",
-    "param_stability": "0.32",
-    "is_sharpe_avg": "5.2",
-    "folds": "31",
-    "fee_mode": "maker",
-    "maker_sharpe": "2.352378522859534",
-    "maker_pf": "1.0140880950056481",
-    "daily_pct": "0.003555",
-    "monthly_pct": "0.112331",
-    "trades_per_day": "19.19",
-    "usd_per_month_1000": "112.33"
    },
    {
     "strategy": "wick_vol",
@@ -291,7 +272,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-01T21:26:14Z",
-  "age_s": 1934.0
+  "age_s": 3503.0
  },
  "clob": {
   "mode": "off",
@@ -300,6 +281,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-01T21:26:31Z",
-  "age_s": 1917.0
+  "age_s": 3486.0
  }
 }
