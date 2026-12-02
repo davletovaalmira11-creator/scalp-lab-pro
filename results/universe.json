@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T10:37:05Z",
+ "updated": "2026-12-02T10:50:58Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "stale",
-   "scalp_worker": "stale",
+   "scalp_worker": "ok",
    "okx_trader": "stale",
    "pm_trader": "stale"
   }
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-02T09:24:36Z",
-  "age_s": 4349.0
+  "age_s": 5183.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,24 +38,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-02T08:32:39Z",
-  "age_s": 7466.0
+  "age_s": 8300.0
  },
  "scalp": {
   "done": 2692,
   "total": 2692,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-02T07:55:22Z",
-  "age_s": 9703.0,
+  "updated": "2026-12-02T10:50:49Z",
+  "age_s": 10.0,
   "paper": {
-   "equity": 803.74,
-   "pnl_pct": -19.63,
+   "equity": 797.95,
+   "pnl_pct": -20.21,
    "trades": 300,
-   "winrate": 59.7,
-   "open": 1,
-   "tops": 5
+   "winrate": 59.3,
+   "open": 0,
+   "tops": 3
   },
-  "paper_updated": "2026-12-02T07:55:32Z",
+  "paper_updated": "2026-12-02T10:50:58Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -77,61 +77,23 @@
     "usd_per_month_1000": "56.35"
    },
    {
-    "strategy": "bb_maker",
-    "symbol": "NEARUSDT",
-    "tf": "1m",
-    "oos_sharpe": "2.352",
-    "oos_pf": "1.014",
-    "oos_t": "1.53",
-    "trades": "3455",
-    "param_stability": "0.32",
-    "is_sharpe_avg": "5.2",
-    "folds": "31",
-    "fee_mode": "maker",
-    "maker_sharpe": "2.352378522859534",
-    "maker_pf": "1.0140880950056481",
-    "daily_pct": "0.003555",
-    "monthly_pct": "0.112331",
-    "trades_per_day": "19.19",
-    "usd_per_month_1000": "112.33"
-   },
-   {
     "strategy": "funding_revert",
     "symbol": "ARBUSDT",
     "tf": "1m",
-    "oos_sharpe": "2.263",
-    "oos_pf": "1.027",
-    "oos_t": "1.48",
-    "trades": "796",
-    "param_stability": "0.39",
-    "is_sharpe_avg": "3.29",
+    "oos_sharpe": "2.182",
+    "oos_pf": "1.029",
+    "oos_t": "1.42",
+    "trades": "712",
+    "param_stability": "0.52",
+    "is_sharpe_avg": "3.8",
     "folds": "31",
     "fee_mode": "maker",
-    "maker_sharpe": "2.2634795857182315",
-    "maker_pf": "1.027413891441264",
-    "daily_pct": "0.001734",
-    "monthly_pct": "0.053349",
-    "trades_per_day": "4.42",
-    "usd_per_month_1000": "53.35"
-   },
-   {
-    "strategy": "streak_bb",
-    "symbol": "SUIUSDT",
-    "tf": "5m",
-    "oos_sharpe": "1.839",
-    "oos_pf": "1.018",
-    "oos_t": "1.75",
-    "trades": "2537",
-    "param_stability": "0.36",
-    "is_sharpe_avg": "3.02",
-    "folds": "47",
-    "fee_mode": "maker",
-    "maker_sharpe": "1.8385225030642918",
-    "maker_pf": "1.0182821444892423",
-    "daily_pct": "0.002395",
-    "monthly_pct": "0.074388",
-    "trades_per_day": "6.95",
-    "usd_per_month_1000": "74.39"
+    "maker_sharpe": "2.181507952340698",
+    "maker_pf": "1.0287399553780416",
+    "daily_pct": "0.00159",
+    "monthly_pct": "0.048828",
+    "trades_per_day": "3.96",
+    "usd_per_month_1000": "48.83"
    },
    {
     "strategy": "wick_vol",
@@ -192,22 +154,22 @@
    },
    {
     "strategy": "streak_bb",
-    "symbol": "LTCUSDT",
+    "symbol": "SUIUSDT",
     "tf": "5m",
-    "oos_sharpe": "1.38",
-    "oos_pf": "1.014",
-    "oos_t": "1.31",
-    "trades": "2401",
-    "param_stability": "0.4",
-    "is_sharpe_avg": "4.12",
+    "oos_sharpe": "1.364",
+    "oos_pf": "1.013",
+    "oos_t": "1.29",
+    "trades": "2449",
+    "param_stability": "0.43",
+    "is_sharpe_avg": "2.93",
     "folds": "47",
     "fee_mode": "maker",
-    "maker_sharpe": "1.3796454760628332",
-    "maker_pf": "1.0138965522534376",
-    "daily_pct": "0.001451",
-    "monthly_pct": "0.044461",
-    "trades_per_day": "6.58",
-    "usd_per_month_1000": "44.46"
+    "maker_sharpe": "1.3638949579438342",
+    "maker_pf": "1.013479144426747",
+    "daily_pct": "0.00196",
+    "monthly_pct": "0.060507",
+    "trades_per_day": "6.71",
+    "usd_per_month_1000": "60.51"
    },
    {
     "strategy": "bb_maker",
@@ -279,7 +241,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-02T09:20:43Z",
-  "age_s": 4582.0
+  "age_s": 5416.0
  },
  "clob": {
   "mode": "off",
@@ -288,6 +250,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-02T09:05:07Z",
-  "age_s": 5518.0
+  "age_s": 6352.0
  }
 }
