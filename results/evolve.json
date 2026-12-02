@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-02T17:57:38Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 5,
+   "err": "candles: HTTPSConnectionPool(host='www.okx.com', port=443): Read timed out."
+  },
+  {
    "ts": "2026-12-02T17:39:19Z",
    "best": {},
    "portfolio": [],
@@ -662,76 +669,33 @@
    "portfolio": [],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-11-30T15:10:57Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-02T17:39:19Z",
+ "updated": "2026-12-02T17:57:38Z",
  "best_okx": null,
- "strategy_stats": [
-  {
-   "strategy": "ema_cross",
-   "is_ret": -0.3,
-   "oos_ret": -9.16,
-   "trades": 25,
-   "portfolio": false
-  },
-  {
-   "strategy": "momentum",
-   "is_ret": -2.99,
-   "oos_ret": -14.29,
-   "trades": 42,
-   "portfolio": false
-  },
-  {
-   "strategy": "rsi_revert",
-   "is_ret": -3.97,
-   "oos_ret": -2.58,
-   "trades": 31,
-   "portfolio": false
-  },
-  {
-   "strategy": "donchian_break",
-   "is_ret": -8.56,
-   "oos_ret": -8.07,
-   "trades": 33,
-   "portfolio": false
-  },
-  {
-   "strategy": "sma_revert",
-   "is_ret": 3.02,
-   "oos_ret": -6.96,
-   "trades": 31,
-   "portfolio": false
-  }
- ],
+ "strategy_stats": [],
  "portfolio": [],
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": -0.041,
+   "okx_mom_pct": 0.028,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-02T17:39:19Z"
+   "ts": "2026-12-02T17:57:38Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 0.039,
+   "okx_mom_pct": 0.029,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-02T17:39:19Z"
+   "ts": "2026-12-02T17:57:38Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 0.264,
+   "okx_mom_pct": 0.014,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-02T17:39:19Z"
+   "ts": "2026-12-02T17:57:38Z"
   }
  ],
  "golden": [
@@ -761,5 +725,5 @@
    "note": "OOS PF 1.027, Sharpe 2.263"
   }
  ],
- "error": null
+ "error": "candles: HTTPSConnectionPool(host='www.okx.com', port=443): Read timed out."
 }
