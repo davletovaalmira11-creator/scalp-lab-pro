@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02T15:58:25Z",
+ "updated": "2026-12-02T17:21:44Z",
  "health": {
-  "overall": "ok",
+  "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
+   "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "ok",
-   "pm_trader": "ok"
+   "okx_trader": "stale",
+   "pm_trader": "stale"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-02T15:56:30Z",
-  "age_s": 115.0
+  "age_s": 5115.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,24 +38,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-02T15:55:30Z",
-  "age_s": 175.0
+  "age_s": 5175.0
  },
  "scalp": {
   "done": 2692,
   "total": 2692,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-02T15:05:31Z",
-  "age_s": 3174.0,
+  "updated": "2026-12-02T17:21:32Z",
+  "age_s": 13.0,
   "paper": {
-   "equity": 800.62,
-   "pnl_pct": -19.94,
+   "equity": 810.15,
+   "pnl_pct": -18.99,
    "trades": 300,
-   "winrate": 59.3,
+   "winrate": 59.7,
    "open": 1,
    "tops": 5
   },
-  "paper_updated": "2026-12-02T15:05:40Z",
+  "paper_updated": "2026-12-02T17:21:44Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -191,6 +191,25 @@
     "usd_per_month_1000": "28.64"
    },
    {
+    "strategy": "streak_bb",
+    "symbol": "LTCUSDT",
+    "tf": "5m",
+    "oos_sharpe": "1.38",
+    "oos_pf": "1.014",
+    "oos_t": "1.31",
+    "trades": "2401",
+    "param_stability": "0.4",
+    "is_sharpe_avg": "4.12",
+    "folds": "47",
+    "fee_mode": "maker",
+    "maker_sharpe": "1.3796454760628332",
+    "maker_pf": "1.0138965522534376",
+    "daily_pct": "0.001451",
+    "monthly_pct": "0.044461",
+    "trades_per_day": "6.58",
+    "usd_per_month_1000": "44.46"
+   },
+   {
     "strategy": "bb_maker",
     "symbol": "NEARUSDT",
     "tf": "5m",
@@ -291,7 +310,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-02T15:58:25Z",
-  "age_s": 0.0
+  "age_s": 5000.0
  },
  "clob": {
   "mode": "off",
@@ -300,6 +319,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-02T15:40:54Z",
-  "age_s": 1051.0
+  "age_s": 6051.0
  }
 }
