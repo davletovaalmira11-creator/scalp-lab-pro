@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-03T14:56:12Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 5,
+   "err": null
+  },
+  {
    "ts": "2026-12-03T14:15:34Z",
    "best": {},
    "portfolio": [],
@@ -618,38 +625,9 @@
    ],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-01T01:45:52Z",
-   "best": {
-    "ema_fast": 8,
-    "ema_slow": 21,
-    "sl_atr": 2.0,
-    "tp_atr": 2.5,
-    "is_ret": 0.21,
-    "oos_ret": 5.94,
-    "trades": 22,
-    "active_strategies": [
-     "ema_cross",
-     "momentum",
-     "rsi_revert",
-     "donchian_break",
-     "sma_revert"
-    ],
-    "updated": "2026-12-01T01:45:51Z"
-   },
-   "portfolio": [
-    "ema_cross",
-    "momentum",
-    "rsi_revert",
-    "donchian_break",
-    "sma_revert"
-   ],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-03T14:15:34Z",
+ "updated": "2026-12-03T14:56:12Z",
  "best_okx": null,
  "strategy_stats": [
   {
@@ -661,9 +639,9 @@
   },
   {
    "strategy": "momentum",
-   "is_ret": -4.34,
+   "is_ret": -1.47,
    "oos_ret": 0.33,
-   "trades": 40,
+   "trades": 39,
    "portfolio": false
   },
   {
@@ -675,7 +653,7 @@
   },
   {
    "strategy": "donchian_break",
-   "is_ret": 1.74,
+   "is_ret": 1.83,
    "oos_ret": 2.94,
    "trades": 30,
    "portfolio": true
@@ -683,8 +661,8 @@
   {
    "strategy": "sma_revert",
    "is_ret": 3.03,
-   "oos_ret": -4.78,
-   "trades": 21,
+   "oos_ret": -3.19,
+   "trades": 19,
    "portfolio": false
   }
  ],
@@ -692,24 +670,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 0.463,
+   "okx_mom_pct": 0.849,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-03T14:15:34Z"
+   "ts": "2026-12-03T14:56:12Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 2.931,
+   "okx_mom_pct": 3.428,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-03T14:15:34Z"
+   "ts": "2026-12-03T14:56:12Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 2.801,
+   "okx_mom_pct": 3.71,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-03T14:15:34Z"
+   "ts": "2026-12-03T14:56:12Z"
   }
  ],
  "golden": [
