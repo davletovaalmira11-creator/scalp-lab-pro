@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T06:49:24Z",
+ "updated": "2026-12-03T06:53:08Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "ok",
-   "pm_lab": "ok",
+   "pm_lab": "stale",
    "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-03T06:47:00Z",
-  "age_s": 144.0
+  "age_s": 368.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-03T04:52:20Z",
-  "age_s": 7024.0
+  "age_s": 7248.0
  },
  "scalp": {
   "done": 2692,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-03T06:49:15Z",
-  "age_s": 9.0,
+  "age_s": 233.0,
   "paper": {
    "equity": 828.58,
    "pnl_pct": -17.14,
@@ -214,14 +214,14 @@
  "okx": {
   "mode": "paper",
   "demo": null,
-  "equity": 1002.47,
-  "pnl_pct": 0.247,
+  "equity": 1002.7,
+  "pnl_pct": 0.27,
   "trades": 100,
-  "open": 7,
+  "open": 0,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 59092.9,
-    "atr": 180.6642857142849,
+    "price": 56949.7,
+    "atr": 519.5642857142848,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -232,11 +232,11 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1658.4,
-    "atr": 5.28285714285713,
+    "price": 1595.99,
+    "atr": 15.49071428571431,
     "sig": {
-     "ema_cross": -1,
-     "momentum": -1,
+     "ema_cross": 0,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -244,8 +244,8 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 71.03,
-    "atr": 0.2528571428571433,
+    "price": 67.73,
+    "atr": 0.6614285714285708,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -256,82 +256,11 @@
     "err": null
    }
   },
-  "paper_positions": {
-   "donchian_break|ETH-USDT-SWAP": {
-    "strategy": "donchian_break",
-    "inst": "ETH-USDT-SWAP",
-    "side": -1,
-    "entry": 1657.66,
-    "sz": 0.0030163000856629225,
-    "tp": 1636.1742857142858,
-    "sl": 1665.717142857143,
-    "opened": "2026-12-02T21:44:09Z"
-   },
-   "ema_cross|SOL-USDT-SWAP": {
-    "strategy": "ema_cross",
-    "inst": "SOL-USDT-SWAP",
-    "side": -1,
-    "entry": 71.68,
-    "sz": 0.06975446428571427,
-    "tp": 70.51714285714287,
-    "sl": 72.11607142857143,
-    "opened": "2026-12-02T21:44:09Z"
-   },
-   "donchian_break|SOL-USDT-SWAP": {
-    "strategy": "donchian_break",
-    "inst": "SOL-USDT-SWAP",
-    "side": -1,
-    "entry": 71.68,
-    "sz": 0.06975446428571427,
-    "tp": 70.51714285714287,
-    "sl": 72.11607142857143,
-    "opened": "2026-12-02T21:44:09Z"
-   },
-   "ema_cross|ETH-USDT-SWAP": {
-    "strategy": "ema_cross",
-    "inst": "ETH-USDT-SWAP",
-    "side": 1,
-    "entry": 1665.08,
-    "sz": 0.003002858721502871,
-    "tp": 1690.8028571428572,
-    "sl": 1655.4339285714284,
-    "opened": "2026-12-03T01:39:22Z"
-   },
-   "momentum|ETH-USDT-SWAP": {
-    "strategy": "momentum",
-    "inst": "ETH-USDT-SWAP",
-    "side": 1,
-    "entry": 1665.08,
-    "sz": 0.003002858721502871,
-    "tp": 1690.8028571428572,
-    "sl": 1655.4339285714284,
-    "opened": "2026-12-03T01:39:22Z"
-   },
-   "sma_revert|SOL-USDT-SWAP": {
-    "strategy": "sma_revert",
-    "inst": "SOL-USDT-SWAP",
-    "side": -1,
-    "entry": 71.29,
-    "sz": 0.07013606396409033,
-    "tp": 70.02714285714286,
-    "sl": 71.76357142857144,
-    "opened": "2026-12-03T01:39:22Z"
-   },
-   "momentum|SOL-USDT-SWAP": {
-    "strategy": "momentum",
-    "inst": "SOL-USDT-SWAP",
-    "side": 1,
-    "entry": 71.31,
-    "sz": 0.07011639321273314,
-    "tp": 72.57285714285715,
-    "sl": 70.83642857142857,
-    "opened": "2026-12-03T01:41:30Z"
-   }
-  },
+  "paper_positions": {},
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-03T04:20:32Z",
-  "age_s": 8932.0
+  "updated": "2026-12-03T06:53:08Z",
+  "age_s": 0.0
  },
  "clob": {
   "mode": "off",
@@ -340,6 +269,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-03T06:00:32Z",
-  "age_s": 2932.0
+  "age_s": 3156.0
  }
 }
