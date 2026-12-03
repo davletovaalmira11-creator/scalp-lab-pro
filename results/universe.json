@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T16:30:30Z",
+ "updated": "2026-12-03T16:49:55Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
+   "pm_worker": "stale",
    "pm_lab": "ok",
-   "scalp_worker": "stale",
+   "scalp_worker": "ok",
    "okx_trader": "ok",
    "pm_trader": "stale"
   }
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-03T16:27:20Z",
-  "age_s": 191.0
+  "age_s": 1355.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,24 +38,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-03T15:37:52Z",
-  "age_s": 3159.0
+  "age_s": 4323.0
  },
  "scalp": {
   "done": 2692,
   "total": 2692,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-03T14:46:47Z",
-  "age_s": 6224.0,
+  "updated": "2026-12-03T16:49:44Z",
+  "age_s": 11.0,
   "paper": {
-   "equity": 957.74,
-   "pnl_pct": -4.23,
+   "equity": 922.72,
+   "pnl_pct": -7.73,
    "trades": 300,
    "winrate": 59.3,
-   "open": 3,
-   "tops": 5
+   "open": 2,
+   "tops": 3
   },
-  "paper_updated": "2026-12-03T14:47:02Z",
+  "paper_updated": "2026-12-03T16:49:55Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -80,39 +80,20 @@
     "strategy": "funding_revert",
     "symbol": "ARBUSDT",
     "tf": "1m",
-    "oos_sharpe": "2.532",
-    "oos_pf": "1.033",
-    "oos_t": "1.65",
-    "trades": "754",
-    "param_stability": "0.48",
-    "is_sharpe_avg": "3.61",
+    "oos_sharpe": "2.182",
+    "oos_pf": "1.029",
+    "oos_t": "1.42",
+    "trades": "712",
+    "param_stability": "0.52",
+    "is_sharpe_avg": "3.8",
     "folds": "31",
     "fee_mode": "maker",
-    "maker_sharpe": "2.5317554943727765",
-    "maker_pf": "1.0327086135900196",
-    "daily_pct": "0.001785",
-    "monthly_pct": "0.054953",
-    "trades_per_day": "4.19",
-    "usd_per_month_1000": "54.95"
-   },
-   {
-    "strategy": "bb_maker",
-    "symbol": "NEARUSDT",
-    "tf": "1m",
-    "oos_sharpe": "2.352",
-    "oos_pf": "1.014",
-    "oos_t": "1.53",
-    "trades": "3455",
-    "param_stability": "0.32",
-    "is_sharpe_avg": "5.2",
-    "folds": "31",
-    "fee_mode": "maker",
-    "maker_sharpe": "2.352378522859534",
-    "maker_pf": "1.0140880950056481",
-    "daily_pct": "0.003555",
-    "monthly_pct": "0.112331",
-    "trades_per_day": "19.19",
-    "usd_per_month_1000": "112.33"
+    "maker_sharpe": "2.181507952340698",
+    "maker_pf": "1.0287399553780416",
+    "daily_pct": "0.00159",
+    "monthly_pct": "0.048828",
+    "trades_per_day": "3.96",
+    "usd_per_month_1000": "48.83"
    },
    {
     "strategy": "wick_vol",
@@ -271,7 +252,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-03T16:30:30Z",
-  "age_s": 1.0
+  "age_s": 1165.0
  },
  "clob": {
   "mode": "off",
@@ -280,6 +261,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-03T15:53:41Z",
-  "age_s": 2210.0
+  "age_s": 3374.0
  }
 }
