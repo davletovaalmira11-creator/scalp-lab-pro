@@ -1,5 +1,5 @@
 {
- "cash": 3485.2741626423995,
+ "cash": 3682.1069328423996,
  "positions": {
   "will-bitcoin-dip-to-50k-in-november-2026": {
    "question": "Will Bitcoin dip to $50,000 in November?",
@@ -12,18 +12,6 @@
    "usd": 221.39,
    "opened": "2026-11-24T21:35:57Z",
    "epoch": 1795556157.9816766
-  },
-  "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643": {
-   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
-   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
-   "outcome": "No",
-   "strategy": "fav",
-   "entry": 0.939,
-   "last": 0.847,
-   "shares": 235.4,
-   "usd": 221.26,
-   "opened": "2026-12-03T06:47:00Z",
-   "epoch": 1796280420.4637885
   },
   "will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516": {
    "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
@@ -43,7 +31,7 @@
    "outcome": "No",
    "strategy": "fav",
    "entry": 0.937,
-   "last": 0.9295,
+   "last": 0.916,
    "shares": 232.95,
    "usd": 218.49,
    "opened": "2026-12-04T14:44:15Z",
@@ -1573,6 +1561,18 @@
    "strategy": "fav",
    "opened": "2026-12-04T09:59:06Z",
    "closed": "2026-12-04T13:25:21Z",
+   "reason": "стоп-лосс -10%"
+  },
+  {
+   "question": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "slug": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643",
+   "outcome": "No",
+   "entry": 0.939,
+   "exit": 0.837,
+   "ret_pct": -11.06,
+   "strategy": "fav",
+   "opened": "2026-12-03T06:47:00Z",
+   "closed": "2026-12-04T19:54:11Z",
    "reason": "стоп-лосс -10%"
   }
  ],
@@ -3908,9 +3908,13 @@
   [
    "2026-12-04T18:45:00Z",
    4358.31
+  ],
+  [
+   "2026-12-04T19:54:12Z",
+   4352.62
   ]
  ],
- "runs": 582,
+ "runs": 583,
  "done_keys": {
   "will-bitcoin-dip-to-50k-in-november-2026": "2026-11-24T21:35:57Z",
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-02T13:38:44Z",
@@ -4547,15 +4551,15 @@
   }
  ],
  "stats": {
-  "equity": 4358.31,
-  "cash": 3485.27,
-  "open": 4,
-  "trades": 127,
+  "equity": 4352.62,
+  "cash": 3682.11,
+  "open": 3,
+  "trades": 128,
   "wins": 64,
-  "winrate": 50.4,
-  "pnl_pct": 335.83,
-  "updated": "2026-12-04T18:45:00Z",
-  "runs": 582,
+  "winrate": 50.0,
+  "pnl_pct": 335.26,
+  "updated": "2026-12-04T19:54:12Z",
+  "runs": 583,
   "sht_open": 0,
   "sht_trades": 125,
   "sht_pnl": 3443.21
