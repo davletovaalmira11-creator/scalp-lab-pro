@@ -1,6 +1,35 @@
 {
  "history": [
   {
+   "ts": "2026-12-04T16:12:43Z",
+   "best": {
+    "ema_fast": 5,
+    "ema_slow": 13,
+    "sl_atr": 2.0,
+    "tp_atr": 2.5,
+    "is_ret": 0.63,
+    "oos_ret": 5.97,
+    "trades": 23,
+    "active_strategies": [
+     "ema_cross",
+     "momentum",
+     "rsi_revert",
+     "donchian_break",
+     "sma_revert"
+    ],
+    "updated": "2026-12-04T16:12:42Z"
+   },
+   "portfolio": [
+    "ema_cross",
+    "momentum",
+    "rsi_revert",
+    "donchian_break",
+    "sma_revert"
+   ],
+   "golden_n": 5,
+   "err": null
+  },
+  {
    "ts": "2026-12-04T15:14:05Z",
    "best": {
     "ema_fast": 5,
@@ -474,46 +503,17 @@
    ],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-02T13:12:24Z",
-   "best": {
-    "ema_fast": 5,
-    "ema_slow": 13,
-    "sl_atr": 2.0,
-    "tp_atr": 2.5,
-    "is_ret": 0.08,
-    "oos_ret": 0.59,
-    "trades": 26,
-    "active_strategies": [
-     "ema_cross",
-     "momentum",
-     "rsi_revert",
-     "donchian_break",
-     "sma_revert"
-    ],
-    "updated": "2026-12-02T13:12:24Z"
-   },
-   "portfolio": [
-    "ema_cross",
-    "momentum",
-    "rsi_revert",
-    "donchian_break",
-    "sma_revert"
-   ],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-04T15:14:05Z",
+ "updated": "2026-12-04T16:12:43Z",
  "best_okx": {
   "ema_fast": 5,
   "ema_slow": 13,
-  "sl_atr": 1.5,
+  "sl_atr": 2.0,
   "tp_atr": 2.5,
-  "is_ret": 0.08,
-  "oos_ret": 9.31,
-  "trades": 28,
+  "is_ret": 0.63,
+  "oos_ret": 5.97,
+  "trades": 23,
   "active_strategies": [
    "ema_cross",
    "momentum",
@@ -531,7 +531,7 @@
    },
    {
     "strategy": "momentum",
-    "is_ret": -11.18,
+    "is_ret": -9.41,
     "oos_ret": -1.65,
     "trades": 39,
     "portfolio": false
@@ -539,26 +539,26 @@
    {
     "strategy": "rsi_revert",
     "is_ret": -3.63,
-    "oos_ret": 10.23,
-    "trades": 29,
+    "oos_ret": 11.85,
+    "trades": 28,
     "portfolio": false
    },
    {
     "strategy": "donchian_break",
     "is_ret": -6.15,
-    "oos_ret": 5.32,
-    "trades": 32,
+    "oos_ret": -6.76,
+    "trades": 31,
     "portfolio": false
    },
    {
     "strategy": "sma_revert",
-    "is_ret": -5.29,
+    "is_ret": -4.5,
     "oos_ret": 1.13,
-    "trades": 30,
+    "trades": 31,
     "portfolio": false
    }
   ],
-  "updated": "2026-12-04T15:14:04Z"
+  "updated": "2026-12-04T16:12:42Z"
  },
  "strategy_stats": [
   {
@@ -570,7 +570,7 @@
   },
   {
    "strategy": "momentum",
-   "is_ret": -11.18,
+   "is_ret": -9.41,
    "oos_ret": -1.65,
    "trades": 39,
    "portfolio": false
@@ -578,22 +578,22 @@
   {
    "strategy": "rsi_revert",
    "is_ret": -3.63,
-   "oos_ret": 10.23,
-   "trades": 29,
+   "oos_ret": 11.85,
+   "trades": 28,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
    "is_ret": -6.15,
-   "oos_ret": 5.32,
-   "trades": 32,
+   "oos_ret": -6.76,
+   "trades": 31,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": -5.29,
+   "is_ret": -4.5,
    "oos_ret": 1.13,
-   "trades": 30,
+   "trades": 31,
    "portfolio": false
   }
  ],
@@ -607,24 +607,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": -0.173,
+   "okx_mom_pct": -0.91,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-04T15:14:05Z"
+   "ts": "2026-12-04T16:12:43Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -0.635,
+   "okx_mom_pct": -0.749,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-04T15:14:05Z"
+   "ts": "2026-12-04T16:12:43Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": -2.885,
+   "okx_mom_pct": -1.883,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-04T15:14:05Z"
+   "ts": "2026-12-04T16:12:43Z"
   }
  ],
  "golden": [
@@ -645,13 +645,13 @@
   },
   {
    "src": "walk-forward bt",
-   "name": "funding_revert ARBUSDT 1m",
-   "note": "OOS PF 1.033, Sharpe 2.532"
+   "name": "bb_maker NEARUSDT 1m",
+   "note": "OOS PF 1.014, Sharpe 2.352"
   },
   {
    "src": "walk-forward bt",
-   "name": "wick_vol OPUSDT 15m",
-   "note": "OOS PF 1.057, Sharpe 1.816"
+   "name": "funding_revert ARBUSDT 1m",
+   "note": "OOS PF 1.027, Sharpe 2.263"
   }
  ],
  "error": null
