@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:54:12Z",
+ "updated": "2026-12-04T19:55:26Z",
  "health": {
   "overall": "ok",
   "modules": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-04T19:54:12Z",
-  "age_s": 0.0
+  "age_s": 74.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,24 +38,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-04T18:42:43Z",
-  "age_s": 4289.0
+  "age_s": 4363.0
  },
  "scalp": {
   "done": 2692,
   "total": 2692,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-04T18:46:50Z",
-  "age_s": 4042.0,
+  "updated": "2026-12-04T19:55:17Z",
+  "age_s": 9.0,
   "paper": {
    "equity": 963.95,
    "pnl_pct": -3.6,
    "trades": 300,
    "winrate": 60.0,
    "open": 2,
-   "tops": 3
+   "tops": 4
   },
-  "paper_updated": "2026-12-04T18:46:55Z",
+  "paper_updated": "2026-12-04T19:55:26Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -189,6 +189,25 @@
     "monthly_pct": "0.0605",
     "trades_per_day": "6.14",
     "usd_per_month_1000": "60.5"
+   },
+   {
+    "strategy": "wick_vol",
+    "symbol": "APTUSDT",
+    "tf": "15m",
+    "oos_sharpe": "1.186",
+    "oos_pf": "1.057",
+    "oos_t": "2.18",
+    "trades": "1753",
+    "param_stability": "0.5",
+    "is_sharpe_avg": "1.64",
+    "folds": "22",
+    "fee_mode": "maker",
+    "maker_sharpe": "1.1859517047972608",
+    "maker_pf": "1.057189890449977",
+    "daily_pct": "0.000743",
+    "monthly_pct": "0.022529",
+    "trades_per_day": "1.2",
+    "usd_per_month_1000": "22.53"
    }
   ]
  },
@@ -252,7 +271,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-04T19:53:08Z",
-  "age_s": 64.0
+  "age_s": 138.0
  },
  "clob": {
   "mode": "off",
@@ -261,6 +280,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-04T19:50:31Z",
-  "age_s": 221.0
+  "age_s": 295.0
  }
 }

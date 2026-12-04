@@ -11,8 +11,8 @@
    "opened": "2026-12-04 13:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.8,
-   "last_ts": "2026-12-04 18:40:00",
-   "last_px": 0.1216
+   "last_ts": "2026-12-04 19:50:00",
+   "last_px": 0.1223
   },
   "wick_vol-OPUSDT-15m": {
    "strategy": "wick_vol",
@@ -23,8 +23,8 @@
    "opened": "2026-12-04 18:00:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.82,
-   "last_ts": "2026-12-04 18:30:00",
-   "last_px": 0.0697
+   "last_ts": "2026-12-04 19:30:00",
+   "last_px": 0.0701
   }
  },
  "closed": [
@@ -4229,12 +4229,13 @@
    "reason": "rotated out"
   }
  ],
- "updated": "2026-12-04T18:46:55Z",
- "runs": 483,
+ "updated": "2026-12-04T19:55:26Z",
+ "runs": 484,
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-04 18:30:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-04 18:40:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-04 18:30:00"
+  "wick_vol-OPUSDT-15m": "2026-12-04 19:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-04 19:50:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-04 19:30:00",
+  "wick_vol-APTUSDT-15m": "2026-12-04 19:30:00"
  },
  "tops": [
   {
@@ -4267,8 +4268,25 @@
    "oos_sharpe": 1.8,
    "score": 1.32,
    "signal": -1.0,
-   "sig_last": "2026-12-04 18:40:00",
-   "sig_pct": 25.91
+   "sig_last": "2026-12-04 19:50:00",
+   "sig_pct": 26.6
+  },
+  {
+   "key": "wick_vol-APTUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "APTUSDT",
+   "tf": "15m",
+   "params": {
+    "h": 15,
+    "vz": 3.0,
+    "w": 0.5
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 1.19,
+   "score": 1.19,
+   "signal": 0.0,
+   "sig_last": "2026-12-03 13:30:00",
+   "sig_pct": 8.34
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -4284,8 +4302,8 @@
    "oos_sharpe": 1.82,
    "score": 1.18,
    "signal": 1.0,
-   "sig_last": "2026-12-04 18:30:00",
-   "sig_pct": 9.73
+   "sig_last": "2026-12-04 19:30:00",
+   "sig_pct": 10.08
   }
  ],
  "stats": {
@@ -4300,10 +4318,10 @@
   "total": 1860,
   "low_trades": 348,
   "low_folds": 0,
-  "low_pf": 1427,
-  "low_t": 82,
+  "low_pf": 1425,
+  "low_t": 83,
   "no_params": 0,
-  "admitted": 3
+  "admitted": 4
  },
  "candidates": [
   {
@@ -4357,16 +4375,6 @@
    "reason": "low_trades"
   },
   {
-   "strategy": "spike_follow",
-   "symbol": "BTCUSDT",
-   "tf": "15m",
-   "sharpe": 2.26,
-   "t": 2.07,
-   "pf": 1.164,
-   "stability": 0.27,
-   "reason": "low_trades"
-  },
-  {
    "strategy": "crash_revert",
    "symbol": "SUIUSDT",
    "tf": "1m",
@@ -4374,6 +4382,16 @@
    "t": 1.47,
    "pf": 1.499,
    "stability": 0.45,
+   "reason": "low_trades"
+  },
+  {
+   "strategy": "spike_follow",
+   "symbol": "BTCUSDT",
+   "tf": "15m",
+   "sharpe": 2.26,
+   "t": 2.07,
+   "pf": 1.164,
+   "stability": 0.27,
    "reason": "low_trades"
   },
   {
