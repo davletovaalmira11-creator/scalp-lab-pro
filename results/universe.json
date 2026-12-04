@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T02:29:43Z",
+ "updated": "2026-12-04T02:33:17Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "ok",
    "pm_lab": "ok",
    "scalp_worker": "stale",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-04T02:29:43Z",
-  "age_s": 0.0
+  "age_s": 215.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-04T02:24:41Z",
-  "age_s": 302.0
+  "age_s": 517.0
  },
  "scalp": {
   "done": 2692,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-04T00:34:07Z",
-  "age_s": 6936.0,
+  "age_s": 7151.0,
   "paper": {
    "equity": 943.36,
    "pnl_pct": -5.66,
@@ -201,10 +201,10 @@
   "open": 8,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 52593.3,
-    "atr": 585.1428571428561,
+    "price": 52244.8,
+    "atr": 547.9142857142849,
     "sig": {
-     "ema_cross": -1,
+     "ema_cross": 0,
      "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
@@ -213,20 +213,20 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1601.68,
-    "atr": 12.387142857142846,
+    "price": 1601.37,
+    "atr": 11.301428571428541,
     "sig": {
-     "ema_cross": -1,
+     "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": 0,
+     "rsi_revert": 1,
      "donchian_break": 0,
      "sma_revert": 0
     },
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 68.83,
-    "atr": 0.5942857142857149,
+    "price": 68.51,
+    "atr": 0.5114285714285722,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -321,8 +321,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-04T01:35:21Z",
-  "age_s": 3262.0
+  "updated": "2026-12-04T02:33:17Z",
+  "age_s": 1.0
  },
  "clob": {
   "mode": "off",
@@ -331,6 +331,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-04T01:35:35Z",
-  "age_s": 3248.0
+  "age_s": 3463.0
  }
 }
