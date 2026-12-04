@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-04T13:58:33Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 5,
+   "err": null
+  },
+  {
    "ts": "2026-12-04T12:37:27Z",
    "best": {},
    "portfolio": [],
@@ -452,30 +459,23 @@
    "portfolio": [],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-02T08:28:08Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-04T12:37:27Z",
+ "updated": "2026-12-04T13:58:33Z",
  "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "ema_cross",
-   "is_ret": -10.88,
+   "is_ret": -10.23,
    "oos_ret": -3.59,
-   "trades": 25,
+   "trades": 26,
    "portfolio": false
   },
   {
    "strategy": "momentum",
-   "is_ret": -11.27,
-   "oos_ret": 8.74,
-   "trades": 40,
+   "is_ret": -12.91,
+   "oos_ret": 7.13,
+   "trades": 41,
    "portfolio": false
   },
   {
@@ -487,16 +487,16 @@
   },
   {
    "strategy": "donchian_break",
-   "is_ret": -5.06,
-   "oos_ret": 6.09,
-   "trades": 29,
+   "is_ret": -6.15,
+   "oos_ret": 7.0,
+   "trades": 31,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": -6.08,
+   "is_ret": -3.78,
    "oos_ret": -1.36,
-   "trades": 24,
+   "trades": 27,
    "portfolio": false
   }
  ],
@@ -504,24 +504,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 2.466,
+   "okx_mom_pct": 1.941,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-04T12:37:27Z"
+   "ts": "2026-12-04T13:58:33Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 2.245,
+   "okx_mom_pct": 1.348,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-04T12:37:27Z"
+   "ts": "2026-12-04T13:58:33Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": -0.375,
+   "okx_mom_pct": -1.148,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-04T12:37:27Z"
+   "ts": "2026-12-04T13:58:33Z"
   }
  ],
  "golden": [
@@ -543,7 +543,7 @@
   {
    "src": "walk-forward bt",
    "name": "funding_revert ARBUSDT 1m",
-   "note": "OOS PF 1.033, Sharpe 2.532"
+   "note": "OOS PF 1.029, Sharpe 2.182"
   },
   {
    "src": "walk-forward bt",
