@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:24:21Z",
+ "updated": "2026-12-04T09:37:44Z",
  "health": {
   "overall": "degraded",
   "modules": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-04T08:53:13Z",
-  "age_s": 1868.0
+  "age_s": 2672.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,24 +38,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-04T08:12:03Z",
-  "age_s": 4338.0
+  "age_s": 5142.0
  },
  "scalp": {
   "done": 2692,
   "total": 2692,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-04T08:18:07Z",
-  "age_s": 3974.0,
+  "updated": "2026-12-04T09:37:33Z",
+  "age_s": 12.0,
   "paper": {
-   "equity": 960.4,
-   "pnl_pct": -3.96,
+   "equity": 978.05,
+   "pnl_pct": -2.19,
    "trades": 300,
    "winrate": 59.7,
-   "open": 0,
-   "tops": 4
+   "open": 2,
+   "tops": 5
   },
-  "paper_updated": "2026-12-04T08:18:14Z",
+  "paper_updated": "2026-12-04T09:37:44Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -115,23 +115,23 @@
     "usd_per_month_1000": "53.35"
    },
    {
-    "strategy": "wick_vol",
-    "symbol": "OPUSDT",
-    "tf": "15m",
-    "oos_sharpe": "2.223",
-    "oos_pf": "1.074",
-    "oos_t": "2.04",
-    "trades": "494",
-    "param_stability": "0.32",
-    "is_sharpe_avg": "4.65",
-    "folds": "22",
+    "strategy": "streak_bb",
+    "symbol": "SUIUSDT",
+    "tf": "5m",
+    "oos_sharpe": "1.839",
+    "oos_pf": "1.018",
+    "oos_t": "1.75",
+    "trades": "2537",
+    "param_stability": "0.36",
+    "is_sharpe_avg": "3.02",
+    "folds": "47",
     "fee_mode": "maker",
-    "maker_sharpe": "2.223086423192906",
-    "maker_pf": "1.0742545027191663",
-    "daily_pct": "0.001961",
-    "monthly_pct": "0.060542",
-    "trades_per_day": "1.35",
-    "usd_per_month_1000": "60.54"
+    "maker_sharpe": "1.8385225030642918",
+    "maker_pf": "1.0182821444892423",
+    "daily_pct": "0.002395",
+    "monthly_pct": "0.074388",
+    "trades_per_day": "6.95",
+    "usd_per_month_1000": "74.39"
    },
    {
     "strategy": "vol_burst_revert",
@@ -173,22 +173,22 @@
    },
    {
     "strategy": "streak_bb",
-    "symbol": "SUIUSDT",
+    "symbol": "LTCUSDT",
     "tf": "5m",
-    "oos_sharpe": "1.364",
-    "oos_pf": "1.013",
-    "oos_t": "1.29",
-    "trades": "2449",
-    "param_stability": "0.43",
-    "is_sharpe_avg": "2.93",
+    "oos_sharpe": "1.38",
+    "oos_pf": "1.014",
+    "oos_t": "1.31",
+    "trades": "2401",
+    "param_stability": "0.4",
+    "is_sharpe_avg": "4.12",
     "folds": "47",
     "fee_mode": "maker",
-    "maker_sharpe": "1.3638949579438342",
-    "maker_pf": "1.013479144426747",
-    "daily_pct": "0.00196",
-    "monthly_pct": "0.060507",
-    "trades_per_day": "6.71",
-    "usd_per_month_1000": "60.51"
+    "maker_sharpe": "1.3796454760628332",
+    "maker_pf": "1.0138965522534376",
+    "daily_pct": "0.001451",
+    "monthly_pct": "0.044461",
+    "trades_per_day": "6.58",
+    "usd_per_month_1000": "44.46"
    },
    {
     "strategy": "bb_maker",
@@ -208,6 +208,25 @@
     "monthly_pct": "0.0605",
     "trades_per_day": "6.14",
     "usd_per_month_1000": "60.5"
+   },
+   {
+    "strategy": "wick_vol",
+    "symbol": "OPUSDT",
+    "tf": "15m",
+    "oos_sharpe": "1.116",
+    "oos_pf": "1.04",
+    "oos_t": "2.05",
+    "trades": "1798",
+    "param_stability": "0.36",
+    "is_sharpe_avg": "2.27",
+    "folds": "22",
+    "fee_mode": "maker",
+    "maker_sharpe": "1.1157849573403054",
+    "maker_pf": "1.0403511102668785",
+    "daily_pct": "0.000807",
+    "monthly_pct": "0.0245",
+    "trades_per_day": "1.23",
+    "usd_per_month_1000": "24.5"
    }
   ]
  },
@@ -321,7 +340,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-04T08:57:32Z",
-  "age_s": 1609.0
+  "age_s": 2413.0
  },
  "clob": {
   "mode": "off",
@@ -330,6 +349,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-04T09:24:21Z",
-  "age_s": 0.0
+  "age_s": 804.0
  }
 }
