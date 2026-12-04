@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-04T08:55:07Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 5,
+   "err": null
+  },
+  {
    "ts": "2026-12-04T07:34:15Z",
    "best": {},
    "portfolio": [],
@@ -496,65 +503,44 @@
    ],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-01T23:47:49Z",
-   "best": {
-    "ema_fast": 12,
-    "ema_slow": 26,
-    "sl_atr": 1.5,
-    "tp_atr": 3.0,
-    "is_ret": 0.14,
-    "oos_ret": 2.04,
-    "trades": 22,
-    "active_strategies": [
-     "ema_cross"
-    ],
-    "updated": "2026-12-01T23:47:49Z"
-   },
-   "portfolio": [
-    "ema_cross"
-   ],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-04T07:34:15Z",
+ "updated": "2026-12-04T08:55:07Z",
  "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "ema_cross",
-   "is_ret": -9.12,
-   "oos_ret": -4.28,
-   "trades": 28,
+   "is_ret": -9.16,
+   "oos_ret": -2.29,
+   "trades": 27,
    "portfolio": false
   },
   {
    "strategy": "momentum",
-   "is_ret": -14.29,
-   "oos_ret": 10.68,
+   "is_ret": -11.36,
+   "oos_ret": 12.83,
    "trades": 42,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": -1.11,
-   "oos_ret": 13.89,
-   "trades": 32,
+   "is_ret": -1.74,
+   "oos_ret": 11.32,
+   "trades": 33,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
    "is_ret": -8.07,
-   "oos_ret": 4.36,
-   "trades": 32,
+   "oos_ret": 8.75,
+   "trades": 34,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
    "is_ret": -4.95,
-   "oos_ret": -0.89,
-   "trades": 22,
+   "oos_ret": 3.32,
+   "trades": 24,
    "portfolio": false
   }
  ],
@@ -562,24 +548,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": -0.711,
+   "okx_mom_pct": -1.217,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-04T07:34:15Z"
+   "ts": "2026-12-04T08:55:07Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -1.288,
+   "okx_mom_pct": -0.054,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-04T07:34:15Z"
+   "ts": "2026-12-04T08:55:07Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 0.31,
+   "okx_mom_pct": -0.165,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-04T07:34:15Z"
+   "ts": "2026-12-04T08:55:07Z"
   }
  ],
  "golden": [
@@ -600,13 +586,13 @@
   },
   {
    "src": "walk-forward bt",
-   "name": "funding_revert ARBUSDT 1m",
-   "note": "OOS PF 1.033, Sharpe 2.532"
+   "name": "bb_maker NEARUSDT 1m",
+   "note": "OOS PF 1.014, Sharpe 2.352"
   },
   {
    "src": "walk-forward bt",
-   "name": "bb_maker NEARUSDT 1m",
-   "note": "OOS PF 1.014, Sharpe 2.352"
+   "name": "funding_revert ARBUSDT 1m",
+   "note": "OOS PF 1.027, Sharpe 2.263"
   }
  ],
  "error": null
