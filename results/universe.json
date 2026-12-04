@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:32:00Z",
+ "updated": "2026-12-04T11:48:01Z",
  "health": {
   "overall": "degraded",
   "modules": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-04T10:58:55Z",
-  "age_s": 1986.0
+  "age_s": 2947.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,24 +38,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-04T11:07:27Z",
-  "age_s": 1474.0
+  "age_s": 2435.0
  },
  "scalp": {
   "done": 2692,
   "total": 2692,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-04T10:43:40Z",
-  "age_s": 2901.0,
+  "updated": "2026-12-04T11:47:47Z",
+  "age_s": 15.0,
   "paper": {
    "equity": 974.99,
    "pnl_pct": -2.5,
    "trades": 300,
    "winrate": 60.0,
    "open": 0,
-   "tops": 3
+   "tops": 4
   },
-  "paper_updated": "2026-12-04T10:43:50Z",
+  "paper_updated": "2026-12-04T11:48:01Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -80,20 +80,20 @@
     "strategy": "funding_revert",
     "symbol": "ARBUSDT",
     "tf": "1m",
-    "oos_sharpe": "2.182",
-    "oos_pf": "1.029",
-    "oos_t": "1.42",
-    "trades": "712",
-    "param_stability": "0.52",
-    "is_sharpe_avg": "3.8",
+    "oos_sharpe": "2.532",
+    "oos_pf": "1.033",
+    "oos_t": "1.65",
+    "trades": "754",
+    "param_stability": "0.48",
+    "is_sharpe_avg": "3.61",
     "folds": "31",
     "fee_mode": "maker",
-    "maker_sharpe": "2.181507952340698",
-    "maker_pf": "1.0287399553780416",
-    "daily_pct": "0.00159",
-    "monthly_pct": "0.048828",
-    "trades_per_day": "3.96",
-    "usd_per_month_1000": "48.83"
+    "maker_sharpe": "2.5317554943727765",
+    "maker_pf": "1.0327086135900196",
+    "daily_pct": "0.001785",
+    "monthly_pct": "0.054953",
+    "trades_per_day": "4.19",
+    "usd_per_month_1000": "54.95"
    },
    {
     "strategy": "wick_vol",
@@ -302,7 +302,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-04T11:26:24Z",
-  "age_s": 337.0
+  "age_s": 1298.0
  },
  "clob": {
   "mode": "off",
@@ -311,6 +311,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-04T11:32:00Z",
-  "age_s": 1.0
+  "age_s": 962.0
  }
 }
