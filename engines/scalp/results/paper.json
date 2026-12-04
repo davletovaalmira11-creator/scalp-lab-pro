@@ -4204,31 +4204,14 @@
    "reason": "flat signal"
   }
  ],
- "updated": "2026-12-04T11:48:01Z",
- "runs": 477,
+ "updated": "2026-12-04T12:55:28Z",
+ "runs": 478,
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-04 11:30:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-04 11:40:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-04 11:30:00",
-  "funding_revert-ARBUSDT-1m": "2026-12-04 11:46:00"
+  "wick_vol-OPUSDT-15m": "2026-12-04 12:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-04 12:50:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-04 12:30:00"
  },
  "tops": [
-  {
-   "key": "funding_revert-ARBUSDT-1m",
-   "strategy": "funding_revert",
-   "symbol": "ARBUSDT",
-   "tf": "1m",
-   "params": {
-    "h": 30,
-    "z": 1.5
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.53,
-   "score": 2.53,
-   "signal": 0.0,
-   "sig_last": "",
-   "sig_pct": 0.0
-  },
   {
    "key": "wick_vol-AVAXUSDT-15m",
    "strategy": "wick_vol",
@@ -4292,10 +4275,10 @@
   "total": 1860,
   "low_trades": 348,
   "low_folds": 0,
-  "low_pf": 1426,
+  "low_pf": 1427,
   "low_t": 82,
   "no_params": 0,
-  "admitted": 4
+  "admitted": 3
  },
  "candidates": [
   {
@@ -4379,6 +4362,16 @@
    "reason": "low_trades"
   },
   {
+   "strategy": "funding_revert",
+   "symbol": "ARBUSDT",
+   "tf": "1m",
+   "sharpe": 2.18,
+   "t": 1.42,
+   "pf": 1.029,
+   "stability": 0.52,
+   "reason": "low_t"
+  },
+  {
    "strategy": "spike_revert",
    "symbol": "LTCUSDT",
    "tf": "15m",
@@ -4406,16 +4399,6 @@
    "t": 1.8,
    "pf": 1.184,
    "stability": 0.32,
-   "reason": "low_trades"
-  },
-  {
-   "strategy": "squeeze_pop",
-   "symbol": "XRPUSDT",
-   "tf": "5m",
-   "sharpe": 1.88,
-   "t": 1.78,
-   "pf": 1.084,
-   "stability": 0.3,
    "reason": "low_trades"
   }
  ]
