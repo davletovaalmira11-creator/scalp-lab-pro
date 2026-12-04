@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:44:09Z",
+ "updated": "2026-12-04T20:57:27Z",
  "health": {
   "overall": "ok",
   "modules": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-04T20:44:09Z",
-  "age_s": 1.0
+  "age_s": 799.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-04T20:15:34Z",
-  "age_s": 1716.0
+  "age_s": 2514.0
  },
  "scalp": {
   "done": 2692,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-04T19:55:17Z",
-  "age_s": 2933.0,
+  "age_s": 3731.0,
   "paper": {
    "equity": 963.95,
    "pnl_pct": -3.6,
@@ -217,11 +217,11 @@
   "equity": 1003.13,
   "pnl_pct": 0.313,
   "trades": 100,
-  "open": 3,
+  "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 48647.1,
-    "atr": 672.6571428571426,
+    "price": 48664.4,
+    "atr": 704.4928571428567,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -232,24 +232,24 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1534.2,
-    "atr": 17.027857142857183,
-    "sig": {
-     "ema_cross": 0,
-     "momentum": 0,
-     "rsi_revert": 1,
-     "donchian_break": 0,
-     "sma_revert": -1
-    },
-    "err": null
-   },
-   "SOL-USDT-SWAP": {
-    "price": 61.8,
-    "atr": 0.8442857142857133,
+    "price": 1535.8,
+    "atr": 17.468571428571472,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
      "rsi_revert": 0,
+     "donchian_break": 0,
+     "sma_revert": 0
+    },
+    "err": null
+   },
+   "SOL-USDT-SWAP": {
+    "price": 62.08,
+    "atr": 0.889285714285714,
+    "sig": {
+     "ema_cross": 0,
+     "momentum": 0,
+     "rsi_revert": 1,
      "donchian_break": 0,
      "sma_revert": 0
     },
@@ -286,12 +286,22 @@
     "tp": 1491.630357142857,
     "sl": 1576.769642857143,
     "opened": "2026-12-04T20:40:12Z"
+   },
+   "rsi_revert|SOL-USDT-SWAP": {
+    "strategy": "rsi_revert",
+    "inst": "SOL-USDT-SWAP",
+    "side": 1,
+    "entry": 62.08,
+    "sz": 0.08054123711340207,
+    "tp": 64.30321428571429,
+    "sl": 59.856785714285714,
+    "opened": "2026-12-04T20:57:08Z"
    }
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-04T20:40:12Z",
-  "age_s": 238.0
+  "updated": "2026-12-04T20:57:08Z",
+  "age_s": 20.0
  },
  "clob": {
   "mode": "off",
@@ -299,7 +309,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-04T20:37:28Z",
-  "age_s": 402.0
+  "updated": "2026-12-04T20:57:25Z",
+  "age_s": 3.0
  }
 }
