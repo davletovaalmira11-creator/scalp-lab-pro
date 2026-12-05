@@ -1,5 +1,5 @@
 {
- "cash": 3647.4780274015297,
+ "cash": 3820.3782341215297,
  "positions": {
   "will-bitcoin-dip-to-50k-in-november-2026": {
    "question": "Will Bitcoin dip to $50,000 in November?",
@@ -24,18 +24,6 @@
    "usd": 220.16,
    "opened": "2026-12-03T09:26:36Z",
    "epoch": 1796289996.8329296
-  },
-  "will-satoshi-move-any-bitcoin-in-2026": {
-   "question": "Will Satoshi move any Bitcoin in 2026?",
-   "slug": "will-satoshi-move-any-bitcoin-in-2026",
-   "outcome": "No",
-   "strategy": "fav",
-   "entry": 0.8255,
-   "last": 0.8255,
-   "shares": 261.44,
-   "usd": 216.03,
-   "opened": "2026-12-05T11:33:30Z",
-   "epoch": 1796470410.6154249
   }
  },
  "closed": [
@@ -1585,6 +1573,18 @@
    "strategy": "fav",
    "opened": "2026-12-04T14:44:15Z",
    "closed": "2026-12-04T23:35:06Z",
+   "reason": "стоп-лосс -10%"
+  },
+  {
+   "question": "Will Satoshi move any Bitcoin in 2026?",
+   "slug": "will-satoshi-move-any-bitcoin-in-2026",
+   "outcome": "No",
+   "entry": 0.8255,
+   "exit": 0.662,
+   "ret_pct": -20.01,
+   "strategy": "fav",
+   "opened": "2026-12-05T11:33:30Z",
+   "closed": "2026-12-05T12:32:11Z",
    "reason": "стоп-лосс -10%"
   }
  ],
@@ -3984,9 +3984,13 @@
   [
    "2026-12-05T11:33:30Z",
    4320.42
+  ],
+  [
+   "2026-12-05T12:32:12Z",
+   4277.51
   ]
  ],
- "runs": 598,
+ "runs": 599,
  "done_keys": {
   "will-bitcoin-dip-to-50k-in-november-2026": "2026-11-24T21:35:57Z",
   "will-bitcoin-dip-to-45000-by-december-31-2026-674-923-755-971-998-525-926-245-316-517-544-589-965-923-986-841-815-224-586-231-289-533-573": "2026-12-02T13:38:44Z",
@@ -4624,15 +4628,15 @@
   }
  ],
  "stats": {
-  "equity": 4320.42,
-  "cash": 3647.48,
-  "open": 3,
-  "trades": 129,
+  "equity": 4277.51,
+  "cash": 3820.38,
+  "open": 2,
+  "trades": 130,
   "wins": 64,
-  "winrate": 49.6,
-  "pnl_pct": 332.04,
-  "updated": "2026-12-05T11:33:30Z",
-  "runs": 598,
+  "winrate": 49.2,
+  "pnl_pct": 327.75,
+  "updated": "2026-12-05T12:32:12Z",
+  "runs": 599,
   "sht_open": 0,
   "sht_trades": 125,
   "sht_pnl": 3443.21
