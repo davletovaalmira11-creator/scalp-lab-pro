@@ -12,6 +12,16 @@
     "tp": 48413.65357142857,
     "sl": 41798.546428571426,
     "opened": "2026-12-05T00:32:24Z"
+   },
+   "momentum|ETH-USDT-SWAP": {
+    "strategy": "momentum",
+    "inst": "ETH-USDT-SWAP",
+    "side": 1,
+    "entry": 1394.36,
+    "sz": 0.0035858745230786886,
+    "tp": 1447.5760714285714,
+    "sl": 1341.1439285714284,
+    "opened": "2026-12-05T03:47:11Z"
    }
   },
   "trades": [
@@ -1122,7 +1132,7 @@
    "pnl": 1.4032,
    "trades": 86,
    "wins": 37,
-   "open": 0
+   "open": 1
   },
   "donchian_break": {
    "pnl": 0.7322,
@@ -1155,7 +1165,7 @@
  "start_equity": 1000.0,
  "pnl_pct": 0.286,
  "trades": 100,
- "open": 1,
+ "open": 2,
  "recent_trades": [
   {
    "ts": "2026-12-04T23:30:21Z",
@@ -1722,8 +1732,8 @@
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 44133.9,
-   "atr": 974.4357142857142,
+   "price": 44187.7,
+   "atr": 904.057142857143,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1734,11 +1744,11 @@
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1392.37,
-   "atr": 23.219999999999978,
+   "price": 1394.36,
+   "atr": 21.286428571428555,
    "sig": {
     "ema_cross": 0,
-    "momentum": 0,
+    "momentum": 1,
     "rsi_revert": 0,
     "donchian_break": 0,
     "sma_revert": 0
@@ -1746,8 +1756,8 @@
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "price": 56.22,
-   "atr": 1.106428571428572,
+   "price": 56.67,
+   "atr": 1.0221428571428584,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1758,5 +1768,5 @@
    "err": null
   }
  },
- "updated": "2026-12-05T03:01:52Z"
+ "updated": "2026-12-05T03:47:11Z"
 }
