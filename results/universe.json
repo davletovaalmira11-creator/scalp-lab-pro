@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T20:53:23Z",
+ "updated": "2026-12-05T21:15:28Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "stale",
-   "pm_trader": "stale"
+   "okx_trader": "ok",
+   "pm_trader": "ok"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-05T20:30:19Z",
-  "age_s": 1384.0
+  "age_s": 2710.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-05T19:38:26Z",
-  "age_s": 4497.0
+  "age_s": 5823.0
  },
  "scalp": {
   "done": 2692,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-05T20:35:53Z",
-  "age_s": 1050.0,
+  "age_s": 2376.0,
   "paper": {
    "equity": 785.19,
    "pnl_pct": -21.48,
@@ -220,11 +220,11 @@
   "open": 0,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 43409.7,
-    "atr": 668.0285714285716,
+    "price": 43372.1,
+    "atr": 445.2714285714293,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": -1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -232,8 +232,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1320.61,
-    "atr": 20.510714285714307,
+    "price": 1329.82,
+    "atr": 13.572142857142873,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -244,8 +244,8 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 56.6,
-    "atr": 0.7085714285714266,
+    "price": 56.64,
+    "atr": 0.5114285714285701,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -259,8 +259,8 @@
   "paper_positions": {},
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-05T20:27:27Z",
-  "age_s": 1556.0
+  "updated": "2026-12-05T21:15:13Z",
+  "age_s": 16.0
  },
  "clob": {
   "mode": "off",
@@ -268,7 +268,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-05T20:22:11Z",
-  "age_s": 1872.0
+  "updated": "2026-12-05T21:15:27Z",
+  "age_s": 2.0
  }
 }
