@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T06:03:24Z",
+ "updated": "2026-12-05T06:04:24Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "ok"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-05T05:29:24Z",
-  "age_s": 2041.0
+  "age_s": 2100.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-05T05:12:17Z",
-  "age_s": 3068.0
+  "age_s": 3127.0
  },
  "scalp": {
   "done": 2692,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-05T05:45:19Z",
-  "age_s": 1086.0,
+  "age_s": 1145.0,
   "paper": {
    "equity": 919.43,
    "pnl_pct": -8.06,
@@ -220,11 +220,11 @@
   "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 44730.5,
-    "atr": 750.5214285714293,
+    "price": 44487.7,
+    "atr": 570.2500000000006,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": 1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -232,8 +232,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1406.65,
-    "atr": 19.47214285714285,
+    "price": 1401.0,
+    "atr": 14.767142857142874,
     "sig": {
      "ema_cross": 0,
      "momentum": 1,
@@ -244,11 +244,11 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 57.3,
-    "atr": 0.9207142857142857,
+    "price": 57.13,
+    "atr": 0.7214285714285705,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": 1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": -1
@@ -300,8 +300,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-05T05:05:49Z",
-  "age_s": 3456.0
+  "updated": "2026-12-05T06:04:24Z",
+  "age_s": 0.0
  },
  "clob": {
   "mode": "off",
@@ -310,6 +310,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-05T05:59:47Z",
-  "age_s": 218.0
+  "age_s": 277.0
  }
 }
