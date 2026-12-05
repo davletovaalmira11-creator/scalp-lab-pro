@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T01:26:41Z",
+ "updated": "2026-12-05T01:28:44Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "stale",
-   "pm_trader": "stale"
+   "okx_trader": "ok",
+   "pm_trader": "ok"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-05T00:37:08Z",
-  "age_s": 2973.0
+  "age_s": 3097.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-05T00:40:59Z",
-  "age_s": 2742.0
+  "age_s": 2866.0
  },
  "scalp": {
   "done": 2692,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-05T00:17:07Z",
-  "age_s": 4174.0,
+  "age_s": 4298.0,
   "paper": {
    "equity": 963.02,
    "pnl_pct": -3.7,
@@ -220,20 +220,20 @@
   "open": 1,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 45106.1,
-    "atr": 1323.0214285714283,
+    "price": 44160.0,
+    "atr": 1434.6357142857134,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": 1,
+     "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
     },
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1414.21,
-    "atr": 35.68785714285715,
+    "price": 1384.82,
+    "atr": 36.471428571428596,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -244,8 +244,8 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 56.7,
-    "atr": 1.856428571428571,
+    "price": 55.72,
+    "atr": 1.9642857142857137,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -270,8 +270,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-05T00:32:24Z",
-  "age_s": 3257.0
+  "updated": "2026-12-05T01:28:24Z",
+  "age_s": 21.0
  },
  "clob": {
   "mode": "off",
@@ -279,7 +279,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-05T00:31:40Z",
-  "age_s": 3301.0
+  "updated": "2026-12-05T01:28:42Z",
+  "age_s": 3.0
  }
 }
