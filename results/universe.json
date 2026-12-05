@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:24:29Z",
+ "updated": "2026-12-05T23:45:21Z",
  "health": {
   "overall": "degraded",
   "modules": {
@@ -7,7 +7,7 @@
    "pm_lab": "ok",
    "scalp_worker": "stale",
    "okx_trader": "ok",
-   "pm_trader": "ok"
+   "pm_trader": "stale"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-05T22:13:18Z",
-  "age_s": 4271.0
+  "age_s": 5524.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-05T23:24:29Z",
-  "age_s": 0.0
+  "age_s": 1253.0
  },
  "scalp": {
   "done": 2692,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-05T21:32:34Z",
-  "age_s": 6715.0,
+  "age_s": 7968.0,
   "paper": {
    "equity": 798.39,
    "pnl_pct": -20.16,
@@ -220,8 +220,8 @@
   "open": 0,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 43063.6,
-    "atr": 413.72142857142796,
+    "price": 42848.9,
+    "atr": 375.64285714285717,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -232,11 +232,11 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1325.32,
-    "atr": 11.911428571428587,
+    "price": 1322.12,
+    "atr": 11.140000000000002,
     "sig": {
-     "ema_cross": -1,
-     "momentum": 1,
+     "ema_cross": 0,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -244,10 +244,10 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 56.22,
-    "atr": 0.5235714285714279,
+    "price": 56.27,
+    "atr": 0.4728571428571427,
     "sig": {
-     "ema_cross": -1,
+     "ema_cross": 0,
      "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
@@ -259,8 +259,8 @@
   "paper_positions": {},
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-05T23:09:57Z",
-  "age_s": 872.0
+  "updated": "2026-12-05T23:45:21Z",
+  "age_s": 1.0
  },
  "clob": {
   "mode": "off",
@@ -269,6 +269,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-05T23:10:14Z",
-  "age_s": 855.0
+  "age_s": 2108.0
  }
 }
