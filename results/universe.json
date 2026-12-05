@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-05T04:26:18Z",
+ "updated": "2026-12-05T04:45:53Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
+   "pm_worker": "stale",
    "pm_lab": "ok",
-   "scalp_worker": "stale",
-   "okx_trader": "ok",
-   "pm_trader": "ok"
+   "scalp_worker": "ok",
+   "okx_trader": "stale",
+   "pm_trader": "stale"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-05T04:26:18Z",
-  "age_s": 1.0
+  "age_s": 1176.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,24 +38,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-05T03:41:10Z",
-  "age_s": 2709.0
+  "age_s": 3884.0
  },
  "scalp": {
   "done": 2692,
   "total": 2692,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-05T02:50:26Z",
-  "age_s": 5753.0,
+  "updated": "2026-12-05T04:45:34Z",
+  "age_s": 20.0,
   "paper": {
-   "equity": 963.02,
-   "pnl_pct": -3.7,
+   "equity": 919.43,
+   "pnl_pct": -8.06,
    "trades": 300,
-   "winrate": 60.0,
-   "open": 5,
-   "tops": 6
+   "winrate": 60.3,
+   "open": 2,
+   "tops": 5
   },
-  "paper_updated": "2026-12-05T02:50:45Z",
+  "paper_updated": "2026-12-05T04:45:53Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -208,25 +208,6 @@
     "monthly_pct": "0.0605",
     "trades_per_day": "6.14",
     "usd_per_month_1000": "60.5"
-   },
-   {
-    "strategy": "wick_vol",
-    "symbol": "APTUSDT",
-    "tf": "15m",
-    "oos_sharpe": "1.186",
-    "oos_pf": "1.057",
-    "oos_t": "2.18",
-    "trades": "1753",
-    "param_stability": "0.5",
-    "is_sharpe_avg": "1.64",
-    "folds": "22",
-    "fee_mode": "maker",
-    "maker_sharpe": "1.1859517047972608",
-    "maker_pf": "1.057189890449977",
-    "daily_pct": "0.000743",
-    "monthly_pct": "0.022529",
-    "trades_per_day": "1.2",
-    "usd_per_month_1000": "22.53"
    }
   ]
  },
@@ -310,7 +291,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-05T04:03:35Z",
-  "age_s": 1364.0
+  "age_s": 2539.0
  },
  "clob": {
   "mode": "off",
@@ -319,6 +300,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-05T04:01:40Z",
-  "age_s": 1479.0
+  "age_s": 2654.0
  }
 }
