@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-05T16:15:46Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 5,
+   "err": null
+  },
+  {
    "ts": "2026-12-05T15:51:18Z",
    "best": {},
    "portfolio": [],
@@ -466,59 +473,23 @@
    ],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-04T01:35:37Z",
-   "best": {
-    "ema_fast": 5,
-    "ema_slow": 13,
-    "sl_atr": 2.0,
-    "tp_atr": 2.5,
-    "is_ret": 0.59,
-    "oos_ret": 7.33,
-    "trades": 23,
-    "active_strategies": [
-     "ema_cross",
-     "momentum",
-     "rsi_revert",
-     "donchian_break",
-     "sma_revert"
-    ],
-    "updated": "2026-12-04T01:35:37Z"
-   },
-   "portfolio": [
-    "ema_cross",
-    "momentum",
-    "rsi_revert",
-    "donchian_break",
-    "sma_revert"
-   ],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-05T15:51:18Z",
+ "updated": "2026-12-05T16:15:46Z",
  "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "rsi_revert",
-   "is_ret": 10.29,
-   "oos_ret": -36.66,
-   "trades": 27,
+   "is_ret": 12.77,
+   "oos_ret": -35.79,
+   "trades": 28,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
    "is_ret": 6.06,
-   "oos_ret": 3.78,
-   "trades": 33,
-   "portfolio": true
-  },
-  {
-   "strategy": "sma_revert",
-   "is_ret": 2.19,
-   "oos_ret": 13.93,
-   "trades": 17,
+   "oos_ret": 5.33,
+   "trades": 32,
    "portfolio": true
   }
  ],
@@ -526,24 +497,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 2.862,
+   "okx_mom_pct": 1.511,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-05T15:51:18Z"
+   "ts": "2026-12-05T16:15:46Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 1.118,
+   "okx_mom_pct": 0.684,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-05T15:51:18Z"
+   "ts": "2026-12-05T16:15:46Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 1.002,
+   "okx_mom_pct": 0.332,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-05T15:51:18Z"
+   "ts": "2026-12-05T16:15:46Z"
   }
  ],
  "golden": [
