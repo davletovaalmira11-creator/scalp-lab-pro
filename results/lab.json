@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T13:57:03Z",
+ "updated": "2026-12-06T21:49:39Z",
  "status": "ready",
  "status_note": "База достаточна. Подтверждённых OOS закономерностей: 2 из 8 гипотез.",
  "settled_this_run": 0,
  "backfilled": 0,
  "base_up_rate": 0.48,
  "data": {
-  "windows": 5030,
-  "settled": 5030,
+  "windows": 5016,
+  "settled": 5016,
   "snaps": 16995,
-  "span_h": 150.5,
-  "hist": 1008
+  "span_h": 148.8,
+  "hist": 994
  },
  "model": {
   "n": 416,
@@ -373,26 +373,26 @@
   {
    "tag": "sht15",
    "k": 1,
-   "n_up": 574,
+   "n_up": 568,
    "p_after_up": 0.636,
-   "n_dn": 631,
+   "n_dn": 623,
    "p_after_dn": 0.331
   },
   {
    "tag": "sht15",
    "k": 2,
-   "n_up": 365,
+   "n_up": 361,
    "p_after_up": 0.548,
-   "n_dn": 421,
-   "p_after_dn": 0.387
+   "n_dn": 416,
+   "p_after_dn": 0.385
   },
   {
    "tag": "sht15",
    "k": 3,
-   "n_up": 200,
-   "p_after_up": 0.6,
-   "n_dn": 258,
-   "p_after_dn": 0.333
+   "n_up": 198,
+   "p_after_up": 0.596,
+   "n_dn": 256,
+   "p_after_dn": 0.332
   },
   {
    "tag": "sht5",
@@ -542,14 +542,14 @@
   },
   {
    "hour": 20,
-   "n": 200,
-   "up_rate": 0.49,
+   "n": 192,
+   "up_rate": 0.5,
    "flag": false
   },
   {
    "hour": 21,
-   "n": 200,
-   "up_rate": 0.46,
+   "n": 194,
+   "up_rate": 0.454,
    "flag": false
   },
   {
@@ -567,12 +567,12 @@
  ],
  "streak_edge": {
   "probs": {
-   "after_up": 0.49,
-   "after_down": 0.49
+   "after_up": 0.492,
+   "after_down": 0.489
   },
   "n_est": {
-   "up": 1711,
-   "down": 1805
+   "up": 1709,
+   "down": 1797
   },
   "oos": {
    "n": 19,
@@ -739,9 +739,9 @@
   },
   {
    "name": "Стрик-эдж: рынок недооценивает моментум",
-   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.49, P(Up|после Down)=0.49",
-   "is_n": 3516,
-   "is_v": "P(up|up)=0.49",
+   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.492, P(Up|после Down)=0.489",
+   "is_n": 3506,
+   "is_v": "P(up|up)=0.492",
    "oos_n": 19,
    "oos_v": -0.287,
    "ok": false,
