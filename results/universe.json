@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T11:27:43Z",
+ "updated": "2026-12-07T12:19:55Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
+   "pm_worker": "stale",
    "pm_lab": "stale",
-   "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "scalp_worker": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-07T11:27:43Z",
-  "age_s": 0.0
+  "age_s": 3132.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-07T03:26:22Z",
-  "age_s": 28881.0
+  "age_s": 32013.0
  },
  "scalp": {
   "done": 2701,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-07T10:35:11Z",
-  "age_s": 3152.0,
+  "age_s": 6284.0,
   "paper": {
    "equity": 720.4,
    "pnl_pct": -27.96,
@@ -239,8 +239,8 @@
   "open": 0,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 47008.9,
-    "atr": 410.24285714285674,
+    "price": 47381.9,
+    "atr": 305.99285714285674,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -251,8 +251,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1466.38,
-    "atr": 12.585714285714337,
+    "price": 1473.01,
+    "atr": 9.20000000000003,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -263,11 +263,11 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 61.41,
-    "atr": 0.5514285714285724,
+    "price": 61.73,
+    "atr": 0.4214285714285723,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -278,8 +278,8 @@
   "paper_positions": {},
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-07T03:23:09Z",
-  "age_s": 29074.0
+  "updated": "2026-12-07T12:19:54Z",
+  "age_s": 1.0
  },
  "clob": {
   "mode": "off",
@@ -288,6 +288,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-07T08:09:37Z",
-  "age_s": 11886.0
+  "age_s": 15018.0
  }
 }
