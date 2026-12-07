@@ -1,35 +1,33 @@
 {
  "capital_start": 1000.0,
- "equity": 713.4454700934299,
+ "equity": 720.3986394699963,
  "positions": {
+  "bb_maker-NEARUSDT-1m": {
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "1m",
+   "signal": 1.0,
+   "entry": 2.823,
+   "opened": "2026-12-07 10:34:00",
+   "fee_mode": "maker",
+   "oos_sharpe": 2.35,
+   "last_ts": "2026-12-07 10:34:00",
+   "last_px": 2.823
+  },
   "streak_bb-SUIUSDT-5m": {
    "strategy": "streak_bb",
    "symbol": "SUIUSDT",
    "tf": "5m",
-   "signal": 1.0,
-   "entry": 0.5856,
-   "opened": "2026-12-07 01:25:00",
+   "signal": -1.0,
+   "entry": 0.5916,
+   "opened": "2026-12-07 02:00:00",
    "fee_mode": "maker",
-   "oos_sharpe": 1.73,
-   "last_ts": "2026-12-07 01:25:00",
-   "last_px": 0.5856
+   "oos_sharpe": 1.66,
+   "last_ts": "2026-12-07 10:30:00",
+   "last_px": 0.5941
   }
  },
  "closed": [
-  {
-   "key": "vol_burst_revert-ARBUSDT-5m",
-   "strategy": "vol_burst_revert",
-   "symbol": "ARBUSDT",
-   "tf": "5m",
-   "side": "short",
-   "entry": 0.1346,
-   "exit": 0.1311,
-   "pnl_pct": 2.5503,
-   "opened": "2026-11-16 14:30:00",
-   "closed_ts": "2026-11-17 00:35:00",
-   "fee_mode": "maker",
-   "reason": "flat signal"
-  },
   {
    "key": "streak_bb-SUIUSDT-5m",
    "strategy": "streak_bb",
@@ -4215,17 +4213,48 @@
    "closed_ts": "2026-12-07 01:30:00",
    "fee_mode": "maker",
    "reason": "rotated out"
+  },
+  {
+   "key": "streak_bb-SUIUSDT-5m",
+   "strategy": "streak_bb",
+   "symbol": "SUIUSDT",
+   "tf": "5m",
+   "side": "long",
+   "entry": 0.5856,
+   "exit": 0.5916,
+   "pnl_pct": 0.9746,
+   "opened": "2026-12-07 01:25:00",
+   "closed_ts": "2026-12-07 02:00:00",
+   "fee_mode": "maker",
+   "reason": "signal flip"
   }
  ],
- "updated": "2026-12-07T01:32:06Z",
- "runs": 512,
+ "updated": "2026-12-07T10:35:21Z",
+ "runs": 513,
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-07 01:15:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 01:25:00",
-  "wick_vol-APTUSDT-15m": "2026-12-07 01:15:00",
-  "streak_bb-SUIUSDT-5m": "2026-12-07 01:25:00"
+  "wick_vol-OPUSDT-15m": "2026-12-07 10:15:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-07 10:30:00",
+  "wick_vol-APTUSDT-15m": "2026-12-07 10:15:00",
+  "streak_bb-SUIUSDT-5m": "2026-12-07 10:30:00",
+  "bb_maker-NEARUSDT-1m": "2026-12-07 10:34:00"
  },
  "tops": [
+  {
+   "key": "bb_maker-NEARUSDT-1m",
+   "strategy": "bb_maker",
+   "symbol": "NEARUSDT",
+   "tf": "1m",
+   "params": {
+    "k": 2.5,
+    "n": 200
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 2.35,
+   "score": 2.17,
+   "signal": 1.0,
+   "sig_last": "2026-12-07 10:34:00",
+   "sig_pct": 27.72
+  },
   {
    "key": "wick_vol-APTUSDT-15m",
    "strategy": "wick_vol",
@@ -4256,25 +4285,9 @@
    "fee_mode": "maker",
    "oos_sharpe": 1.66,
    "score": 1.66,
-   "signal": 1.0,
-   "sig_last": "2026-12-07 01:25:00",
-   "sig_pct": 91.61
-  },
-  {
-   "key": "vol_burst_revert-ARBUSDT-5m",
-   "strategy": "vol_burst_revert",
-   "symbol": "ARBUSDT",
-   "tf": "5m",
-   "params": {
-    "h": 120,
-    "vz": 6.0
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.07,
-   "score": 1.64,
-   "signal": 0.0,
-   "sig_last": "2026-12-06 23:50:00",
-   "sig_pct": 43.82
+   "signal": -1.0,
+   "sig_last": "2026-12-07 10:30:00",
+   "sig_pct": 91.76
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -4291,25 +4304,41 @@
    "score": 1.63,
    "signal": 0.0,
    "sig_last": "2026-12-05 14:15:00",
-   "sig_pct": 12.25
+   "sig_pct": 10.86
+  },
+  {
+   "key": "vol_burst_revert-ARBUSDT-5m",
+   "strategy": "vol_burst_revert",
+   "symbol": "ARBUSDT",
+   "tf": "5m",
+   "params": {
+    "h": 120,
+    "vz": 6.0
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 1.8,
+   "score": 1.32,
+   "signal": 0.0,
+   "sig_last": "2026-12-06 23:50:00",
+   "sig_pct": 41.39
   }
  ],
  "stats": {
   "n_trades": 300,
   "wins": 174,
   "winrate": 58.0,
-  "equity": 713.45,
-  "pnl_pct": -28.66,
-  "open": 1
+  "equity": 720.4,
+  "pnl_pct": -27.96,
+  "open": 2
  },
  "filter_stats": {
   "total": 1860,
   "low_trades": 348,
   "low_folds": 0,
-  "low_pf": 1425,
+  "low_pf": 1424,
   "low_t": 83,
   "no_params": 0,
-  "admitted": 4
+  "admitted": 5
  },
  "candidates": [
   {
