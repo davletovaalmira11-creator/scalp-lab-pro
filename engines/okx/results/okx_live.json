@@ -2,7 +2,28 @@
  "paper": {
   "equity": 1002.1781034772494,
   "start": 1000.0,
-  "positions": {},
+  "positions": {
+   "momentum|BTC-USDT-SWAP": {
+    "strategy": "momentum",
+    "inst": "BTC-USDT-SWAP",
+    "side": -1,
+    "entry": 47442.2,
+    "sz": 0.00010539140259094225,
+    "tp": 47007.885714285716,
+    "sl": 47876.51428571428,
+    "opened": "2026-12-08T13:31:56Z"
+   },
+   "momentum|ETH-USDT-SWAP": {
+    "strategy": "momentum",
+    "inst": "ETH-USDT-SWAP",
+    "side": -1,
+    "entry": 1444.44,
+    "sz": 0.0034615491124588074,
+    "tp": 1430.5257142857142,
+    "sl": 1458.3542857142859,
+    "opened": "2026-12-08T13:31:56Z"
+   }
+  },
   "trades": [
    {
     "ts": "2026-12-05T18:35:33Z",
@@ -1111,7 +1132,7 @@
    "pnl": 0.9666,
    "trades": 88,
    "wins": 37,
-   "open": 0
+   "open": 2
   },
   "donchian_break": {
    "pnl": 0.6526,
@@ -1144,7 +1165,7 @@
  "start_equity": 1000.0,
  "pnl_pct": 0.218,
  "trades": 100,
- "open": 0,
+ "open": 2,
  "recent_trades": [
   {
    "ts": "2026-12-05T18:35:33Z",
@@ -1703,36 +1724,36 @@
  },
  "params_source": "evolve",
  "active_strategies": [
-  "donchian_break"
+  "momentum"
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 46925.5,
-   "atr": 313.00714285714275,
+   "price": 47442.2,
+   "atr": 217.15714285714213,
    "sig": {
     "ema_cross": 0,
-    "momentum": 0,
-    "rsi_revert": 1,
+    "momentum": -1,
+    "rsi_revert": 0,
     "donchian_break": 0,
-    "sma_revert": -1
+    "sma_revert": 0
    },
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1436.42,
-   "atr": 9.189285714285688,
+   "price": 1444.44,
+   "atr": 6.9571428571428635,
    "sig": {
     "ema_cross": 0,
-    "momentum": 0,
-    "rsi_revert": 1,
+    "momentum": -1,
+    "rsi_revert": 0,
     "donchian_break": 0,
-    "sma_revert": -1
+    "sma_revert": 0
    },
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "price": 59.41,
-   "atr": 0.35214285714285765,
+   "price": 59.87,
+   "atr": 0.32071428571428534,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1743,5 +1764,5 @@
    "err": null
   }
  },
- "updated": "2026-12-08T03:29:30Z"
+ "updated": "2026-12-08T13:31:56Z"
 }
