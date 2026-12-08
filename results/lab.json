@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-07T14:13:48Z",
+ "updated": "2026-12-08T03:48:16Z",
  "status": "ready",
  "status_note": "База достаточна. Подтверждённых OOS закономерностей: 2 из 8 гипотез.",
  "settled_this_run": 0,
  "backfilled": 0,
- "base_up_rate": 0.479,
+ "base_up_rate": 0.48,
  "data": {
-  "windows": 4886,
-  "settled": 4886,
+  "windows": 4776,
+  "settled": 4776,
   "snaps": 16995,
-  "span_h": 132.5,
-  "hist": 864
+  "span_h": 118.8,
+  "hist": 754
  },
  "model": {
   "n": 416,
@@ -373,26 +373,26 @@
   {
    "tag": "sht15",
    "k": 1,
-   "n_up": 498,
-   "p_after_up": 0.633,
-   "n_dn": 563,
-   "p_after_dn": 0.325
+   "n_up": 450,
+   "p_after_up": 0.638,
+   "n_dn": 501,
+   "p_after_dn": 0.323
   },
   {
    "tag": "sht15",
    "k": 2,
-   "n_up": 315,
-   "p_after_up": 0.543,
-   "n_dn": 379,
-   "p_after_dn": 0.383
+   "n_up": 287,
+   "p_after_up": 0.554,
+   "n_dn": 338,
+   "p_after_dn": 0.382
   },
   {
    "tag": "sht15",
    "k": 3,
-   "n_up": 171,
-   "p_after_up": 0.591,
-   "n_dn": 234,
-   "p_after_dn": 0.329
+   "n_up": 159,
+   "p_after_up": 0.597,
+   "n_dn": 209,
+   "p_after_dn": 0.325
   },
   {
    "tag": "sht5",
@@ -422,26 +422,26 @@
  "hours": [
   {
    "hour": 0,
-   "n": 192,
-   "up_rate": 0.474,
+   "n": 184,
+   "up_rate": 0.484,
    "flag": false
   },
   {
    "hour": 1,
-   "n": 192,
-   "up_rate": 0.438,
+   "n": 184,
+   "up_rate": 0.44,
    "flag": false
   },
   {
    "hour": 2,
-   "n": 190,
-   "up_rate": 0.468,
+   "n": 182,
+   "up_rate": 0.467,
    "flag": false
   },
   {
    "hour": 3,
-   "n": 184,
-   "up_rate": 0.457,
+   "n": 178,
+   "up_rate": 0.455,
    "flag": false
   },
   {
@@ -506,85 +506,85 @@
   },
   {
    "hour": 14,
-   "n": 228,
-   "up_rate": 0.535,
+   "n": 220,
+   "up_rate": 0.532,
    "flag": false
   },
   {
    "hour": 15,
-   "n": 215,
-   "up_rate": 0.465,
+   "n": 207,
+   "up_rate": 0.483,
    "flag": false
   },
   {
    "hour": 16,
-   "n": 192,
-   "up_rate": 0.438,
+   "n": 184,
+   "up_rate": 0.44,
    "flag": false
   },
   {
    "hour": 17,
-   "n": 192,
+   "n": 184,
    "up_rate": 0.505,
    "flag": false
   },
   {
    "hour": 18,
-   "n": 192,
-   "up_rate": 0.531,
+   "n": 184,
+   "up_rate": 0.522,
    "flag": false
   },
   {
    "hour": 19,
-   "n": 192,
-   "up_rate": 0.448,
+   "n": 184,
+   "up_rate": 0.451,
    "flag": false
   },
   {
    "hour": 20,
-   "n": 192,
-   "up_rate": 0.5,
+   "n": 184,
+   "up_rate": 0.522,
    "flag": false
   },
   {
    "hour": 21,
-   "n": 192,
-   "up_rate": 0.448,
+   "n": 184,
+   "up_rate": 0.435,
    "flag": false
   },
   {
    "hour": 22,
-   "n": 192,
-   "up_rate": 0.479,
+   "n": 184,
+   "up_rate": 0.484,
    "flag": false
   },
   {
    "hour": 23,
-   "n": 192,
-   "up_rate": 0.516,
+   "n": 184,
+   "up_rate": 0.505,
    "flag": false
   }
  ],
  "streak_edge": {
   "probs": {
-   "after_up": 0.49,
-   "after_down": 0.486
+   "after_up": 0.491,
+   "after_down": 0.484
   },
   "n_est": {
-   "up": 1661,
-   "down": 1754
+   "up": 1622,
+   "down": 1716
   },
   "oos": {
-   "n": 15,
-   "winrate": 26.7,
-   "ev": -0.097
+   "n": 14,
+   "winrate": 35.7,
+   "ev": 0.119
   },
   "trades": [
    {
-    "t": 1794397178,
-    "win": 0,
-    "pnl": -1.0,
-    "px": 0.265,
+    "t": 1794408556,
+    "win": 1,
+    "pnl": 1.128,
+    "px": 0.465,
     "tag": "sht15"
    },
    {
@@ -739,11 +739,11 @@
   },
   {
    "name": "Стрик-эдж: рынок недооценивает моментум",
-   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.49, P(Up|после Down)=0.486",
-   "is_n": 3415,
-   "is_v": "P(up|up)=0.49",
-   "oos_n": 15,
-   "oos_v": -0.097,
+   "note": "вероятности из старых 70% данных, сделки только на новых 30%; P(Up|после Up)=0.491, P(Up|после Down)=0.484",
+   "is_n": 3338,
+   "is_v": "P(up|up)=0.491",
+   "oos_n": 14,
+   "oos_v": 0.119,
    "ok": false,
    "status": "⏳ копим данные"
   }
