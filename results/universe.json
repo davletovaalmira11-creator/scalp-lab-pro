@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-08T14:57:21Z",
+ "updated": "2026-12-08T15:28:05Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
-   "pm_lab": "stale",
+   "pm_lab": "ok",
    "scalp_worker": "stale",
-   "okx_trader": "ok",
-   "pm_trader": "ok"
+   "okx_trader": "stale",
+   "pm_trader": "stale"
   }
  },
  "pm": {
@@ -25,20 +25,20 @@
    "acc": 51.2
   },
   "updated": "2026-12-08T11:20:31Z",
-  "age_s": 13010.0
+  "age_s": 14855.0
  },
  "pm_lab": {
   "status": "ready",
   "status_note": "База достаточна. Подтверждённых OOS закономерностей: 2 из 8 гипотез.",
-  "windows": 4776,
-  "settled": 4776,
+  "windows": 4324,
+  "settled": 4324,
   "snaps": 16995,
   "golden": [
    "Модель точнее монетки",
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
-  "updated": "2026-12-08T03:48:16Z",
-  "age_s": 40145.0
+  "updated": "2026-12-08T15:28:05Z",
+  "age_s": 1.0
  },
  "scalp": {
   "done": 2701,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-08T11:02:06Z",
-  "age_s": 14115.0,
+  "age_s": 15960.0,
   "paper": {
    "equity": 777.74,
    "pnl_pct": -22.23,
@@ -279,7 +279,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-08T14:57:02Z",
-  "age_s": 19.0
+  "age_s": 1864.0
  },
  "clob": {
   "mode": "off",
@@ -288,6 +288,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-08T14:57:19Z",
-  "age_s": 2.0
+  "age_s": 1847.0
  }
 }
