@@ -1,6 +1,35 @@
 {
  "history": [
   {
+   "ts": "2026-12-09T05:38:06Z",
+   "best": {
+    "ema_fast": 5,
+    "ema_slow": 13,
+    "sl_atr": 2.0,
+    "tp_atr": 2.5,
+    "is_ret": 6.44,
+    "oos_ret": 7.64,
+    "trades": 20,
+    "active_strategies": [
+     "ema_cross",
+     "momentum",
+     "rsi_revert",
+     "donchian_break",
+     "sma_revert"
+    ],
+    "updated": "2026-12-09T05:38:05Z"
+   },
+   "portfolio": [
+    "ema_cross",
+    "momentum",
+    "rsi_revert",
+    "donchian_break",
+    "sma_revert"
+   ],
+   "golden_n": 6,
+   "err": null
+  },
+  {
    "ts": "2026-12-09T01:17:19Z",
    "best": {
     "ema_fast": 5,
@@ -414,24 +443,17 @@
    "portfolio": [],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-05T03:47:31Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-09T01:17:19Z",
+ "updated": "2026-12-09T05:38:06Z",
  "best_okx": {
   "ema_fast": 5,
   "ema_slow": 13,
   "sl_atr": 2.0,
-  "tp_atr": 2.0,
-  "is_ret": 0.85,
-  "oos_ret": 5.58,
-  "trades": 24,
+  "tp_atr": 2.5,
+  "is_ret": 6.44,
+  "oos_ret": 7.64,
+  "trades": 20,
   "active_strategies": [
    "ema_cross",
    "momentum",
@@ -442,76 +464,76 @@
   "strategy_stats": [
    {
     "strategy": "ema_cross",
-    "is_ret": 4.6,
-    "oos_ret": -3.2,
-    "trades": 20,
+    "is_ret": 10.23,
+    "oos_ret": -4.5,
+    "trades": 23,
     "portfolio": false
    },
    {
     "strategy": "momentum",
-    "is_ret": -0.61,
-    "oos_ret": -7.06,
-    "trades": 32,
+    "is_ret": -6.27,
+    "oos_ret": -2.87,
+    "trades": 33,
     "portfolio": false
    },
    {
     "strategy": "rsi_revert",
-    "is_ret": -4.6,
-    "oos_ret": 3.07,
-    "trades": 32,
+    "is_ret": -6.16,
+    "oos_ret": 6.01,
+    "trades": 31,
     "portfolio": false
    },
    {
     "strategy": "donchian_break",
-    "is_ret": -3.39,
-    "oos_ret": -3.89,
-    "trades": 22,
+    "is_ret": 1.65,
+    "oos_ret": -6.43,
+    "trades": 28,
     "portfolio": false
    },
    {
     "strategy": "sma_revert",
-    "is_ret": 2.35,
-    "oos_ret": -13.92,
-    "trades": 23,
+    "is_ret": -4.49,
+    "oos_ret": -13.74,
+    "trades": 27,
     "portfolio": false
    }
   ],
-  "updated": "2026-12-09T01:17:19Z"
+  "updated": "2026-12-09T05:38:05Z"
  },
  "strategy_stats": [
   {
    "strategy": "ema_cross",
-   "is_ret": 4.6,
-   "oos_ret": -3.2,
-   "trades": 20,
+   "is_ret": 10.23,
+   "oos_ret": -4.5,
+   "trades": 23,
    "portfolio": false
   },
   {
    "strategy": "momentum",
-   "is_ret": -0.61,
-   "oos_ret": -7.06,
-   "trades": 32,
+   "is_ret": -6.27,
+   "oos_ret": -2.87,
+   "trades": 33,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": -4.6,
-   "oos_ret": 3.07,
-   "trades": 32,
+   "is_ret": -6.16,
+   "oos_ret": 6.01,
+   "trades": 31,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
-   "is_ret": -3.39,
-   "oos_ret": -3.89,
-   "trades": 22,
+   "is_ret": 1.65,
+   "oos_ret": -6.43,
+   "trades": 28,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": 2.35,
-   "oos_ret": -13.92,
-   "trades": 23,
+   "is_ret": -4.49,
+   "oos_ret": -13.74,
+   "trades": 27,
    "portfolio": false
   }
  ],
@@ -525,24 +547,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 0.171,
+   "okx_mom_pct": 1.038,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-09T01:17:19Z"
+   "ts": "2026-12-09T05:38:06Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -0.224,
+   "okx_mom_pct": 0.513,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-09T01:17:19Z"
+   "ts": "2026-12-09T05:38:06Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 0.436,
+   "okx_mom_pct": 0.591,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-09T01:17:19Z"
+   "ts": "2026-12-09T05:38:06Z"
   }
  ],
  "golden": [
@@ -550,6 +572,11 @@
    "src": "polymarket-lab",
    "name": "Модель точнее монетки",
    "note": "Brier < 0.25 на обеих половинах"
+  },
+  {
+   "src": "polymarket-lab",
+   "name": "Модель конкурирует с рынком",
+   "note": "Brier модель vs рынок (тот же снимок)"
   },
   {
    "src": "polymarket-lab",
