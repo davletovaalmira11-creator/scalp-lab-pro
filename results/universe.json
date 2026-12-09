@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T07:03:28Z",
+ "updated": "2026-12-09T07:14:42Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "ok",
    "pm_lab": "stale",
-   "scalp_worker": "stale",
+   "scalp_worker": "ok",
    "okx_trader": "stale",
    "pm_trader": "stale"
   }
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-09T07:03:28Z",
-  "age_s": 1.0
+  "age_s": 674.0
  },
  "pm_lab": {
   "status": "ready",
@@ -39,24 +39,24 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-09T01:27:33Z",
-  "age_s": 20156.0
+  "age_s": 20829.0
  },
  "scalp": {
   "done": 2701,
   "total": 2701,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-08T22:29:07Z",
-  "age_s": 30862.0,
+  "updated": "2026-12-09T07:14:29Z",
+  "age_s": 13.0,
   "paper": {
-   "equity": 787.91,
-   "pnl_pct": -21.21,
+   "equity": 821.86,
+   "pnl_pct": -17.81,
    "trades": 300,
-   "winrate": 59.3,
-   "open": 3,
+   "winrate": 59.7,
+   "open": 1,
    "tops": 5
   },
-  "paper_updated": "2026-12-08T22:29:22Z",
+  "paper_updated": "2026-12-09T07:14:42Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -192,25 +192,6 @@
     "usd_per_month_1000": "28.64"
    },
    {
-    "strategy": "streak_bb",
-    "symbol": "LTCUSDT",
-    "tf": "5m",
-    "oos_sharpe": "1.38",
-    "oos_pf": "1.014",
-    "oos_t": "1.31",
-    "trades": "2401",
-    "param_stability": "0.4",
-    "is_sharpe_avg": "4.12",
-    "folds": "47",
-    "fee_mode": "maker",
-    "maker_sharpe": "1.3796454760628332",
-    "maker_pf": "1.0138965522534376",
-    "daily_pct": "0.001451",
-    "monthly_pct": "0.044461",
-    "trades_per_day": "6.58",
-    "usd_per_month_1000": "44.46"
-   },
-   {
     "strategy": "bb_maker",
     "symbol": "NEARUSDT",
     "tf": "5m",
@@ -291,7 +272,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-09T01:16:59Z",
-  "age_s": 20790.0
+  "age_s": 21463.0
  },
  "clob": {
   "mode": "off",
@@ -300,6 +281,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-09T04:19:59Z",
-  "age_s": 9810.0
+  "age_s": 10483.0
  }
 }
