@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:40:53Z",
+ "updated": "2026-12-09T13:16:28Z",
  "health": {
   "overall": "degraded",
   "modules": {
@@ -7,7 +7,7 @@
    "pm_lab": "stale",
    "scalp_worker": "stale",
    "okx_trader": "ok",
-   "pm_trader": "stale"
+   "pm_trader": "ok"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-09T07:03:28Z",
-  "age_s": 16645.0
+  "age_s": 22381.0
  },
  "pm_lab": {
   "status": "ready",
@@ -39,7 +39,7 @@
    "Смесь 50/50 модели и рынка бьёт обоих"
   ],
   "updated": "2026-12-09T01:27:33Z",
-  "age_s": 36800.0
+  "age_s": 42536.0
  },
  "scalp": {
   "done": 2701,
@@ -47,7 +47,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-09T07:14:29Z",
-  "age_s": 15984.0,
+  "age_s": 21720.0,
   "paper": {
    "equity": 821.86,
    "pnl_pct": -17.81,
@@ -215,17 +215,17 @@
  "okx": {
   "mode": "paper",
   "demo": null,
-  "equity": 1002.32,
-  "pnl_pct": 0.232,
+  "equity": 1002.4,
+  "pnl_pct": 0.24,
   "trades": 100,
-  "open": 1,
+  "open": 0,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 48676.1,
-    "atr": 289.9357142857137,
+    "price": 49539.3,
+    "atr": 337.70714285714246,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -233,8 +233,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1446.77,
-    "atr": 7.429285714285681,
+    "price": 1472.21,
+    "atr": 9.232857142857142,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -245,8 +245,8 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 60.87,
-    "atr": 0.34142857142857047,
+    "price": 61.92,
+    "atr": 0.3778571428571428,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -257,22 +257,11 @@
     "err": null
    }
   },
-  "paper_positions": {
-   "momentum|BTC-USDT-SWAP": {
-    "strategy": "momentum",
-    "inst": "BTC-USDT-SWAP",
-    "side": 1,
-    "entry": 48676.1,
-    "sz": 0.00010271981526868422,
-    "tp": 49400.93928571428,
-    "sl": 48096.22857142857,
-    "opened": "2026-12-09T11:40:53Z"
-   }
-  },
+  "paper_positions": {},
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-09T11:40:53Z",
-  "age_s": 0.0
+  "updated": "2026-12-09T13:16:12Z",
+  "age_s": 17.0
  },
  "clob": {
   "mode": "off",
@@ -280,7 +269,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-09T04:19:59Z",
-  "age_s": 26454.0
+  "updated": "2026-12-09T13:16:27Z",
+  "age_s": 2.0
  }
 }
