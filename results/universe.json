@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:46:14Z",
+ "updated": "2026-12-10T04:26:04Z",
  "health": {
   "overall": "degraded",
   "modules": {
@@ -7,7 +7,7 @@
    "pm_lab": "stale",
    "scalp_worker": "stale",
    "okx_trader": "ok",
-   "pm_trader": "stale"
+   "pm_trader": "ok"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-09T22:20:24Z",
-  "age_s": 12351.0
+  "age_s": 21941.0
  },
  "pm_lab": {
   "status": "ready",
@@ -38,7 +38,7 @@
    "Модель конкурирует с рынком"
   ],
   "updated": "2026-12-09T13:38:43Z",
-  "age_s": 43652.0
+  "age_s": 53242.0
  },
  "scalp": {
   "done": 2701,
@@ -46,7 +46,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-09T22:35:30Z",
-  "age_s": 11445.0,
+  "age_s": 21035.0,
   "paper": {
    "equity": 846.34,
    "pnl_pct": -15.37,
@@ -233,14 +233,14 @@
  "okx": {
   "mode": "paper",
   "demo": null,
-  "equity": 1002.4,
-  "pnl_pct": 0.24,
+  "equity": 1002.37,
+  "pnl_pct": 0.237,
   "trades": 100,
-  "open": 1,
+  "open": 2,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 48977.5,
-    "atr": 260.2357142857155,
+    "price": 48861.5,
+    "atr": 269.64285714285717,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -251,23 +251,23 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1474.55,
-    "atr": 7.125000000000016,
+    "price": 1481.7,
+    "atr": 7.959285714285735,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": 1,
      "rsi_revert": 0,
-     "donchian_break": -1,
+     "donchian_break": 0,
      "sma_revert": 0
     },
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 60.52,
-    "atr": 0.3164285714285709,
+    "price": 60.86,
+    "atr": 0.32285714285714107,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": 1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -276,21 +276,31 @@
    }
   },
   "paper_positions": {
-   "donchian_break|ETH-USDT-SWAP": {
-    "strategy": "donchian_break",
+   "momentum|ETH-USDT-SWAP": {
+    "strategy": "momentum",
     "inst": "ETH-USDT-SWAP",
-    "side": -1,
-    "entry": 1474.55,
-    "sz": 0.0033908650096639652,
-    "tp": 1460.3,
-    "sl": 1481.675,
-    "opened": "2026-12-10T01:46:14Z"
+    "side": 1,
+    "entry": 1481.7,
+    "sz": 0.0033745022609165147,
+    "tp": 1497.6185714285716,
+    "sl": 1473.7407142857144,
+    "opened": "2026-12-10T04:25:45Z"
+   },
+   "momentum|SOL-USDT-SWAP": {
+    "strategy": "momentum",
+    "inst": "SOL-USDT-SWAP",
+    "side": 1,
+    "entry": 60.86,
+    "sz": 0.0821557673348669,
+    "tp": 61.505714285714284,
+    "sl": 60.53714285714286,
+    "opened": "2026-12-10T04:25:45Z"
    }
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-10T01:46:14Z",
-  "age_s": 1.0
+  "updated": "2026-12-10T04:25:45Z",
+  "age_s": 20.0
  },
  "clob": {
   "mode": "off",
@@ -298,7 +308,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-09T18:06:40Z",
-  "age_s": 27575.0
+  "updated": "2026-12-10T04:26:02Z",
+  "age_s": 3.0
  }
 }
