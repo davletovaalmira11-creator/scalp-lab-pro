@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-11T20:45:51Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-11T10:09:51Z",
    "best": {
     "ema_fast": 5,
@@ -546,112 +553,58 @@
    "portfolio": [],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-05T09:59:11Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-11T10:09:51Z",
- "best_okx": {
-  "ema_fast": 5,
-  "ema_slow": 13,
-  "sl_atr": 1.0,
-  "tp_atr": 3.0,
-  "is_ret": 0.61,
-  "oos_ret": 2.03,
-  "trades": 25,
-  "active_strategies": [
-   "sma_revert"
-  ],
-  "strategy_stats": [
-   {
-    "strategy": "momentum",
-    "is_ret": 4.23,
-    "oos_ret": -7.26,
-    "trades": 35,
-    "portfolio": false
-   },
-   {
-    "strategy": "rsi_revert",
-    "is_ret": 2.02,
-    "oos_ret": -3.83,
-    "trades": 31,
-    "portfolio": false
-   },
-   {
-    "strategy": "sma_revert",
-    "is_ret": 2.58,
-    "oos_ret": 6.0,
-    "trades": 21,
-    "portfolio": true
-   }
-  ],
-  "updated": "2026-12-11T10:09:50Z"
- },
+ "updated": "2026-12-11T20:45:51Z",
+ "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "momentum",
-   "is_ret": 4.23,
-   "oos_ret": -7.26,
-   "trades": 35,
+   "is_ret": 3.46,
+   "oos_ret": -3.81,
+   "trades": 33,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": 2.02,
-   "oos_ret": -3.83,
-   "trades": 31,
+   "is_ret": 2.49,
+   "oos_ret": -4.74,
+   "trades": 29,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": 2.58,
-   "oos_ret": 6.0,
-   "trades": 21,
+   "is_ret": 6.25,
+   "oos_ret": 5.35,
+   "trades": 18,
    "portfolio": true
   }
  ],
- "portfolio": [
-  "sma_revert"
- ],
+ "portfolio": [],
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 0.2,
+   "okx_mom_pct": -0.811,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-11T10:09:51Z"
+   "ts": "2026-12-11T20:45:51Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 0.663,
+   "okx_mom_pct": -0.419,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-11T10:09:51Z"
+   "ts": "2026-12-11T20:45:51Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": -0.382,
+   "okx_mom_pct": -1.441,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-11T10:09:51Z"
+   "ts": "2026-12-11T20:45:51Z"
   }
  ],
  "golden": [
-  {
-   "src": "polymarket-lab",
-   "name": "Модель точнее монетки",
-   "note": "Brier < 0.25 на обеих половинах"
-  },
-  {
-   "src": "polymarket-lab",
-   "name": "Модель конкурирует с рынком",
-   "note": "Brier модель vs рынок (тот же снимок)"
-  },
   {
    "src": "walk-forward bt",
    "name": "funding_revert ARBUSDT 1m",
