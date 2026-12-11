@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T20:45:51Z",
+ "updated": "2026-12-11T21:31:00Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "stale",
-   "scalp_worker": "stale",
+   "scalp_worker": "ok",
    "okx_trader": "stale",
    "pm_trader": "stale"
   }
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-11T20:13:37Z",
-  "age_s": 1934.0
+  "age_s": 4644.0
  },
  "pm_lab": {
   "status": "ready",
@@ -35,43 +35,62 @@
   "snaps": 5534,
   "golden": [],
   "updated": "2026-12-11T10:37:41Z",
-  "age_s": 36490.0
+  "age_s": 39200.0
  },
  "scalp": {
   "done": 2701,
   "total": 2701,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-11T04:31:05Z",
-  "age_s": 58486.0,
+  "updated": "2026-12-11T21:30:47Z",
+  "age_s": 14.0,
   "paper": {
-   "equity": 863.88,
-   "pnl_pct": -13.61,
+   "equity": 915.42,
+   "pnl_pct": -8.46,
    "trades": 300,
-   "winrate": 59.7,
+   "winrate": 60.3,
    "open": 2,
-   "tops": 4
+   "tops": 5
   },
-  "paper_updated": "2026-12-11T04:31:15Z",
+  "paper_updated": "2026-12-11T21:31:00Z",
   "leaderboard": [
+   {
+    "strategy": "bb_maker",
+    "symbol": "NEARUSDT",
+    "tf": "1m",
+    "oos_sharpe": "2.352",
+    "oos_pf": "1.014",
+    "oos_t": "1.53",
+    "trades": "3455",
+    "param_stability": "0.32",
+    "is_sharpe_avg": "5.2",
+    "folds": "31",
+    "fee_mode": "maker",
+    "maker_sharpe": "2.352378522859534",
+    "maker_pf": "1.0140880950056481",
+    "daily_pct": "0.003555",
+    "monthly_pct": "0.112331",
+    "trades_per_day": "19.19",
+    "usd_per_month_1000": "112.33"
+   },
    {
     "strategy": "funding_revert",
     "symbol": "ARBUSDT",
     "tf": "1m",
-    "oos_sharpe": "2.182",
-    "oos_pf": "1.029",
-    "oos_t": "1.42",
-    "trades": "712",
-    "param_stability": "0.52",
-    "is_sharpe_avg": "3.8",
+    "oos_sharpe": "2.204",
+    "oos_pf": "1.026",
+    "oos_t": "1.44",
+    "trades": "822",
+    "param_stability": "0.35",
+    "is_sharpe_avg": "3.62",
     "folds": "31",
     "fee_mode": "maker",
-    "maker_sharpe": "2.181507952340698",
-    "maker_pf": "1.0287399553780416",
-    "daily_pct": "0.00159",
-    "monthly_pct": "0.048828",
-    "trades_per_day": "3.96",
-    "usd_per_month_1000": "48.83"
+    "maker_sharpe": "2.203754019695184",
+    "maker_pf": "1.026362224753468",
+    "daily_pct": "0.001709",
+    "monthly_pct": "0.052574",
+    "trades_per_day": "4.57",
+    "usd_per_month_1000": "52.57"
    },
    {
     "strategy": "wick_vol",
@@ -93,25 +112,6 @@
     "usd_per_month_1000": "59.09"
    },
    {
-    "strategy": "vol_burst_revert",
-    "symbol": "ARBUSDT",
-    "tf": "5m",
-    "oos_sharpe": "2.074",
-    "oos_pf": "1.031",
-    "oos_t": "1.97",
-    "trades": "893",
-    "param_stability": "0.28",
-    "is_sharpe_avg": "4.08",
-    "folds": "47",
-    "fee_mode": "maker",
-    "maker_sharpe": "2.07423008939365",
-    "maker_pf": "1.0310134250097809",
-    "daily_pct": "0.002362",
-    "monthly_pct": "0.073349",
-    "trades_per_day": "2.45",
-    "usd_per_month_1000": "73.35"
-   },
-   {
     "strategy": "wick_vol",
     "symbol": "APTUSDT",
     "tf": "15m",
@@ -129,6 +129,25 @@
     "monthly_pct": "0.054225",
     "trades_per_day": "1.47",
     "usd_per_month_1000": "54.23"
+   },
+   {
+    "strategy": "vol_burst_revert",
+    "symbol": "ARBUSDT",
+    "tf": "5m",
+    "oos_sharpe": "1.803",
+    "oos_pf": "1.027",
+    "oos_t": "1.71",
+    "trades": "894",
+    "param_stability": "0.26",
+    "is_sharpe_avg": "4.14",
+    "folds": "47",
+    "fee_mode": "maker",
+    "maker_sharpe": "1.802711125156199",
+    "maker_pf": "1.0270175492235862",
+    "daily_pct": "0.002141",
+    "monthly_pct": "0.066268",
+    "trades_per_day": "2.45",
+    "usd_per_month_1000": "66.27"
    },
    {
     "strategy": "streak_bb",
@@ -298,7 +317,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-11T10:09:35Z",
-  "age_s": 38176.0
+  "age_s": 40886.0
  },
  "clob": {
   "mode": "off",
@@ -307,6 +326,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-11T15:41:12Z",
-  "age_s": 18279.0
+  "age_s": 20989.0
  }
 }
