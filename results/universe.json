@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T11:33:52Z",
+ "updated": "2026-12-12T15:51:50Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "stale",
-   "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "scalp_worker": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-12T10:35:20Z",
-  "age_s": 3513.0
+  "age_s": 18990.0
  },
  "pm_lab": {
   "status": "ready",
@@ -37,7 +37,7 @@
    "Время суток не влияет на исход Up/Down"
   ],
   "updated": "2026-12-12T03:45:04Z",
-  "age_s": 28129.0
+  "age_s": 43606.0
  },
  "scalp": {
   "done": 2701,
@@ -45,7 +45,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-12T11:33:42Z",
-  "age_s": 11.0,
+  "age_s": 15488.0,
   "paper": {
    "equity": 891.18,
    "pnl_pct": -10.88,
@@ -238,8 +238,8 @@
   "open": 3,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 47470.7,
-    "atr": 173.79285714285703,
+    "price": 48093.9,
+    "atr": 177.09285714285684,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -250,11 +250,11 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1457.16,
-    "atr": 4.217857142857123,
+    "price": 1473.0,
+    "atr": 5.051428571428557,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -262,11 +262,11 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 57.64,
-    "atr": 0.2200000000000009,
+    "price": 57.96,
+    "atr": 0.22928571428571384,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -308,8 +308,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-12T03:36:37Z",
-  "age_s": 28636.0
+  "updated": "2026-12-12T15:51:50Z",
+  "age_s": 0.0
  },
  "clob": {
   "mode": "off",
@@ -318,6 +318,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-12T07:51:58Z",
-  "age_s": 13315.0
+  "age_s": 28792.0
  }
 }
