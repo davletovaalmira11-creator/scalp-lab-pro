@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-12T11:00:13Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 4,
+   "err": null
+  },
+  {
    "ts": "2026-12-12T03:36:56Z",
    "best": {},
    "portfolio": [],
@@ -546,72 +553,63 @@
    "portfolio": [],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-05T10:59:29Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-12T03:36:56Z",
+ "updated": "2026-12-12T11:00:13Z",
  "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "momentum",
-   "is_ret": 11.01,
-   "oos_ret": -10.55,
-   "trades": 33,
+   "is_ret": 1.76,
+   "oos_ret": -2.11,
+   "trades": 26,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": 2.32,
-   "oos_ret": 2.21,
-   "trades": 33,
+   "is_ret": 7.82,
+   "oos_ret": 3.22,
+   "trades": 28,
    "portfolio": true
   },
   {
    "strategy": "donchian_break",
-   "is_ret": 6.55,
-   "oos_ret": -8.55,
-   "trades": 24,
+   "is_ret": 0.56,
+   "oos_ret": -3.91,
+   "trades": 17,
    "portfolio": false
-  },
-  {
-   "strategy": "sma_revert",
-   "is_ret": 1.91,
-   "oos_ret": 4.05,
-   "trades": 19,
-   "portfolio": true
   }
  ],
  "portfolio": [],
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 0.637,
+   "okx_mom_pct": 0.582,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-12T03:36:56Z"
+   "ts": "2026-12-12T11:00:13Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 0.374,
+   "okx_mom_pct": 0.284,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-12T03:36:56Z"
+   "ts": "2026-12-12T11:00:13Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 0.278,
+   "okx_mom_pct": 0.208,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-12T03:36:56Z"
+   "ts": "2026-12-12T11:00:13Z"
   }
  ],
  "golden": [
+  {
+   "src": "polymarket-lab",
+   "name": "Время суток не влияет на исход Up/Down",
+   "note": "уклонения >= 10пп от базы при n >= 50 в часе"
+  },
   {
    "src": "walk-forward bt",
    "name": "bb_maker NEARUSDT 1m",
