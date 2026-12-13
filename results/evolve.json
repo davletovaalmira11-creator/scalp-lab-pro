@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-13T02:48:19Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-12T18:59:15Z",
    "best": {},
    "portfolio": [],
@@ -546,44 +553,30 @@
    "portfolio": [],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-05T13:05:44Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-12T18:59:15Z",
+ "updated": "2026-12-13T02:48:19Z",
  "best_okx": null,
  "strategy_stats": [
   {
-   "strategy": "ema_cross",
-   "is_ret": -2.99,
-   "oos_ret": 7.08,
-   "trades": 16,
-   "portfolio": false
-  },
-  {
    "strategy": "momentum",
-   "is_ret": -8.76,
-   "oos_ret": 5.12,
-   "trades": 29,
+   "is_ret": -5.47,
+   "oos_ret": -0.01,
+   "trades": 35,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": -3.58,
-   "oos_ret": 0.55,
-   "trades": 28,
+   "is_ret": -3.67,
+   "oos_ret": -1.94,
+   "trades": 27,
    "portfolio": false
   },
   {
-   "strategy": "donchian_break",
-   "is_ret": 3.88,
-   "oos_ret": -1.2,
-   "trades": 17,
+   "strategy": "sma_revert",
+   "is_ret": 5.5,
+   "oos_ret": -1.32,
+   "trades": 21,
    "portfolio": false
   }
  ],
@@ -591,32 +584,27 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": -0.79,
+   "okx_mom_pct": 0.638,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-12T18:59:15Z"
+   "ts": "2026-12-13T02:48:19Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -0.851,
+   "okx_mom_pct": 0.751,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-12T18:59:15Z"
+   "ts": "2026-12-13T02:48:19Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": -0.88,
+   "okx_mom_pct": 0.946,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-12T18:59:15Z"
+   "ts": "2026-12-13T02:48:19Z"
   }
  ],
  "golden": [
-  {
-   "src": "polymarket-lab",
-   "name": "Время суток не влияет на исход Up/Down",
-   "note": "уклонения >= 10пп от базы при n >= 50 в часе"
-  },
   {
    "src": "walk-forward bt",
    "name": "wick_vol AVAXUSDT 15m",
