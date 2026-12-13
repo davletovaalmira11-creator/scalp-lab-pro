@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-13T23:43:46Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-13T17:28:28Z",
    "best": {},
    "portfolio": [],
@@ -568,44 +575,37 @@
    "portfolio": [],
    "golden_n": 5,
    "err": null
-  },
-  {
-   "ts": "2026-12-05T14:18:16Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 5,
-   "err": null
   }
  ],
- "updated": "2026-12-13T17:28:28Z",
+ "updated": "2026-12-13T23:43:46Z",
  "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "momentum",
-   "is_ret": -10.55,
-   "oos_ret": -5.7,
-   "trades": 39,
+   "is_ret": -0.78,
+   "oos_ret": -8.17,
+   "trades": 33,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": 3.06,
-   "oos_ret": -1.73,
+   "is_ret": 3.22,
+   "oos_ret": -2.55,
    "trades": 29,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
-   "is_ret": -8.55,
-   "oos_ret": -4.73,
-   "trades": 28,
+   "is_ret": -3.91,
+   "oos_ret": -4.7,
+   "trades": 23,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": 1.11,
-   "oos_ret": -5.96,
-   "trades": 22,
+   "is_ret": -1.13,
+   "oos_ret": -7.22,
+   "trades": 18,
    "portfolio": false
   }
  ],
@@ -613,31 +613,31 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 0.021,
+   "okx_mom_pct": -0.585,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-13T17:28:28Z"
+   "ts": "2026-12-13T23:43:46Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -0.387,
+   "okx_mom_pct": -0.48,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-13T17:28:28Z"
+   "ts": "2026-12-13T23:43:46Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 0.522,
+   "okx_mom_pct": -0.915,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-13T17:28:28Z"
+   "ts": "2026-12-13T23:43:46Z"
   }
  ],
  "golden": [
   {
    "src": "walk-forward bt",
-   "name": "wick_vol AVAXUSDT 15m",
-   "note": "OOS PF 1.092, Sharpe 2.648"
+   "name": "bb_maker NEARUSDT 1m",
+   "note": "OOS PF 1.014, Sharpe 2.352"
   },
   {
    "src": "walk-forward bt",
