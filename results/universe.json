@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T07:58:01Z",
+ "updated": "2026-12-13T08:11:08Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
-   "pm_lab": "stale",
+   "pm_lab": "ok",
    "scalp_worker": "stale",
    "okx_trader": "ok",
    "pm_trader": "ok"
@@ -25,17 +25,17 @@
    "acc": 51.2
   },
   "updated": "2026-12-13T02:18:16Z",
-  "age_s": 20386.0
+  "age_s": 21173.0
  },
  "pm_lab": {
   "status": "collecting",
-  "status_note": "Размечено 58 окон из 58 в базе. Надёжные выводы с ~200 размеченных окон (сейчас 29% пути). Правила зафиксированы заранее - подгонки нет.",
-  "windows": 58,
-  "settled": 58,
-  "snaps": 226,
+  "status_note": "Размечено 0 окон из 0 в базе. Надёжные выводы с ~200 размеченных окон (сейчас 0% пути). Правила зафиксированы заранее - подгонки нет.",
+  "windows": 0,
+  "settled": 0,
+  "snaps": 0,
   "golden": [],
-  "updated": "2026-12-12T19:35:54Z",
-  "age_s": 44528.0
+  "updated": "2026-12-13T08:11:08Z",
+  "age_s": 1.0
  },
  "scalp": {
   "done": 2701,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-13T03:21:56Z",
-  "age_s": 16566.0,
+  "age_s": 17353.0,
   "paper": {
    "equity": 940.5,
    "pnl_pct": -5.95,
@@ -268,7 +268,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-13T07:57:42Z",
-  "age_s": 20.0
+  "age_s": 807.0
  },
  "clob": {
   "mode": "off",
@@ -277,6 +277,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-13T07:57:59Z",
-  "age_s": 3.0
+  "age_s": 790.0
  }
 }
