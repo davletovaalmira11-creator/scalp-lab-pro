@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:42:45Z",
+ "updated": "2026-12-14T11:02:47Z",
  "health": {
   "overall": "degraded",
   "modules": {
@@ -7,7 +7,7 @@
    "pm_lab": "stale",
    "scalp_worker": "stale",
    "okx_trader": "ok",
-   "pm_trader": "stale"
+   "pm_trader": "ok"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-14T06:31:51Z",
-  "age_s": 11455.0
+  "age_s": 16257.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-14T00:08:55Z",
-  "age_s": 34431.0
+  "age_s": 39233.0
  },
  "scalp": {
   "done": 2710,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-14T08:06:12Z",
-  "age_s": 5794.0,
+  "age_s": 10596.0,
   "paper": {
    "equity": 974.49,
    "pnl_pct": -2.55,
@@ -211,14 +211,14 @@
  "okx": {
   "mode": "paper",
   "demo": null,
-  "equity": 1002.47,
-  "pnl_pct": 0.247,
+  "equity": 1002.52,
+  "pnl_pct": 0.252,
   "trades": 100,
-  "open": 2,
+  "open": 1,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 46785.7,
-    "atr": 204.95000000000073,
+    "price": 46841.3,
+    "atr": 169.62857142857214,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -229,20 +229,20 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1460.36,
-    "atr": 6.600000000000007,
+    "price": 1453.76,
+    "atr": 5.923571428571449,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
      "rsi_revert": 0,
-     "donchian_break": -1,
+     "donchian_break": 0,
      "sma_revert": 0
     },
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 57.17,
-    "atr": 0.2585714285714284,
+    "price": 57.2,
+    "atr": 0.21357142857142922,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -254,16 +254,6 @@
    }
   },
   "paper_positions": {
-   "momentum|ETH-USDT-SWAP": {
-    "strategy": "momentum",
-    "inst": "ETH-USDT-SWAP",
-    "side": -1,
-    "entry": 1469.65,
-    "sz": 0.0034021705848331233,
-    "tp": 1455.0485714285714,
-    "sl": 1474.517142857143,
-    "opened": "2026-12-13T23:43:26Z"
-   },
    "donchian_break|ETH-USDT-SWAP": {
     "strategy": "donchian_break",
     "inst": "ETH-USDT-SWAP",
@@ -277,8 +267,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-14T09:42:45Z",
-  "age_s": 1.0
+  "updated": "2026-12-14T11:02:31Z",
+  "age_s": 17.0
  },
  "clob": {
   "mode": "off",
@@ -286,7 +276,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-14T01:50:23Z",
-  "age_s": 28343.0
+  "updated": "2026-12-14T11:02:46Z",
+  "age_s": 2.0
  }
 }
