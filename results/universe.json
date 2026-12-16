@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T12:18:55Z",
+ "updated": "2026-12-16T12:55:42Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "stale",
-   "scalp_worker": "stale",
+   "scalp_worker": "ok",
    "okx_trader": "stale",
    "pm_trader": "stale"
   }
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-16T09:50:25Z",
-  "age_s": 8910.0
+  "age_s": 11118.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,24 +35,24 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-16T05:13:22Z",
-  "age_s": 25533.0
+  "age_s": 27741.0
  },
  "scalp": {
   "done": 2710,
   "total": 2710,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-16T01:26:26Z",
-  "age_s": 39149.0,
+  "updated": "2026-12-16T12:55:35Z",
+  "age_s": 8.0,
   "paper": {
-   "equity": 940.45,
-   "pnl_pct": -5.95,
+   "equity": 987.53,
+   "pnl_pct": -1.25,
    "trades": 300,
-   "winrate": 61.7,
-   "open": 2,
+   "winrate": 62.3,
+   "open": 3,
    "tops": 4
   },
-  "paper_updated": "2026-12-16T01:26:34Z",
+  "paper_updated": "2026-12-16T12:55:42Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -77,39 +77,58 @@
     "strategy": "wick_vol",
     "symbol": "AVAXUSDT",
     "tf": "15m",
-    "oos_sharpe": "2.648",
-    "oos_pf": "1.092",
-    "oos_t": "2.43",
-    "trades": "472",
+    "oos_sharpe": "2.262",
+    "oos_pf": "1.079",
+    "oos_t": "2.08",
+    "trades": "460",
     "param_stability": "0.27",
-    "is_sharpe_avg": "4.68",
+    "is_sharpe_avg": "4.64",
     "folds": "22",
     "fee_mode": "maker",
-    "maker_sharpe": "2.647808205427141",
-    "maker_pf": "1.0923170998571814",
-    "daily_pct": "0.001829",
-    "monthly_pct": "0.056351",
-    "trades_per_day": "1.29",
-    "usd_per_month_1000": "56.35"
+    "maker_sharpe": "2.2621642721239774",
+    "maker_pf": "1.0790568246427859",
+    "daily_pct": "0.001614",
+    "monthly_pct": "0.049583",
+    "trades_per_day": "1.26",
+    "usd_per_month_1000": "49.58"
+   },
+   {
+    "strategy": "funding_revert",
+    "symbol": "SUIUSDT",
+    "tf": "1m",
+    "oos_sharpe": "2.152",
+    "oos_pf": "1.026",
+    "oos_t": "1.4",
+    "trades": "754",
+    "param_stability": "0.32",
+    "is_sharpe_avg": "3.57",
+    "folds": "31",
+    "fee_mode": "maker",
+    "maker_sharpe": "2.1518811294125983",
+    "maker_pf": "1.0263383779044704",
+    "daily_pct": "0.001309",
+    "monthly_pct": "0.040009",
+    "trades_per_day": "4.19",
+    "usd_per_month_1000": "40.01"
    },
    {
     "strategy": "funding_revert",
     "symbol": "ARBUSDT",
     "tf": "1m",
-    "oos_sharpe": "2.204",
+    "oos_sharpe": "2.108",
     "oos_pf": "1.026",
-    "oos_t": "1.44",
-    "trades": "822",
+    "oos_t": "1.37",
+    "trades": "784",
     "param_stability": "0.35",
-    "is_sharpe_avg": "3.62",
+    "is_sharpe_avg": "3.69",
     "folds": "31",
     "fee_mode": "maker",
-    "maker_sharpe": "2.203754019695184",
-    "maker_pf": "1.026362224753468",
-    "daily_pct": "0.001709",
-    "monthly_pct": "0.052574",
-    "trades_per_day": "4.57",
-    "usd_per_month_1000": "52.57"
+    "maker_sharpe": "2.107602186758109",
+    "maker_pf": "1.0261298026983634",
+    "daily_pct": "0.001609",
+    "monthly_pct": "0.049403",
+    "trades_per_day": "4.36",
+    "usd_per_month_1000": "49.4"
    },
    {
     "strategy": "wick_vol",
@@ -148,25 +167,6 @@
     "monthly_pct": "0.071258",
     "trades_per_day": "6.74",
     "usd_per_month_1000": "71.26"
-   },
-   {
-    "strategy": "funding_revert",
-    "symbol": "SUIUSDT",
-    "tf": "1m",
-    "oos_sharpe": "1.638",
-    "oos_pf": "1.022",
-    "oos_t": "1.07",
-    "trades": "672",
-    "param_stability": "0.32",
-    "is_sharpe_avg": "3.67",
-    "folds": "31",
-    "fee_mode": "maker",
-    "maker_sharpe": "1.6380161577932315",
-    "maker_pf": "1.0220336899764548",
-    "daily_pct": "0.000942",
-    "monthly_pct": "0.028637",
-    "trades_per_day": "3.73",
-    "usd_per_month_1000": "28.64"
    },
    {
     "strategy": "vol_burst_revert",
@@ -288,7 +288,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-16T03:58:04Z",
-  "age_s": 30051.0
+  "age_s": 32259.0
  },
  "clob": {
   "mode": "off",
@@ -297,6 +297,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-16T06:11:26Z",
-  "age_s": 22049.0
+  "age_s": 24257.0
  }
 }
