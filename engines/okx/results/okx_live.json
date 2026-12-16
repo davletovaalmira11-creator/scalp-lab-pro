@@ -2,7 +2,38 @@
  "paper": {
   "equity": 1002.6382779609579,
   "start": 1000.0,
-  "positions": {},
+  "positions": {
+   "rsi_revert|BTC-USDT-SWAP": {
+    "strategy": "rsi_revert",
+    "inst": "BTC-USDT-SWAP",
+    "side": -1,
+    "entry": 44817.9,
+    "sz": 0.00011156256763480663,
+    "tp": 44332.1,
+    "sl": 45060.8,
+    "opened": "2026-12-16T03:58:04Z"
+   },
+   "rsi_revert|ETH-USDT-SWAP": {
+    "strategy": "rsi_revert",
+    "inst": "ETH-USDT-SWAP",
+    "side": -1,
+    "entry": 1402.28,
+    "sz": 0.003565621701799926,
+    "tp": 1387.72,
+    "sl": 1409.56,
+    "opened": "2026-12-16T03:58:04Z"
+   },
+   "rsi_revert|SOL-USDT-SWAP": {
+    "strategy": "rsi_revert",
+    "inst": "SOL-USDT-SWAP",
+    "side": -1,
+    "entry": 55.81,
+    "sz": 0.08958967926894822,
+    "tp": 55.25714285714286,
+    "sl": 56.08642857142858,
+    "opened": "2026-12-16T03:58:04Z"
+   }
+  },
   "trades": [
    {
     "ts": "2026-12-16T02:54:49Z",
@@ -1129,7 +1160,7 @@
    "pnl": -0.8445,
    "trades": 81,
    "wins": 30,
-   "open": 0
+   "open": 3
   },
   "sma_revert": {
    "pnl": 1.3916,
@@ -1144,7 +1175,7 @@
  "start_equity": 1000.0,
  "pnl_pct": 0.264,
  "trades": 100,
- "open": 0,
+ "open": 3,
  "recent_trades": [
   {
    "ts": "2026-12-16T02:54:49Z",
@@ -1711,41 +1742,41 @@
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 44898.7,
-   "atr": 275.39285714285717,
+   "price": 44817.9,
+   "atr": 242.8999999999999,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
-    "rsi_revert": 0,
+    "rsi_revert": -1,
     "donchian_break": 0,
     "sma_revert": 0
    },
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1399.13,
-   "atr": 8.231428571428571,
+   "price": 1402.28,
+   "atr": 7.280000000000006,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
-    "rsi_revert": 0,
+    "rsi_revert": -1,
     "donchian_break": 0,
     "sma_revert": 0
    },
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "price": 55.63,
-   "atr": 0.31428571428571417,
+   "price": 55.81,
+   "atr": 0.27642857142857225,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
-    "rsi_revert": 0,
+    "rsi_revert": -1,
     "donchian_break": 0,
     "sma_revert": 0
    },
    "err": null
   }
  },
- "updated": "2026-12-16T02:54:49Z"
+ "updated": "2026-12-16T03:58:04Z"
 }
