@@ -2,7 +2,28 @@
  "paper": {
   "equity": 1003.238097460556,
   "start": 1000.0,
-  "positions": {},
+  "positions": {
+   "momentum|SOL-USDT-SWAP": {
+    "strategy": "momentum",
+    "inst": "SOL-USDT-SWAP",
+    "side": -1,
+    "entry": 55.57,
+    "sz": 0.08997660608241857,
+    "tp": 53.998571428571424,
+    "sl": 56.159285714285716,
+    "opened": "2026-12-18T02:27:01Z"
+   },
+   "donchian_break|SOL-USDT-SWAP": {
+    "strategy": "donchian_break",
+    "inst": "SOL-USDT-SWAP",
+    "side": -1,
+    "entry": 55.57,
+    "sz": 0.08997660608241857,
+    "tp": 53.998571428571424,
+    "sl": 56.159285714285716,
+    "opened": "2026-12-18T02:27:01Z"
+   }
+  },
   "trades": [
    {
     "ts": "2026-12-17T23:56:10Z",
@@ -1111,13 +1132,13 @@
    "pnl": 1.5337,
    "trades": 102,
    "wins": 48,
-   "open": 0
+   "open": 1
   },
   "donchian_break": {
    "pnl": 0.8377,
    "trades": 61,
    "wins": 34,
-   "open": 0
+   "open": 1
   },
   "ema_cross": {
    "pnl": 0.1412,
@@ -1144,7 +1165,7 @@
  "start_equity": 1000.0,
  "pnl_pct": 0.324,
  "trades": 100,
- "open": 0,
+ "open": 2,
  "recent_trades": [
   {
    "ts": "2026-12-17T23:56:10Z",
@@ -1711,8 +1732,8 @@
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 44783.2,
-   "atr": 249.94285714285746,
+   "price": 44709.8,
+   "atr": 331.94285714285695,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1723,8 +1744,8 @@
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1436.57,
-   "atr": 8.520000000000014,
+   "price": 1432.36,
+   "atr": 11.37000000000002,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1735,17 +1756,17 @@
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "price": 55.98,
-   "atr": 0.3357142857142844,
+   "price": 55.57,
+   "atr": 0.39285714285714335,
    "sig": {
     "ema_cross": 0,
-    "momentum": 0,
+    "momentum": -1,
     "rsi_revert": 0,
-    "donchian_break": 0,
+    "donchian_break": -1,
     "sma_revert": 0
    },
    "err": null
   }
  },
- "updated": "2026-12-17T23:56:10Z"
+ "updated": "2026-12-18T02:27:01Z"
 }
