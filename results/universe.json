@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T07:44:36Z",
+ "updated": "2026-12-18T08:39:12Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
-   "pm_lab": "ok",
+   "pm_worker": "stale",
+   "pm_lab": "stale",
    "scalp_worker": "stale",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-18T07:44:36Z",
-  "age_s": 0.0
+  "age_s": 3277.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-18T05:56:30Z",
-  "age_s": 6486.0
+  "age_s": 9763.0
  },
  "scalp": {
   "done": 2710,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-18T02:48:05Z",
-  "age_s": 17791.0,
+  "age_s": 21068.0,
   "paper": {
    "equity": 916.13,
    "pnl_pct": -8.39,
@@ -217,11 +217,11 @@
   "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 44580.7,
-    "atr": 229.4214285714292,
+    "price": 44639.9,
+    "atr": 177.31428571428634,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": -1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -229,11 +229,11 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1426.17,
-    "atr": 8.207142857142864,
+    "price": 1430.84,
+    "atr": 5.633571428571437,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -241,11 +241,11 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 55.49,
-    "atr": 0.27642857142857075,
+    "price": 55.35,
+    "atr": 0.20928571428571527,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -297,8 +297,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-18T05:08:51Z",
-  "age_s": 9345.0
+  "updated": "2026-12-18T08:39:12Z",
+  "age_s": 1.0
  },
  "clob": {
   "mode": "off",
@@ -307,6 +307,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-18T05:09:05Z",
-  "age_s": 9331.0
+  "age_s": 12608.0
  }
 }
