@@ -22,6 +22,26 @@
     "tp": 53.998571428571424,
     "sl": 56.159285714285716,
     "opened": "2026-12-18T02:27:01Z"
+   },
+   "momentum|BTC-USDT-SWAP": {
+    "strategy": "momentum",
+    "inst": "BTC-USDT-SWAP",
+    "side": 1,
+    "entry": 44580.7,
+    "sz": 0.00011215615726087747,
+    "tp": 45498.385714285716,
+    "sl": 44236.56785714285,
+    "opened": "2026-12-18T05:08:51Z"
+   },
+   "momentum|ETH-USDT-SWAP": {
+    "strategy": "momentum",
+    "inst": "ETH-USDT-SWAP",
+    "side": 1,
+    "entry": 1426.17,
+    "sz": 0.003505893406816859,
+    "tp": 1458.9985714285715,
+    "sl": 1413.8592857142858,
+    "opened": "2026-12-18T05:08:51Z"
    }
   },
   "trades": [
@@ -1132,7 +1152,7 @@
    "pnl": 1.5337,
    "trades": 102,
    "wins": 48,
-   "open": 1
+   "open": 3
   },
   "donchian_break": {
    "pnl": 0.8377,
@@ -1165,7 +1185,7 @@
  "start_equity": 1000.0,
  "pnl_pct": 0.324,
  "trades": 100,
- "open": 2,
+ "open": 4,
  "recent_trades": [
   {
    "ts": "2026-12-17T23:56:10Z",
@@ -1732,11 +1752,11 @@
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 44709.8,
-   "atr": 331.94285714285695,
+   "price": 44580.7,
+   "atr": 229.4214285714292,
    "sig": {
     "ema_cross": 0,
-    "momentum": 0,
+    "momentum": 1,
     "rsi_revert": 0,
     "donchian_break": 0,
     "sma_revert": 0
@@ -1744,11 +1764,11 @@
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1432.36,
-   "atr": 11.37000000000002,
+   "price": 1426.17,
+   "atr": 8.207142857142864,
    "sig": {
     "ema_cross": 0,
-    "momentum": 0,
+    "momentum": 1,
     "rsi_revert": 0,
     "donchian_break": 0,
     "sma_revert": 0
@@ -1756,17 +1776,17 @@
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "price": 55.57,
-   "atr": 0.39285714285714335,
+   "price": 55.49,
+   "atr": 0.27642857142857075,
    "sig": {
     "ema_cross": 0,
-    "momentum": -1,
+    "momentum": 1,
     "rsi_revert": 0,
-    "donchian_break": -1,
+    "donchian_break": 0,
     "sma_revert": 0
    },
    "err": null
   }
  },
- "updated": "2026-12-18T02:27:01Z"
+ "updated": "2026-12-18T05:08:51Z"
 }
