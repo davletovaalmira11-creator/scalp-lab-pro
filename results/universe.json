@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T14:27:17Z",
+ "updated": "2026-12-18T15:22:59Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
-   "pm_lab": "ok",
+   "pm_worker": "stale",
+   "pm_lab": "stale",
    "scalp_worker": "stale",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-18T14:27:16Z",
-  "age_s": 1.0
+  "age_s": 3344.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-18T12:37:35Z",
-  "age_s": 6582.0
+  "age_s": 9925.0
  },
  "scalp": {
   "done": 2710,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-18T08:54:37Z",
-  "age_s": 19960.0,
+  "age_s": 23303.0,
   "paper": {
    "equity": 941.25,
    "pnl_pct": -5.87,
@@ -211,14 +211,14 @@
  "okx": {
   "mode": "paper",
   "demo": null,
-  "equity": 1003.24,
-  "pnl_pct": 0.324,
+  "equity": 1003.35,
+  "pnl_pct": 0.335,
   "trades": 100,
-  "open": 4,
+  "open": 3,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 44463.9,
-    "atr": 182.18571428571522,
+    "price": 45108.1,
+    "atr": 339.80714285714254,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -229,8 +229,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1439.98,
-    "atr": 6.444285714285684,
+    "price": 1473.6,
+    "atr": 12.421428571428562,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -241,11 +241,11 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 55.3,
-    "atr": 0.20000000000000032,
+    "price": 55.88,
+    "atr": 0.375000000000001,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": 1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -283,22 +283,12 @@
     "tp": 45498.385714285716,
     "sl": 44236.56785714285,
     "opened": "2026-12-18T05:08:51Z"
-   },
-   "momentum|ETH-USDT-SWAP": {
-    "strategy": "momentum",
-    "inst": "ETH-USDT-SWAP",
-    "side": 1,
-    "entry": 1426.17,
-    "sz": 0.003505893406816859,
-    "tp": 1458.9985714285715,
-    "sl": 1413.8592857142858,
-    "opened": "2026-12-18T05:08:51Z"
    }
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-18T11:31:39Z",
-  "age_s": 10538.0
+  "updated": "2026-12-18T15:22:59Z",
+  "age_s": 1.0
  },
  "clob": {
   "mode": "off",
@@ -307,6 +297,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-18T11:31:54Z",
-  "age_s": 10523.0
+  "age_s": 13866.0
  }
 }
