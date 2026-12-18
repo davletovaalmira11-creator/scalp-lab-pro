@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T09:24:25Z",
+ "updated": "2026-12-18T11:31:56Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "stale",
-   "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "scalp_worker": "stale",
+   "okx_trader": "ok",
    "pm_trader": "ok"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-18T07:44:36Z",
-  "age_s": 5989.0
+  "age_s": 13641.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-18T05:56:30Z",
-  "age_s": 12475.0
+  "age_s": 20127.0
  },
  "scalp": {
   "done": 2710,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-18T08:54:37Z",
-  "age_s": 1788.0,
+  "age_s": 9440.0,
   "paper": {
    "equity": 941.25,
    "pnl_pct": -5.87,
@@ -217,11 +217,11 @@
   "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 44639.9,
-    "atr": 177.31428571428634,
+    "price": 44463.9,
+    "atr": 182.18571428571522,
     "sig": {
      "ema_cross": 0,
-     "momentum": -1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -229,8 +229,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1430.84,
-    "atr": 5.633571428571437,
+    "price": 1439.98,
+    "atr": 6.444285714285684,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -241,8 +241,8 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 55.35,
-    "atr": 0.20928571428571527,
+    "price": 55.3,
+    "atr": 0.20000000000000032,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -297,8 +297,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-18T08:39:12Z",
-  "age_s": 2713.0
+  "updated": "2026-12-18T11:31:39Z",
+  "age_s": 18.0
  },
  "clob": {
   "mode": "off",
@@ -306,7 +306,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-18T09:24:25Z",
-  "age_s": 0.0
+  "updated": "2026-12-18T11:31:54Z",
+  "age_s": 3.0
  }
 }
