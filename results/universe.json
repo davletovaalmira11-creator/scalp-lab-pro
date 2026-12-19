@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T14:36:43Z",
+ "updated": "2026-12-19T14:45:18Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
-   "scalp_worker": "stale",
+   "scalp_worker": "ok",
    "okx_trader": "ok",
    "pm_trader": "ok"
   }
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-19T13:07:55Z",
-  "age_s": 5329.0
+  "age_s": 5844.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,24 +35,24 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-19T13:12:53Z",
-  "age_s": 5031.0
+  "age_s": 5546.0
  },
  "scalp": {
   "done": 2710,
   "total": 2710,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-19T08:42:56Z",
-  "age_s": 21228.0,
+  "updated": "2026-12-19T14:45:10Z",
+  "age_s": 9.0,
   "paper": {
-   "equity": 936.11,
-   "pnl_pct": -6.39,
+   "equity": 924.56,
+   "pnl_pct": -7.54,
    "trades": 300,
-   "winrate": 63.7,
+   "winrate": 63.3,
    "open": 1,
    "tops": 5
   },
-  "paper_updated": "2026-12-19T08:43:04Z",
+  "paper_updated": "2026-12-19T14:45:18Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -172,20 +172,39 @@
     "strategy": "streak_bb",
     "symbol": "SUIUSDT",
     "tf": "5m",
-    "oos_sharpe": "1.662",
-    "oos_pf": "1.016",
-    "oos_t": "1.58",
-    "trades": "2455",
-    "param_stability": "0.43",
-    "is_sharpe_avg": "2.82",
+    "oos_sharpe": "1.727",
+    "oos_pf": "1.017",
+    "oos_t": "1.64",
+    "trades": "2476",
+    "param_stability": "0.4",
+    "is_sharpe_avg": "3.01",
     "folds": "47",
     "fee_mode": "maker",
-    "maker_sharpe": "1.6618651622668443",
-    "maker_pf": "1.016440880795482",
-    "daily_pct": "0.002249",
-    "monthly_pct": "0.069712",
-    "trades_per_day": "6.73",
-    "usd_per_month_1000": "69.71"
+    "maker_sharpe": "1.7270474175987598",
+    "maker_pf": "1.017135058759874",
+    "daily_pct": "0.002292",
+    "monthly_pct": "0.071085",
+    "trades_per_day": "6.78",
+    "usd_per_month_1000": "71.09"
+   },
+   {
+    "strategy": "bb_regime",
+    "symbol": "NEARUSDT",
+    "tf": "1m",
+    "oos_sharpe": "1.628",
+    "oos_pf": "1.01",
+    "oos_t": "1.06",
+    "trades": "2574",
+    "param_stability": "0.23",
+    "is_sharpe_avg": "4.83",
+    "folds": "31",
+    "fee_mode": "maker",
+    "maker_sharpe": "1.628486960380296",
+    "maker_pf": "1.0099989859493155",
+    "daily_pct": "0.002612",
+    "monthly_pct": "0.081388",
+    "trades_per_day": "14.3",
+    "usd_per_month_1000": "81.39"
    },
    {
     "strategy": "bb_maker",
@@ -288,7 +307,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-19T14:25:51Z",
-  "age_s": 653.0
+  "age_s": 1168.0
  },
  "clob": {
   "mode": "off",
@@ -297,6 +316,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-19T14:36:43Z",
-  "age_s": 1.0
+  "age_s": 516.0
  }
 }
