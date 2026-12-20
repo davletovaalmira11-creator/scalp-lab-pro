@@ -11,8 +11,8 @@
    "opened": "2026-12-20 12:30:00",
    "fee_mode": "maker",
    "oos_sharpe": 2.02,
-   "last_ts": "2026-12-20 12:30:00",
-   "last_px": 0.3617
+   "last_ts": "2026-12-20 17:30:00",
+   "last_px": 0.3611
   },
   "streak_bb-SUIUSDT-5m": {
    "strategy": "streak_bb",
@@ -23,8 +23,20 @@
    "opened": "2026-12-20 09:35:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.68,
-   "last_ts": "2026-12-20 12:50:00",
-   "last_px": 0.5959
+   "last_ts": "2026-12-20 17:45:00",
+   "last_px": 0.5978
+  },
+  "wick_vol-OPUSDT-15m": {
+   "strategy": "wick_vol",
+   "symbol": "OPUSDT",
+   "tf": "15m",
+   "signal": 1.0,
+   "entry": 0.0618,
+   "opened": "2026-12-20 14:00:00",
+   "fee_mode": "maker",
+   "oos_sharpe": 1.79,
+   "last_ts": "2026-12-20 17:30:00",
+   "last_px": 0.061
   }
  },
  "closed": [
@@ -4229,13 +4241,13 @@
    "reason": "signal flip"
   }
  ],
- "updated": "2026-12-20T12:55:28Z",
- "runs": 548,
+ "updated": "2026-12-20T17:51:18Z",
+ "runs": 549,
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-20 12:30:00",
-  "wick_vol-APTUSDT-15m": "2026-12-20 12:30:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-20 12:30:00",
-  "streak_bb-SUIUSDT-5m": "2026-12-20 12:50:00"
+  "wick_vol-OPUSDT-15m": "2026-12-20 17:30:00",
+  "wick_vol-APTUSDT-15m": "2026-12-20 17:30:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-20 17:30:00",
+  "streak_bb-SUIUSDT-5m": "2026-12-20 17:45:00"
  },
  "tops": [
   {
@@ -4249,11 +4261,11 @@
     "w": 0.5
    },
    "fee_mode": "maker",
-   "oos_sharpe": 2.02,
-   "score": 2.02,
+   "oos_sharpe": 3.15,
+   "score": 2.87,
    "signal": 1.0,
-   "sig_last": "2026-12-20 12:30:00",
-   "sig_pct": 8.17
+   "sig_last": "2026-12-20 17:30:00",
+   "sig_pct": 7.38
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -4268,9 +4280,9 @@
    "fee_mode": "maker",
    "oos_sharpe": 1.79,
    "score": 1.79,
-   "signal": 0.0,
-   "sig_last": "2026-12-19 06:30:00",
-   "sig_pct": 9.99
+   "signal": 1.0,
+   "sig_last": "2026-12-20 17:30:00",
+   "sig_pct": 11.29
   },
   {
    "key": "wick_vol-AVAXUSDT-15m",
@@ -4300,11 +4312,11 @@
     "n_streak": 3
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.68,
-   "score": 1.68,
+   "oos_sharpe": 1.73,
+   "score": 1.73,
    "signal": -1.0,
-   "sig_last": "2026-12-20 12:50:00",
-   "sig_pct": 90.82
+   "sig_last": "2026-12-20 17:45:00",
+   "sig_pct": 90.62
   }
  ],
  "stats": {
@@ -4313,7 +4325,7 @@
   "winrate": 61.7,
   "equity": 834.04,
   "pnl_pct": -16.6,
-  "open": 2
+  "open": 3
  },
  "filter_stats": {
   "total": 1860,
