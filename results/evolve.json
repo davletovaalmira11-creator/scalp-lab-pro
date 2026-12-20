@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-20T13:38:27Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-20T12:01:51Z",
    "best": {},
    "portfolio": [],
@@ -482,51 +489,44 @@
    "portfolio": [],
    "golden_n": 4,
    "err": null
-  },
-  {
-   "ts": "2026-12-12T03:36:56Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2026-12-20T12:01:51Z",
+ "updated": "2026-12-20T13:38:27Z",
  "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "ema_cross",
    "is_ret": 2.91,
-   "oos_ret": 0.67,
-   "trades": 15,
+   "oos_ret": 2.09,
+   "trades": 17,
    "portfolio": true
   },
   {
    "strategy": "momentum",
    "is_ret": -3.34,
-   "oos_ret": -6.34,
-   "trades": 29,
+   "oos_ret": -5.66,
+   "trades": 30,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": -1.91,
-   "oos_ret": 2.8,
-   "trades": 26,
+   "is_ret": -2.22,
+   "oos_ret": 5.0,
+   "trades": 27,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
-   "is_ret": -5.73,
-   "oos_ret": -1.99,
-   "trades": 24,
+   "is_ret": -1.34,
+   "oos_ret": -1.04,
+   "trades": 22,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": 2.69,
-   "oos_ret": -4.21,
-   "trades": 20,
+   "is_ret": 4.33,
+   "oos_ret": -4.92,
+   "trades": 19,
    "portfolio": false
   }
  ],
@@ -534,24 +534,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 0.035,
+   "okx_mom_pct": 2.0,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-20T12:01:51Z"
+   "ts": "2026-12-20T13:38:27Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 0.158,
+   "okx_mom_pct": 1.269,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-20T12:01:51Z"
+   "ts": "2026-12-20T13:38:27Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 0.42,
+   "okx_mom_pct": 2.426,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-20T12:01:51Z"
+   "ts": "2026-12-20T13:38:27Z"
   }
  ],
  "golden": [
