@@ -1,19 +1,7 @@
 {
  "capital_start": 1000.0,
- "equity": 834.0413125707311,
+ "equity": 810.9336028978303,
  "positions": {
-  "wick_vol-APTUSDT-15m": {
-   "strategy": "wick_vol",
-   "symbol": "APTUSDT",
-   "tf": "15m",
-   "signal": 1.0,
-   "entry": 0.3617,
-   "opened": "2026-12-20 12:30:00",
-   "fee_mode": "maker",
-   "oos_sharpe": 2.02,
-   "last_ts": "2026-12-20 17:30:00",
-   "last_px": 0.3611
-  },
   "streak_bb-SUIUSDT-5m": {
    "strategy": "streak_bb",
    "symbol": "SUIUSDT",
@@ -23,51 +11,11 @@
    "opened": "2026-12-20 09:35:00",
    "fee_mode": "maker",
    "oos_sharpe": 1.68,
-   "last_ts": "2026-12-20 17:45:00",
-   "last_px": 0.5978
-  },
-  "wick_vol-OPUSDT-15m": {
-   "strategy": "wick_vol",
-   "symbol": "OPUSDT",
-   "tf": "15m",
-   "signal": 1.0,
-   "entry": 0.0618,
-   "opened": "2026-12-20 14:00:00",
-   "fee_mode": "maker",
-   "oos_sharpe": 1.79,
-   "last_ts": "2026-12-20 17:30:00",
-   "last_px": 0.061
+   "last_ts": "2026-12-20 20:45:00",
+   "last_px": 0.5929
   }
  },
  "closed": [
-  {
-   "key": "bb_regime-NEARUSDT-1m",
-   "strategy": "bb_regime",
-   "symbol": "NEARUSDT",
-   "tf": "1m",
-   "side": "short",
-   "entry": 2.938,
-   "exit": 2.9,
-   "pnl_pct": 1.2434,
-   "opened": "2026-11-22 08:36:00",
-   "closed_ts": "2026-11-22 09:34:00",
-   "fee_mode": "maker",
-   "reason": "rotated out"
-  },
-  {
-   "key": "bb_maker-NEARUSDT-1m",
-   "strategy": "bb_maker",
-   "symbol": "NEARUSDT",
-   "tf": "1m",
-   "side": "short",
-   "entry": 2.893,
-   "exit": 2.906,
-   "pnl_pct": -0.4994,
-   "opened": "2026-11-22 08:17:00",
-   "closed_ts": "2026-11-22 09:30:00",
-   "fee_mode": "maker",
-   "reason": "flat signal"
-  },
   {
    "key": "bb_regime-NEARUSDT-1m",
    "strategy": "bb_regime",
@@ -4239,15 +4187,43 @@
    "closed_ts": "2026-12-20 09:35:00",
    "fee_mode": "maker",
    "reason": "signal flip"
+  },
+  {
+   "key": "wick_vol-APTUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "APTUSDT",
+   "tf": "15m",
+   "side": "long",
+   "entry": 0.3617,
+   "exit": 0.3596,
+   "pnl_pct": -0.6306,
+   "opened": "2026-12-20 12:30:00",
+   "closed_ts": "2026-12-20 18:00:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
+  },
+  {
+   "key": "wick_vol-OPUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "OPUSDT",
+   "tf": "15m",
+   "side": "long",
+   "entry": 0.0618,
+   "exit": 0.0605,
+   "pnl_pct": -2.1536,
+   "opened": "2026-12-20 14:00:00",
+   "closed_ts": "2026-12-20 18:00:00",
+   "fee_mode": "maker",
+   "reason": "flat signal"
   }
  ],
- "updated": "2026-12-20T17:51:18Z",
- "runs": 549,
+ "updated": "2026-12-20T20:51:00Z",
+ "runs": 550,
  "seen": {
-  "wick_vol-OPUSDT-15m": "2026-12-20 17:30:00",
-  "wick_vol-APTUSDT-15m": "2026-12-20 17:30:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-20 17:30:00",
-  "streak_bb-SUIUSDT-5m": "2026-12-20 17:45:00"
+  "wick_vol-OPUSDT-15m": "2026-12-20 20:30:00",
+  "wick_vol-APTUSDT-15m": "2026-12-20 20:30:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-20 20:30:00",
+  "streak_bb-SUIUSDT-5m": "2026-12-20 20:45:00"
  },
  "tops": [
   {
@@ -4261,11 +4237,11 @@
     "w": 0.5
    },
    "fee_mode": "maker",
-   "oos_sharpe": 3.15,
-   "score": 2.87,
-   "signal": 1.0,
-   "sig_last": "2026-12-20 17:30:00",
-   "sig_pct": 7.38
+   "oos_sharpe": 2.02,
+   "score": 2.02,
+   "signal": 0.0,
+   "sig_last": "2026-12-20 17:45:00",
+   "sig_pct": 7.47
   },
   {
    "key": "wick_vol-OPUSDT-15m",
@@ -4280,9 +4256,9 @@
    "fee_mode": "maker",
    "oos_sharpe": 1.79,
    "score": 1.79,
-   "signal": 1.0,
-   "sig_last": "2026-12-20 17:30:00",
-   "sig_pct": 11.29
+   "signal": 0.0,
+   "sig_last": "2026-12-20 17:45:00",
+   "sig_pct": 11.38
   },
   {
    "key": "wick_vol-AVAXUSDT-15m",
@@ -4312,20 +4288,20 @@
     "n_streak": 3
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.73,
-   "score": 1.73,
+   "oos_sharpe": 1.68,
+   "score": 1.68,
    "signal": -1.0,
-   "sig_last": "2026-12-20 17:45:00",
-   "sig_pct": 90.62
+   "sig_last": "2026-12-20 20:45:00",
+   "sig_pct": 89.03
   }
  ],
  "stats": {
   "n_trades": 300,
-  "wins": 185,
-  "winrate": 61.7,
-  "equity": 834.04,
-  "pnl_pct": -16.6,
-  "open": 3
+  "wins": 184,
+  "winrate": 61.3,
+  "equity": 810.93,
+  "pnl_pct": -18.91,
+  "open": 1
  },
  "filter_stats": {
   "total": 1860,
