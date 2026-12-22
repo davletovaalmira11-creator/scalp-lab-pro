@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T02:07:08Z",
+ "updated": "2026-12-22T03:35:21Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
-   "scalp_worker": "stale",
+   "scalp_worker": "ok",
    "okx_trader": "stale",
    "pm_trader": "stale"
   }
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-21T23:30:09Z",
-  "age_s": 9419.0
+  "age_s": 14713.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,24 +35,24 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-22T02:07:08Z",
-  "age_s": 0.0
+  "age_s": 5294.0
  },
  "scalp": {
   "done": 2718,
   "total": 2718,
   "errors": 0,
   "pending": 0,
-  "updated": "2026-12-21T22:45:44Z",
-  "age_s": 12084.0,
+  "updated": "2026-12-22T03:35:14Z",
+  "age_s": 8.0,
   "paper": {
-   "equity": 789.41,
-   "pnl_pct": -21.06,
+   "equity": 796.72,
+   "pnl_pct": -20.33,
    "trades": 300,
    "winrate": 61.3,
    "open": 1,
    "tops": 4
   },
-  "paper_updated": "2026-12-21T22:45:53Z",
+  "paper_updated": "2026-12-22T03:35:21Z",
   "leaderboard": [
    {
     "strategy": "wick_vol",
@@ -288,7 +288,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-21T23:48:09Z",
-  "age_s": 8339.0
+  "age_s": 13633.0
  },
  "clob": {
   "mode": "off",
@@ -297,6 +297,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-21T23:41:26Z",
-  "age_s": 8742.0
+  "age_s": 14036.0
  }
 }
