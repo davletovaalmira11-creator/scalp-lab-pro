@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-22T18:17:33Z",
+ "updated": "2026-12-22T19:21:20Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
-   "pm_lab": "ok",
-   "scalp_worker": "ok",
-   "okx_trader": "stale",
-   "pm_trader": "ok"
+   "pm_worker": "stale",
+   "pm_lab": "stale",
+   "scalp_worker": "stale",
+   "okx_trader": "ok",
+   "pm_trader": "stale"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-22T18:12:00Z",
-  "age_s": 333.0
+  "age_s": 4160.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-22T16:42:30Z",
-  "age_s": 5703.0
+  "age_s": 9530.0
  },
  "scalp": {
   "done": 2718,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-22T17:47:50Z",
-  "age_s": 1783.0,
+  "age_s": 5610.0,
   "paper": {
    "equity": 793.96,
    "pnl_pct": -20.6,
@@ -236,10 +236,10 @@
   "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 45363.4,
-    "atr": 176.0714285714291,
+    "price": 45221.7,
+    "atr": 181.39285714285663,
     "sig": {
-     "ema_cross": -1,
+     "ema_cross": 0,
      "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
@@ -248,11 +248,11 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1472.47,
-    "atr": 7.627142857142871,
+    "price": 1472.73,
+    "atr": 6.590714285714284,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -260,8 +260,8 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 57.46,
-    "atr": 0.2657142857142861,
+    "price": 57.38,
+    "atr": 0.29499999999999965,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -316,8 +316,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-22T12:10:30Z",
-  "age_s": 22023.0
+  "updated": "2026-12-22T19:21:20Z",
+  "age_s": 0.0
  },
  "clob": {
   "mode": "off",
@@ -326,6 +326,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-22T18:17:33Z",
-  "age_s": 0.0
+  "age_s": 3827.0
  }
 }
