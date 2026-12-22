@@ -1,6 +1,35 @@
 {
  "history": [
   {
+   "ts": "2026-12-22T11:27:07Z",
+   "best": {
+    "ema_fast": 5,
+    "ema_slow": 13,
+    "sl_atr": 1.5,
+    "tp_atr": 3.0,
+    "is_ret": 0.57,
+    "oos_ret": 1.87,
+    "trades": 27,
+    "active_strategies": [
+     "ema_cross",
+     "momentum",
+     "rsi_revert",
+     "donchian_break",
+     "sma_revert"
+    ],
+    "updated": "2026-12-22T11:27:06Z"
+   },
+   "portfolio": [
+    "ema_cross",
+    "momentum",
+    "rsi_revert",
+    "donchian_break",
+    "sma_revert"
+   ],
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-22T07:29:44Z",
    "best": {},
    "portfolio": [],
@@ -416,84 +445,131 @@
    "portfolio": [],
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-12-16T15:19:00Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2026-12-22T07:29:44Z",
- "best_okx": null,
+ "updated": "2026-12-22T11:27:07Z",
+ "best_okx": {
+  "ema_fast": 5,
+  "ema_slow": 13,
+  "sl_atr": 1.5,
+  "tp_atr": 3.0,
+  "is_ret": 0.57,
+  "oos_ret": 1.87,
+  "trades": 27,
+  "active_strategies": [
+   "ema_cross",
+   "momentum",
+   "rsi_revert",
+   "donchian_break",
+   "sma_revert"
+  ],
+  "strategy_stats": [
+   {
+    "strategy": "ema_cross",
+    "is_ret": -3.68,
+    "oos_ret": -5.02,
+    "trades": 27,
+    "portfolio": false
+   },
+   {
+    "strategy": "momentum",
+    "is_ret": -5.96,
+    "oos_ret": 2.25,
+    "trades": 34,
+    "portfolio": false
+   },
+   {
+    "strategy": "rsi_revert",
+    "is_ret": 3.37,
+    "oos_ret": -3.72,
+    "trades": 30,
+    "portfolio": false
+   },
+   {
+    "strategy": "donchian_break",
+    "is_ret": -1.61,
+    "oos_ret": -1.44,
+    "trades": 25,
+    "portfolio": false
+   },
+   {
+    "strategy": "sma_revert",
+    "is_ret": -6.22,
+    "oos_ret": -2.45,
+    "trades": 25,
+    "portfolio": false
+   }
+  ],
+  "updated": "2026-12-22T11:27:06Z"
+ },
  "strategy_stats": [
   {
    "strategy": "ema_cross",
-   "is_ret": 0.34,
-   "oos_ret": -3.16,
-   "trades": 22,
+   "is_ret": -3.68,
+   "oos_ret": -5.02,
+   "trades": 27,
    "portfolio": false
   },
   {
    "strategy": "momentum",
-   "is_ret": -4.86,
-   "oos_ret": 3.87,
-   "trades": 29,
+   "is_ret": -5.96,
+   "oos_ret": 2.25,
+   "trades": 34,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": 5.1,
-   "oos_ret": -4.85,
-   "trades": 28,
+   "is_ret": 3.37,
+   "oos_ret": -3.72,
+   "trades": 30,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
    "is_ret": -1.61,
-   "oos_ret": -2.33,
-   "trades": 26,
+   "oos_ret": -1.44,
+   "trades": 25,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": -8.75,
-   "oos_ret": 2.36,
-   "trades": 28,
+   "is_ret": -6.22,
+   "oos_ret": -2.45,
+   "trades": 25,
    "portfolio": false
   }
  ],
- "portfolio": [],
+ "portfolio": [
+  "ema_cross",
+  "momentum",
+  "rsi_revert",
+  "donchian_break",
+  "sma_revert"
+ ],
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": -1.752,
+   "okx_mom_pct": 0.618,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-22T07:29:44Z"
+   "ts": "2026-12-22T11:27:07Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -3.138,
+   "okx_mom_pct": 0.868,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-22T07:29:44Z"
+   "ts": "2026-12-22T11:27:07Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": -1.813,
+   "okx_mom_pct": 0.91,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-22T07:29:44Z"
+   "ts": "2026-12-22T11:27:07Z"
   }
  ],
  "golden": [
-  {
-   "src": "walk-forward bt",
-   "name": "wick_vol AVAXUSDT 15m",
-   "note": "OOS PF 1.079, Sharpe 2.262"
-  },
   {
    "src": "walk-forward bt",
    "name": "wick_vol APTUSDT 15m",
@@ -501,8 +577,13 @@
   },
   {
    "src": "walk-forward bt",
-   "name": "funding_revert SUIUSDT 1m",
-   "note": "OOS PF 1.026, Sharpe 2.152"
+   "name": "funding_revert ARBUSDT 1m",
+   "note": "OOS PF 1.025, Sharpe 2.003"
+  },
+  {
+   "src": "walk-forward bt",
+   "name": "vol_burst_revert ARBUSDT 5m",
+   "note": "OOS PF 1.026, Sharpe 1.773"
   }
  ],
  "error": null
