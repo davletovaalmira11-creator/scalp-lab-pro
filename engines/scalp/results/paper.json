@@ -1,35 +1,8 @@
 {
  "capital_start": 1000.0,
- "equity": 785.4103626859459,
- "positions": {
-  "streak_bb-SUIUSDT-5m": {
-   "strategy": "streak_bb",
-   "symbol": "SUIUSDT",
-   "tf": "5m",
-   "signal": -1.0,
-   "entry": 0.5531,
-   "opened": "2026-12-22 08:20:00",
-   "fee_mode": "maker",
-   "oos_sharpe": 1.69,
-   "last_ts": "2026-12-22 10:45:00",
-   "last_px": 0.5599
-  }
- },
+ "equity": 793.9637527584837,
+ "positions": {},
  "closed": [
-  {
-   "key": "bb_maker-NEARUSDT-1m",
-   "strategy": "bb_maker",
-   "symbol": "NEARUSDT",
-   "tf": "1m",
-   "side": "long",
-   "entry": 2.96,
-   "exit": 2.974,
-   "pnl_pct": 0.423,
-   "opened": "2026-11-23 02:09:00",
-   "closed_ts": "2026-11-23 03:04:00",
-   "fee_mode": "maker",
-   "reason": "flat signal"
-  },
   {
    "key": "bb_regime-NEARUSDT-1m",
    "strategy": "bb_regime",
@@ -4215,16 +4188,47 @@
    "closed_ts": "2026-12-22 08:20:00",
    "fee_mode": "maker",
    "reason": "signal flip"
+  },
+  {
+   "key": "streak_bb-SUIUSDT-5m",
+   "strategy": "streak_bb",
+   "symbol": "SUIUSDT",
+   "tf": "5m",
+   "side": "short",
+   "entry": 0.5531,
+   "exit": 0.5468,
+   "pnl_pct": 1.089,
+   "opened": "2026-12-22 08:20:00",
+   "closed_ts": "2026-12-22 17:40:00",
+   "fee_mode": "maker",
+   "reason": "rotated out"
   }
  ],
- "updated": "2026-12-22T10:52:31Z",
- "runs": 557,
+ "updated": "2026-12-22T17:48:07Z",
+ "runs": 558,
  "seen": {
-  "wick_vol-APTUSDT-15m": "2026-12-22 10:30:00",
-  "streak_bb-SUIUSDT-5m": "2026-12-22 10:45:00",
-  "vol_burst_revert-ARBUSDT-5m": "2026-12-22 10:45:00"
+  "wick_vol-APTUSDT-15m": "2026-12-22 17:30:00",
+  "vol_burst_revert-ARBUSDT-5m": "2026-12-22 17:40:00",
+  "funding_revert-SUIUSDT-1m": "2026-12-22 17:46:00",
+  "wick_vol-OPUSDT-15m": "2026-12-22 17:30:00"
  },
  "tops": [
+  {
+   "key": "funding_revert-SUIUSDT-1m",
+   "strategy": "funding_revert",
+   "symbol": "SUIUSDT",
+   "tf": "1m",
+   "params": {
+    "h": 60,
+    "z": 2.5
+   },
+   "fee_mode": "maker",
+   "oos_sharpe": 2.89,
+   "score": 2.66,
+   "signal": 0.0,
+   "sig_last": "",
+   "sig_pct": 0.0
+  },
   {
    "key": "wick_vol-APTUSDT-15m",
    "strategy": "wick_vol",
@@ -4243,21 +4247,21 @@
    "sig_pct": 8.86
   },
   {
-   "key": "streak_bb-SUIUSDT-5m",
-   "strategy": "streak_bb",
-   "symbol": "SUIUSDT",
-   "tf": "5m",
+   "key": "wick_vol-OPUSDT-15m",
+   "strategy": "wick_vol",
+   "symbol": "OPUSDT",
+   "tf": "15m",
    "params": {
-    "h": 60,
-    "k": 2.0,
-    "n_streak": 3
+    "h": 15,
+    "vz": 3.0,
+    "w": 0.4
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.69,
-   "score": 1.69,
-   "signal": -1.0,
-   "sig_last": "2026-12-22 10:45:00",
-   "sig_pct": 93.05
+   "oos_sharpe": 2.1,
+   "score": 1.63,
+   "signal": 0.0,
+   "sig_last": "2026-12-21 01:15:00",
+   "sig_pct": 12.77
   },
   {
    "key": "vol_burst_revert-ARBUSDT-5m",
@@ -4269,8 +4273,8 @@
     "vz": 6.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.77,
-   "score": 1.29,
+   "oos_sharpe": 1.95,
+   "score": 1.54,
    "signal": 0.0,
    "sig_last": "2026-12-21 00:00:00",
    "sig_pct": 31.02
@@ -4280,18 +4284,18 @@
   "n_trades": 300,
   "wins": 182,
   "winrate": 60.7,
-  "equity": 785.41,
-  "pnl_pct": -21.46,
-  "open": 1
+  "equity": 793.96,
+  "pnl_pct": -20.6,
+  "open": 0
  },
  "filter_stats": {
   "total": 1860,
   "low_trades": 348,
   "low_folds": 0,
-  "low_pf": 1423,
+  "low_pf": 1422,
   "low_t": 86,
   "no_params": 0,
-  "admitted": 3
+  "admitted": 4
  },
  "candidates": [
   {
@@ -4345,6 +4349,16 @@
    "reason": "low_trades"
   },
   {
+   "strategy": "funding_revert",
+   "symbol": "ARBUSDT",
+   "tf": "1m",
+   "sharpe": 2.26,
+   "t": 1.48,
+   "pf": 1.027,
+   "stability": 0.39,
+   "reason": "low_t"
+  },
+  {
    "strategy": "spike_follow",
    "symbol": "BTCUSDT",
    "tf": "15m",
@@ -4393,16 +4407,6 @@
    "pf": 1.123,
    "stability": 0.19,
    "reason": "low_trades"
-  },
-  {
-   "strategy": "funding_revert",
-   "symbol": "ARBUSDT",
-   "tf": "1m",
-   "sharpe": 2.0,
-   "t": 1.31,
-   "pf": 1.025,
-   "stability": 0.42,
-   "reason": "low_t"
   },
   {
    "strategy": "spike_bb",
