@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-23T22:51:34Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-23T21:54:08Z",
    "best": {},
    "portfolio": [],
@@ -408,44 +415,37 @@
    "portfolio": [],
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-12-18T00:28:45Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2026-12-23T21:54:08Z",
+ "updated": "2026-12-23T22:51:34Z",
  "best_okx": null,
  "strategy_stats": [
   {
    "strategy": "ema_cross",
    "is_ret": -4.11,
-   "oos_ret": -3.73,
-   "trades": 21,
+   "oos_ret": -2.37,
+   "trades": 22,
    "portfolio": false
   },
   {
    "strategy": "momentum",
-   "is_ret": 1.92,
-   "oos_ret": 5.42,
-   "trades": 24,
+   "is_ret": 1.06,
+   "oos_ret": 6.79,
+   "trades": 26,
    "portfolio": true
   },
   {
    "strategy": "donchian_break",
-   "is_ret": -2.33,
-   "oos_ret": -2.13,
+   "is_ret": -1.44,
+   "oos_ret": -2.92,
    "trades": 33,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": -1.84,
+   "is_ret": -2.92,
    "oos_ret": -9.96,
-   "trades": 21,
+   "trades": 22,
    "portfolio": false
   }
  ],
@@ -453,32 +453,27 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 0.085,
+   "okx_mom_pct": -0.254,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-23T21:54:08Z"
+   "ts": "2026-12-23T22:51:34Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": 0.347,
+   "okx_mom_pct": 0.083,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-23T21:54:08Z"
+   "ts": "2026-12-23T22:51:34Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": -1.293,
+   "okx_mom_pct": -1.011,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-23T21:54:08Z"
+   "ts": "2026-12-23T22:51:34Z"
   }
  ],
  "golden": [
-  {
-   "src": "walk-forward bt",
-   "name": "wick_vol AVAXUSDT 15m",
-   "note": "OOS PF 1.079, Sharpe 2.262"
-  },
   {
    "src": "walk-forward bt",
    "name": "wick_vol APTUSDT 15m",
@@ -488,6 +483,11 @@
    "src": "walk-forward bt",
    "name": "funding_revert SUIUSDT 1m",
    "note": "OOS PF 1.026, Sharpe 2.152"
+  },
+  {
+   "src": "walk-forward bt",
+   "name": "funding_revert ARBUSDT 1m",
+   "note": "OOS PF 1.026, Sharpe 2.108"
   }
  ],
  "error": null
