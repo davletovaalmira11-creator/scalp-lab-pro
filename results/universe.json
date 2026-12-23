@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T10:33:46Z",
+ "updated": "2026-12-23T10:58:51Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
+   "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "ok"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-23T10:33:46Z",
-  "age_s": 0.0
+  "age_s": 1506.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-23T09:06:06Z",
-  "age_s": 5260.0
+  "age_s": 6766.0
  },
  "scalp": {
   "done": 2718,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-23T10:29:31Z",
-  "age_s": 255.0,
+  "age_s": 1761.0,
   "paper": {
    "equity": 765.3,
    "pnl_pct": -23.47,
@@ -236,8 +236,8 @@
   "open": 3,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 47151.7,
-    "atr": 314.02142857142877,
+    "price": 47179.7,
+    "atr": 158.28571428571482,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -248,8 +248,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1522.95,
-    "atr": 10.312857142857135,
+    "price": 1516.0,
+    "atr": 4.589999999999983,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -260,12 +260,12 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 58.58,
-    "atr": 0.43785714285714306,
+    "price": 58.85,
+    "atr": 0.2557142857142861,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": 1,
+     "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
     },
@@ -306,8 +306,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-23T04:29:51Z",
-  "age_s": 21835.0
+  "updated": "2026-12-23T10:58:33Z",
+  "age_s": 19.0
  },
  "clob": {
   "mode": "off",
@@ -315,7 +315,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-23T10:31:36Z",
-  "age_s": 130.0
+  "updated": "2026-12-23T10:58:50Z",
+  "age_s": 2.0
  }
 }
