@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T03:34:41Z",
+ "updated": "2026-12-23T04:29:51Z",
  "health": {
-  "overall": "ok",
+  "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
-   "pm_lab": "ok",
-   "scalp_worker": "ok",
+   "pm_worker": "stale",
+   "pm_lab": "stale",
+   "scalp_worker": "stale",
    "okx_trader": "ok",
-   "pm_trader": "ok"
+   "pm_trader": "stale"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-23T03:20:26Z",
-  "age_s": 855.0
+  "age_s": 4166.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-23T02:15:50Z",
-  "age_s": 4731.0
+  "age_s": 8042.0
  },
  "scalp": {
   "done": 2718,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-23T02:58:22Z",
-  "age_s": 2179.0,
+  "age_s": 5490.0,
   "paper": {
    "equity": 752.02,
    "pnl_pct": -24.8,
@@ -236,36 +236,36 @@
   "open": 3,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 47112.7,
-    "atr": 343.83571428571514,
+    "price": 47151.7,
+    "atr": 314.02142857142877,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": 1,
+     "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
     },
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1517.83,
-    "atr": 11.07714285714282,
+    "price": 1522.95,
+    "atr": 10.312857142857135,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": 1,
+     "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
     },
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 58.46,
-    "atr": 0.4778571428571432,
+    "price": 58.58,
+    "atr": 0.43785714285714306,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": 0,
+     "rsi_revert": 1,
      "donchian_break": 0,
      "sma_revert": 0
     },
@@ -306,8 +306,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-23T03:34:22Z",
-  "age_s": 19.0
+  "updated": "2026-12-23T04:29:51Z",
+  "age_s": 1.0
  },
  "clob": {
   "mode": "off",
@@ -316,6 +316,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-23T03:34:39Z",
-  "age_s": 2.0
+  "age_s": 3313.0
  }
 }
