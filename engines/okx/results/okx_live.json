@@ -1,6 +1,6 @@
 {
  "paper": {
-  "equity": 1003.6856998931316,
+  "equity": 1003.7772436540946,
   "start": 1000.0,
   "positions": {
    "rsi_revert|SOL-USDT-SWAP": {
@@ -33,18 +33,29 @@
     "sl": 62.23964285714286,
     "opened": "2026-12-24T17:40:59Z"
    },
-   "momentum|BTC-USDT-SWAP": {
-    "strategy": "momentum",
-    "inst": "BTC-USDT-SWAP",
+   "donchian_break|ETH-USDT-SWAP": {
+    "strategy": "donchian_break",
+    "inst": "ETH-USDT-SWAP",
     "side": 1,
-    "entry": 48694.9,
-    "sz": 0.00010268015747028949,
-    "tp": 49586.44285714286,
-    "sl": 48360.57142857143,
-    "opened": "2026-12-24T22:09:59Z"
+    "entry": 1595.83,
+    "sz": 0.003133165813401177,
+    "tp": 1626.2357142857143,
+    "sl": 1576.8264285714286,
+    "opened": "2026-12-25T09:28:52Z"
    }
   },
   "trades": [
+   {
+    "ts": "2026-12-25T09:28:52Z",
+    "venue": "OKX",
+    "strategy": "momentum",
+    "inst": "BTC-USDT-SWAP",
+    "side": "long",
+    "entry": 48694.9,
+    "exit": 49586.442857,
+    "pnl": 0.0915,
+    "reason": "tp"
+   },
    {
     "ts": "2026-12-24T17:28:00Z",
     "venue": "OKX",
@@ -1133,32 +1144,21 @@
     "exit": 1602.104286,
     "pnl": -0.169,
     "reason": "sl"
-   },
-   {
-    "ts": "2026-12-03T18:33:36Z",
-    "venue": "OKX",
-    "strategy": "donchian_break",
-    "inst": "SOL-USDT-SWAP",
-    "side": "long",
-    "entry": 69.02,
-    "exit": 67.689286,
-    "pnl": -0.0964,
-    "reason": "sl"
    }
   ]
  },
  "strategies": {
   "momentum": {
-   "pnl": 1.6656,
-   "trades": 121,
-   "wins": 56,
-   "open": 3
+   "pnl": 1.7571,
+   "trades": 122,
+   "wins": 57,
+   "open": 2
   },
   "donchian_break": {
    "pnl": 0.8291,
    "trades": 63,
    "wins": 35,
-   "open": 0
+   "open": 1
   },
   "ema_cross": {
    "pnl": -0.0284,
@@ -1181,12 +1181,23 @@
  },
  "mode": "paper",
  "demo": null,
- "equity": 1003.69,
+ "equity": 1003.78,
  "start_equity": 1000.0,
- "pnl_pct": 0.369,
+ "pnl_pct": 0.378,
  "trades": 100,
  "open": 4,
  "recent_trades": [
+  {
+   "ts": "2026-12-25T09:28:52Z",
+   "venue": "OKX",
+   "strategy": "momentum",
+   "inst": "BTC-USDT-SWAP",
+   "side": "long",
+   "entry": 48694.9,
+   "exit": 49586.442857,
+   "pnl": 0.0915,
+   "reason": "tp"
+  },
   {
    "ts": "2026-12-24T17:28:00Z",
    "venue": "OKX",
@@ -1725,17 +1736,6 @@
    "exit": 1355.432857,
    "pnl": 0.0506,
    "reason": "tp"
-  },
-  {
-   "ts": "2026-12-16T15:18:44Z",
-   "venue": "OKX",
-   "strategy": "momentum",
-   "inst": "BTC-USDT-SWAP",
-   "side": "short",
-   "entry": 43780.2,
-   "exit": 43284.514286,
-   "pnl": 0.0566,
-   "reason": "tp"
   }
  ],
  "params": {
@@ -1752,8 +1752,8 @@
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 49484.4,
-   "atr": 191.99999999999895,
+   "price": 50071.2,
+   "atr": 242.57857142857185,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1764,20 +1764,20 @@
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1567.16,
-   "atr": 5.495714285714322,
+   "price": 1595.83,
+   "atr": 7.601428571428577,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
     "rsi_revert": 0,
-    "donchian_break": 0,
+    "donchian_break": 1,
     "sma_revert": 0
    },
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "price": 61.52,
-   "atr": 0.2450000000000005,
+   "price": 61.95,
+   "atr": 0.29571428571428576,
    "sig": {
     "ema_cross": 0,
     "momentum": 1,
@@ -1788,5 +1788,5 @@
    "err": null
   }
  },
- "updated": "2026-12-25T02:42:16Z"
+ "updated": "2026-12-25T09:28:52Z"
 }
