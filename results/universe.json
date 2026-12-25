@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:28:52Z",
+ "updated": "2026-12-25T09:34:22Z",
  "health": {
   "overall": "degraded",
   "modules": {
@@ -7,7 +7,7 @@
    "pm_lab": "ok",
    "scalp_worker": "ok",
    "okx_trader": "ok",
-   "pm_trader": "stale"
+   "pm_trader": "ok"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-25T08:11:04Z",
-  "age_s": 4668.0
+  "age_s": 4998.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-25T08:57:17Z",
-  "age_s": 1895.0
+  "age_s": 2225.0
  },
  "scalp": {
   "done": 2718,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-25T09:13:21Z",
-  "age_s": 931.0,
+  "age_s": 1261.0,
   "paper": {
    "equity": 741.6,
    "pnl_pct": -25.84,
@@ -236,8 +236,8 @@
   "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 50071.2,
-    "atr": 242.57857142857185,
+    "price": 50047.5,
+    "atr": 243.471428571429,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -248,23 +248,23 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1595.83,
-    "atr": 7.601428571428577,
+    "price": 1593.36,
+    "atr": 7.582857142857132,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
      "rsi_revert": 0,
-     "donchian_break": 1,
+     "donchian_break": 0,
      "sma_revert": 0
     },
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 61.95,
-    "atr": 0.29571428571428576,
+    "price": 61.88,
+    "atr": 0.2892857142857146,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -316,8 +316,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-25T09:28:52Z",
-  "age_s": 0.0
+  "updated": "2026-12-25T09:34:06Z",
+  "age_s": 16.0
  },
  "clob": {
   "mode": "off",
@@ -325,7 +325,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-25T08:01:36Z",
-  "age_s": 5236.0
+  "updated": "2026-12-25T09:34:20Z",
+  "age_s": 2.0
  }
 }
