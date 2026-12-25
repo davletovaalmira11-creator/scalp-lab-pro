@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25T02:28:15Z",
+ "updated": "2026-12-25T02:36:04Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-25T01:45:10Z",
-  "age_s": 2585.0
+  "age_s": 3055.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-25T01:49:35Z",
-  "age_s": 2320.0
+  "age_s": 2790.0
  },
  "scalp": {
   "done": 2718,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-25T01:56:14Z",
-  "age_s": 1921.0,
+  "age_s": 2391.0,
   "paper": {
    "equity": 736.59,
    "pnl_pct": -26.34,
@@ -236,11 +236,11 @@
   "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 48730.3,
-    "atr": 222.88571428571439,
+    "price": 49522.6,
+    "atr": 191.99999999999895,
     "sig": {
      "ema_cross": 0,
-     "momentum": 1,
+     "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -248,8 +248,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1553.61,
-    "atr": 7.439285714285704,
+    "price": 1567.03,
+    "atr": 5.495714285714322,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -260,11 +260,11 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 60.51,
-    "atr": 0.2778571428571429,
+    "price": 61.52,
+    "atr": 0.2450000000000005,
     "sig": {
      "ema_cross": 0,
-     "momentum": 0,
+     "momentum": 1,
      "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
@@ -316,8 +316,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-24T22:13:19Z",
-  "age_s": 15296.0
+  "updated": "2026-12-25T02:36:04Z",
+  "age_s": 1.0
  },
  "clob": {
   "mode": "off",
@@ -326,6 +326,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-25T01:30:34Z",
-  "age_s": 3461.0
+  "age_s": 3931.0
  }
 }
