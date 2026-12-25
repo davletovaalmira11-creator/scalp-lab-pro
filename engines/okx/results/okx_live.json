@@ -32,6 +32,26 @@
     "tp": 60.13392857142858,
     "sl": 62.23964285714286,
     "opened": "2026-12-24T17:40:59Z"
+   },
+   "ema_cross|SOL-USDT-SWAP": {
+    "strategy": "ema_cross",
+    "inst": "SOL-USDT-SWAP",
+    "side": 1,
+    "entry": 61.28,
+    "sz": 0.08159268929503917,
+    "tp": 62.02571428571429,
+    "sl": 60.813928571428576,
+    "opened": "2026-12-25T21:44:17Z"
+   },
+   "donchian_break|SOL-USDT-SWAP": {
+    "strategy": "donchian_break",
+    "inst": "SOL-USDT-SWAP",
+    "side": 1,
+    "entry": 61.28,
+    "sz": 0.08159268929503917,
+    "tp": 62.02571428571429,
+    "sl": 60.813928571428576,
+    "opened": "2026-12-25T21:44:17Z"
    }
   },
   "trades": [
@@ -1148,13 +1168,13 @@
    "pnl": 0.7696,
    "trades": 64,
    "wins": 35,
-   "open": 0
+   "open": 1
   },
   "ema_cross": {
    "pnl": -0.0284,
    "trades": 58,
    "wins": 19,
-   "open": 0
+   "open": 1
   },
   "rsi_revert": {
    "pnl": -0.3697,
@@ -1175,7 +1195,7 @@
  "start_equity": 1000.0,
  "pnl_pct": 0.372,
  "trades": 100,
- "open": 3,
+ "open": 5,
  "recent_trades": [
   {
    "ts": "2026-12-25T16:48:43Z",
@@ -1742,8 +1762,8 @@
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 49428.5,
-   "atr": 228.8928571428582,
+   "price": 49775.9,
+   "atr": 159.22857142857123,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1754,8 +1774,8 @@
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1575.96,
-   "atr": 8.034285714285748,
+   "price": 1587.4,
+   "atr": 5.072857142857125,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1766,17 +1786,17 @@
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "price": 60.93,
-   "atr": 0.30428571428571416,
+   "price": 61.28,
+   "atr": 0.1864285714285709,
    "sig": {
-    "ema_cross": 0,
-    "momentum": 0,
-    "rsi_revert": 1,
-    "donchian_break": 0,
+    "ema_cross": 1,
+    "momentum": 1,
+    "rsi_revert": 0,
+    "donchian_break": 1,
     "sma_revert": 0
    },
    "err": null
   }
  },
- "updated": "2026-12-25T16:53:27Z"
+ "updated": "2026-12-25T21:44:17Z"
 }
