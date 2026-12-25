@@ -52,6 +52,26 @@
     "tp": 62.02571428571429,
     "sl": 60.813928571428576,
     "opened": "2026-12-25T21:44:17Z"
+   },
+   "rsi_revert|BTC-USDT-SWAP": {
+    "strategy": "rsi_revert",
+    "inst": "BTC-USDT-SWAP",
+    "side": -1,
+    "entry": 49681.9,
+    "sz": 0.00010064027341949482,
+    "tp": 49040.100000000006,
+    "sl": 50083.025,
+    "opened": "2026-12-25T21:55:53Z"
+   },
+   "rsi_revert|ETH-USDT-SWAP": {
+    "strategy": "rsi_revert",
+    "inst": "ETH-USDT-SWAP",
+    "side": -1,
+    "entry": 1583.42,
+    "sz": 0.003157721893117429,
+    "tp": 1563.0114285714287,
+    "sl": 1596.1753571428571,
+    "opened": "2026-12-25T21:55:53Z"
    }
   },
   "trades": [
@@ -1180,7 +1200,7 @@
    "pnl": -0.3697,
    "trades": 95,
    "wins": 39,
-   "open": 1
+   "open": 3
   },
   "sma_revert": {
    "pnl": 1.5892,
@@ -1195,7 +1215,7 @@
  "start_equity": 1000.0,
  "pnl_pct": 0.372,
  "trades": 100,
- "open": 5,
+ "open": 7,
  "recent_trades": [
   {
    "ts": "2026-12-25T16:48:43Z",
@@ -1762,20 +1782,32 @@
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 49775.9,
-   "atr": 159.22857142857123,
+   "price": 49681.9,
+   "atr": 160.44999999999916,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
-    "rsi_revert": 0,
+    "rsi_revert": -1,
     "donchian_break": 0,
     "sma_revert": 0
    },
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1587.4,
-   "atr": 5.072857142857125,
+   "price": 1583.42,
+   "atr": 5.102142857142829,
+   "sig": {
+    "ema_cross": 0,
+    "momentum": 0,
+    "rsi_revert": -1,
+    "donchian_break": 0,
+    "sma_revert": 0
+   },
+   "err": null
+  },
+  "SOL-USDT-SWAP": {
+   "price": 61.15,
+   "atr": 0.1864285714285714,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1784,19 +1816,7 @@
     "sma_revert": 0
    },
    "err": null
-  },
-  "SOL-USDT-SWAP": {
-   "price": 61.28,
-   "atr": 0.1864285714285709,
-   "sig": {
-    "ema_cross": 1,
-    "momentum": 1,
-    "rsi_revert": 0,
-    "donchian_break": 1,
-    "sma_revert": 0
-   },
-   "err": null
   }
  },
- "updated": "2026-12-25T21:44:17Z"
+ "updated": "2026-12-25T21:55:53Z"
 }
