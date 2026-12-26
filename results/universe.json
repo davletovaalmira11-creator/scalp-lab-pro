@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T15:39:31Z",
+ "updated": "2026-12-26T16:16:38Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "ok",
-   "okx_trader": "ok",
-   "pm_trader": "ok"
+   "okx_trader": "stale",
+   "pm_trader": "stale"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-26T14:09:08Z",
-  "age_s": 5424.0
+  "age_s": 7651.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-26T15:16:17Z",
-  "age_s": 1395.0
+  "age_s": 3622.0
  },
  "scalp": {
   "done": 2718,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-26T14:59:50Z",
-  "age_s": 2382.0,
+  "age_s": 4609.0,
   "paper": {
    "equity": 747.62,
    "pnl_pct": -25.24,
@@ -336,7 +336,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2026-12-26T15:39:13Z",
-  "age_s": 19.0
+  "age_s": 2246.0
  },
  "clob": {
   "mode": "off",
@@ -345,6 +345,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-26T15:39:30Z",
-  "age_s": 2.0
+  "age_s": 2229.0
  }
 }
