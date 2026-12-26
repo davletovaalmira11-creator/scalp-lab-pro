@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T01:46:05Z",
+ "updated": "2026-12-26T01:49:54Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "ok",
    "scalp_worker": "stale",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-26T00:58:22Z",
-  "age_s": 2863.0
+  "age_s": 3093.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-26T01:46:05Z",
-  "age_s": 0.0
+  "age_s": 230.0
  },
  "scalp": {
   "done": 2718,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-25T21:41:11Z",
-  "age_s": 14694.0,
+  "age_s": 14924.0,
   "paper": {
    "equity": 723.78,
    "pnl_pct": -27.62,
@@ -217,32 +217,32 @@
   "open": 7,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 49681.9,
-    "atr": 160.44999999999916,
+    "price": 50025.7,
+    "atr": 170.75714285714275,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": -1,
+     "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
     },
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1583.42,
-    "atr": 5.102142857142829,
+    "price": 1591.5,
+    "atr": 5.939285714285704,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": -1,
+     "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
     },
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 61.15,
-    "atr": 0.1864285714285714,
+    "price": 61.45,
+    "atr": 0.20714285714285705,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -327,8 +327,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-25T21:55:53Z",
-  "age_s": 13812.0
+  "updated": "2026-12-26T01:49:54Z",
+  "age_s": 1.0
  },
  "clob": {
   "mode": "off",
@@ -337,6 +337,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-26T00:41:41Z",
-  "age_s": 3864.0
+  "age_s": 4094.0
  }
 }
