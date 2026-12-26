@@ -3,17 +3,18 @@
  "ema_slow": 13,
  "sl_atr": 1.5,
  "tp_atr": 2.5,
- "is_ret": 0.21,
+ "is_ret": 1.59,
  "oos_ret": 1.45,
  "trades": 25,
  "active_strategies": [
   "momentum",
-  "rsi_revert"
+  "rsi_revert",
+  "donchian_break"
  ],
  "strategy_stats": [
   {
    "strategy": "momentum",
-   "is_ret": 1.87,
+   "is_ret": 3.49,
    "oos_ret": 1.72,
    "trades": 34,
    "portfolio": true
@@ -21,17 +22,17 @@
   {
    "strategy": "rsi_revert",
    "is_ret": 0.64,
-   "oos_ret": 3.16,
-   "trades": 27,
+   "oos_ret": 3.57,
+   "trades": 28,
    "portfolio": true
   },
   {
    "strategy": "donchian_break",
    "is_ret": 1.39,
-   "oos_ret": -1.41,
+   "oos_ret": 0.1,
    "trades": 22,
-   "portfolio": false
+   "portfolio": true
   }
  ],
- "updated": "2026-12-26T19:45:40Z"
+ "updated": "2026-12-26T20:48:57Z"
 }
