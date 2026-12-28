@@ -1709,17 +1709,21 @@
   }
  ],
  "params": {
-  "ema_fast": 8,
-  "ema_slow": 21
+  "ema_fast": 5,
+  "ema_slow": 13
  },
  "params_source": "evolve",
  "active_strategies": [
-  "ema_cross"
+  "ema_cross",
+  "momentum",
+  "rsi_revert",
+  "donchian_break",
+  "sma_revert"
  ],
  "signals": {
   "BTC-USDT-SWAP": {
-   "price": 48401.1,
-   "atr": 174.85000000000062,
+   "price": 48613.2,
+   "atr": 137.84285714285787,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1730,8 +1734,8 @@
    "err": null
   },
   "ETH-USDT-SWAP": {
-   "price": 1539.02,
-   "atr": 5.523571428571423,
+   "price": 1557.25,
+   "atr": 5.9585714285714175,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1742,8 +1746,8 @@
    "err": null
   },
   "SOL-USDT-SWAP": {
-   "price": 58.92,
-   "atr": 0.2328571428571427,
+   "price": 59.3,
+   "atr": 0.22642857142857156,
    "sig": {
     "ema_cross": 0,
     "momentum": 0,
@@ -1754,5 +1758,5 @@
    "err": null
   }
  },
- "updated": "2026-12-28T18:55:58Z"
+ "updated": "2026-12-28T22:20:03Z"
 }
