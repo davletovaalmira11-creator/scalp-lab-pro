@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28T16:23:39Z",
+ "updated": "2026-12-28T18:56:18Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "stale",
    "scalp_worker": "stale",
-   "okx_trader": "stale",
-   "pm_trader": "stale"
+   "okx_trader": "ok",
+   "pm_trader": "ok"
   }
  },
  "pm": {
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-28T11:15:56Z",
-  "age_s": 18464.0
+  "age_s": 27622.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-28T09:44:47Z",
-  "age_s": 23933.0
+  "age_s": 33091.0
  },
  "scalp": {
   "done": 2718,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-28T08:29:58Z",
-  "age_s": 28422.0,
+  "age_s": 37580.0,
   "paper": {
    "equity": 754.14,
    "pnl_pct": -24.59,
@@ -217,8 +217,8 @@
   "open": 1,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 48153.1,
-    "atr": 141.80000000000084,
+    "price": 48401.1,
+    "atr": 174.85000000000062,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -229,8 +229,8 @@
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1530.15,
-    "atr": 4.380714285714313,
+    "price": 1539.02,
+    "atr": 5.523571428571423,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -241,8 +241,8 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 58.56,
-    "atr": 0.1864285714285719,
+    "price": 58.92,
+    "atr": 0.2328571428571427,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -267,8 +267,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-28T12:04:40Z",
-  "age_s": 15540.0
+  "updated": "2026-12-28T18:55:58Z",
+  "age_s": 20.0
  },
  "clob": {
   "mode": "off",
@@ -276,7 +276,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2026-12-28T10:06:51Z",
-  "age_s": 22609.0
+  "updated": "2026-12-28T18:56:16Z",
+  "age_s": 2.0
  }
 }
