@@ -4204,11 +4204,11 @@
    "reason": "rotated out"
   }
  ],
- "updated": "2026-12-29T10:06:28Z",
- "runs": 585,
+ "updated": "2026-12-29T18:09:15Z",
+ "runs": 586,
  "seen": {
-  "wick_vol-APTUSDT-15m": "2026-12-29 09:45:00",
-  "wick_vol-AVAXUSDT-15m": "2026-12-29 09:45:00"
+  "wick_vol-APTUSDT-15m": "2026-12-29 17:45:00",
+  "wick_vol-AVAXUSDT-15m": "2026-12-29 17:45:00"
  },
  "tops": [
   {
@@ -4345,6 +4345,26 @@
    "reason": "low_trades"
   },
   {
+   "strategy": "funding_revert",
+   "symbol": "SUIUSDT",
+   "tf": "1m",
+   "sharpe": 2.15,
+   "t": 1.4,
+   "pf": 1.026,
+   "stability": 0.32,
+   "reason": "low_t"
+  },
+  {
+   "strategy": "funding_revert",
+   "symbol": "ARBUSDT",
+   "tf": "1m",
+   "sharpe": 2.11,
+   "t": 1.37,
+   "pf": 1.026,
+   "stability": 0.35,
+   "reason": "low_t"
+  },
+  {
    "strategy": "spike_revert",
    "symbol": "LTCUSDT",
    "tf": "15m",
@@ -4362,26 +4382,6 @@
    "t": 1.98,
    "pf": 1.123,
    "stability": 0.19,
-   "reason": "low_trades"
-  },
-  {
-   "strategy": "funding_revert",
-   "symbol": "ARBUSDT",
-   "tf": "1m",
-   "sharpe": 2.0,
-   "t": 1.31,
-   "pf": 1.025,
-   "stability": 0.42,
-   "reason": "low_t"
-  },
-  {
-   "strategy": "spike_bb",
-   "symbol": "BNBUSDT",
-   "tf": "5m",
-   "sharpe": 1.9,
-   "t": 1.8,
-   "pf": 1.184,
-   "stability": 0.32,
    "reason": "low_trades"
   }
  ]
