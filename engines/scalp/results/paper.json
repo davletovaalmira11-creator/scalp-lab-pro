@@ -4204,30 +4204,13 @@
    "reason": "rotated out"
   }
  ],
- "updated": "2026-12-28T19:31:59Z",
- "runs": 583,
+ "updated": "2026-12-29T02:38:44Z",
+ "runs": 584,
  "seen": {
-  "wick_vol-APTUSDT-15m": "2026-12-28 19:15:00",
-  "funding_revert-ARBUSDT-1m": "2026-12-28 19:30:00",
-  "wick_vol-OPUSDT-15m": "2026-12-28 19:15:00"
+  "wick_vol-APTUSDT-15m": "2026-12-29 02:15:00",
+  "wick_vol-OPUSDT-15m": "2026-12-29 02:15:00"
  },
  "tops": [
-  {
-   "key": "funding_revert-ARBUSDT-1m",
-   "strategy": "funding_revert",
-   "symbol": "ARBUSDT",
-   "tf": "1m",
-   "params": {
-    "h": 30,
-    "z": 1.5
-   },
-   "fee_mode": "maker",
-   "oos_sharpe": 2.97,
-   "score": 2.97,
-   "signal": 0.0,
-   "sig_last": "",
-   "sig_pct": 0.0
-  },
   {
    "key": "wick_vol-APTUSDT-15m",
    "strategy": "wick_vol",
@@ -4239,8 +4222,8 @@
     "w": 0.5
    },
    "fee_mode": "maker",
-   "oos_sharpe": 2.62,
-   "score": 2.04,
+   "oos_sharpe": 2.19,
+   "score": 2.19,
    "signal": 0.0,
    "sig_last": "2026-12-28 10:30:00",
    "sig_pct": 18.16
@@ -4256,11 +4239,11 @@
     "w": 0.4
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.67,
-   "score": 1.67,
+   "oos_sharpe": 2.1,
+   "score": 1.63,
    "signal": 0.0,
    "sig_last": "2026-12-27 17:15:00",
-   "sig_pct": 11.12
+   "sig_pct": 8.69
   }
  ],
  "stats": {
@@ -4275,10 +4258,10 @@
   "total": 1860,
   "low_trades": 348,
   "low_folds": 0,
-  "low_pf": 1422,
+  "low_pf": 1423,
   "low_t": 87,
   "no_params": 0,
-  "admitted": 3
+  "admitted": 2
  },
  "candidates": [
   {
@@ -4362,6 +4345,16 @@
    "reason": "low_trades"
   },
   {
+   "strategy": "funding_revert",
+   "symbol": "ARBUSDT",
+   "tf": "1m",
+   "sharpe": 2.18,
+   "t": 1.42,
+   "pf": 1.029,
+   "stability": 0.52,
+   "reason": "low_t"
+  },
+  {
    "strategy": "spike_revert",
    "symbol": "LTCUSDT",
    "tf": "15m",
@@ -4389,16 +4382,6 @@
    "t": 1.8,
    "pf": 1.184,
    "stability": 0.32,
-   "reason": "low_trades"
-  },
-  {
-   "strategy": "spike_follow",
-   "symbol": "SOLUSDT",
-   "tf": "1m",
-   "sharpe": 1.88,
-   "t": 1.22,
-   "pf": 1.107,
-   "stability": 0.35,
    "reason": "low_trades"
   }
  ]
