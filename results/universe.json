@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T21:59:58Z",
+ "updated": "2026-12-30T22:24:42Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "ok",
+   "pm_worker": "stale",
    "pm_lab": "stale",
    "scalp_worker": "stale",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-30T21:59:58Z",
-  "age_s": 0.0
+  "age_s": 1484.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-30T16:34:56Z",
-  "age_s": 19502.0
+  "age_s": 20986.0
  },
  "scalp": {
   "done": 2726,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-30T18:36:46Z",
-  "age_s": 12192.0,
+  "age_s": 13676.0,
   "paper": {
    "equity": 736.1,
    "pnl_pct": -26.39,
@@ -211,26 +211,14 @@
  "okx": {
   "mode": "paper",
   "demo": null,
-  "equity": 1003.65,
-  "pnl_pct": 0.365,
+  "equity": 1003.6,
+  "pnl_pct": 0.36,
   "trades": 100,
-  "open": 3,
+  "open": 2,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 48440.7,
-    "atr": 216.52142857142826,
-    "sig": {
-     "ema_cross": 0,
-     "momentum": 0,
-     "rsi_revert": 1,
-     "donchian_break": 0,
-     "sma_revert": 0
-    },
-    "err": null
-   },
-   "ETH-USDT-SWAP": {
-    "price": 1563.16,
-    "atr": 9.012857142857163,
+    "price": 49716.2,
+    "atr": 285.6285714285711,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -240,9 +228,21 @@
     },
     "err": null
    },
+   "ETH-USDT-SWAP": {
+    "price": 1586.01,
+    "atr": 8.994285714285752,
+    "sig": {
+     "ema_cross": 0,
+     "momentum": 0,
+     "rsi_revert": 0,
+     "donchian_break": 0,
+     "sma_revert": 1
+    },
+    "err": null
+   },
    "SOL-USDT-SWAP": {
-    "price": 58.88,
-    "atr": 0.31428571428571417,
+    "price": 60.03,
+    "atr": 0.36571428571428605,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -264,16 +264,6 @@
     "sl": 62.00428571428571,
     "opened": "2026-12-22T23:54:27Z"
    },
-   "rsi_revert|BTC-USDT-SWAP": {
-    "strategy": "rsi_revert",
-    "inst": "BTC-USDT-SWAP",
-    "side": -1,
-    "entry": 48621.5,
-    "sz": 0.00010283516551319889,
-    "tp": 47909.728571428575,
-    "sl": 49066.35714285714,
-    "opened": "2026-12-30T08:34:30Z"
-   },
    "rsi_revert|ETH-USDT-SWAP": {
     "strategy": "rsi_revert",
     "inst": "ETH-USDT-SWAP",
@@ -287,8 +277,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-30T18:38:59Z",
-  "age_s": 12059.0
+  "updated": "2026-12-30T22:24:42Z",
+  "age_s": 0.0
  },
  "clob": {
   "mode": "off",
@@ -297,6 +287,6 @@
   "order": null,
   "error": null,
   "updated": "2026-12-30T19:46:02Z",
-  "age_s": 8036.0
+  "age_s": 9520.0
  }
 }
