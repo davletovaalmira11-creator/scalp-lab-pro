@@ -1,11 +1,11 @@
 {
  "ema_fast": 5,
  "ema_slow": 13,
- "sl_atr": 1.5,
- "tp_atr": 2.0,
- "is_ret": 0.29,
- "oos_ret": 0.37,
- "trades": 27,
+ "sl_atr": 1.0,
+ "tp_atr": 2.5,
+ "is_ret": 1.03,
+ "oos_ret": 0.28,
+ "trades": 30,
  "active_strategies": [
   "rsi_revert"
  ],
@@ -13,38 +13,38 @@
   {
    "strategy": "ema_cross",
    "is_ret": -3.17,
-   "oos_ret": -1.74,
-   "trades": 17,
+   "oos_ret": -0.45,
+   "trades": 16,
    "portfolio": false
   },
   {
    "strategy": "momentum",
-   "is_ret": -4.54,
-   "oos_ret": 4.96,
-   "trades": 23,
+   "is_ret": -2.72,
+   "oos_ret": 6.81,
+   "trades": 21,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": 1.68,
-   "oos_ret": 0.47,
-   "trades": 24,
+   "is_ret": 0.95,
+   "oos_ret": 3.48,
+   "trades": 26,
    "portfolio": true
   },
   {
    "strategy": "donchian_break",
-   "is_ret": -5.11,
-   "oos_ret": 0.22,
+   "is_ret": -4.11,
+   "oos_ret": 0.01,
    "trades": 26,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": -0.34,
-   "oos_ret": -2.38,
+   "is_ret": 1.27,
+   "oos_ret": -4.26,
    "trades": 22,
    "portfolio": false
   }
  ],
- "updated": "2026-12-31T21:29:15Z"
+ "updated": "2026-12-31T22:37:43Z"
 }
