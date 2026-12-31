@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2026-12-31T00:09:03Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2026-12-30T19:25:54Z",
    "best": {},
    "portfolio": [],
@@ -528,44 +535,44 @@
    "portfolio": [],
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-12-24T03:12:12Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2026-12-30T19:25:54Z",
+ "updated": "2026-12-31T00:09:03Z",
  "best_okx": null,
  "strategy_stats": [
   {
+   "strategy": "ema_cross",
+   "is_ret": -0.21,
+   "oos_ret": -7.12,
+   "trades": 16,
+   "portfolio": false
+  },
+  {
    "strategy": "momentum",
-   "is_ret": 4.36,
-   "oos_ret": -6.12,
-   "trades": 26,
+   "is_ret": 0.62,
+   "oos_ret": -3.92,
+   "trades": 32,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": -11.22,
-   "oos_ret": 1.0,
-   "trades": 29,
+   "is_ret": -6.55,
+   "oos_ret": 2.5,
+   "trades": 35,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
-   "is_ret": -1.13,
-   "oos_ret": -4.49,
-   "trades": 26,
+   "is_ret": -2.81,
+   "oos_ret": -4.32,
+   "trades": 27,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": -0.22,
-   "oos_ret": 1.26,
-   "trades": 26,
+   "is_ret": -2.23,
+   "oos_ret": -1.65,
+   "trades": 30,
    "portfolio": false
   }
  ],
@@ -573,24 +580,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": -1.206,
+   "okx_mom_pct": 3.389,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-30T19:25:54Z"
+   "ts": "2026-12-31T00:09:03Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -1.373,
+   "okx_mom_pct": 2.436,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-30T19:25:54Z"
+   "ts": "2026-12-31T00:09:03Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": -1.877,
+   "okx_mom_pct": 2.531,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2026-12-30T19:25:54Z"
+   "ts": "2026-12-31T00:09:03Z"
   }
  ],
  "golden": [
