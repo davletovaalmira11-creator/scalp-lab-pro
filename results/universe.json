@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T03:21:37Z",
+ "updated": "2027-01-01T03:31:36Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "ok",
    "pm_lab": "stale",
    "scalp_worker": "ok",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "stale"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2027-01-01T03:21:37Z",
-  "age_s": 0.0
+  "age_s": 599.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-31T23:55:00Z",
-  "age_s": 12397.0
+  "age_s": 12996.0
  },
  "scalp": {
   "done": 2726,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2027-01-01T02:14:42Z",
-  "age_s": 4015.0,
+  "age_s": 4614.0,
   "paper": {
    "equity": 658.35,
    "pnl_pct": -34.17,
@@ -217,20 +217,20 @@
   "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 49222.5,
-    "atr": 164.70000000000073,
+    "price": 49266.3,
+    "atr": 129.028571428571,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
-     "sma_revert": -1
+     "sma_revert": 0
     },
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1590.5,
-    "atr": 5.793571428571421,
+    "price": 1592.85,
+    "atr": 4.592857142857172,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -241,12 +241,12 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 59.67,
-    "atr": 0.22357142857142925,
+    "price": 59.96,
+    "atr": 0.18285714285714302,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": 1,
+     "rsi_revert": 0,
      "donchian_break": 0,
      "sma_revert": 0
     },
@@ -297,8 +297,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2027-01-01T02:13:39Z",
-  "age_s": 4078.0
+  "updated": "2027-01-01T03:31:35Z",
+  "age_s": 1.0
  },
  "clob": {
   "mode": "off",
@@ -307,6 +307,6 @@
   "order": null,
   "error": null,
   "updated": "2027-01-01T02:13:55Z",
-  "age_s": 4062.0
+  "age_s": 4661.0
  }
 }
