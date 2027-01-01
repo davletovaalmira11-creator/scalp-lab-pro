@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T02:04:01Z",
+ "updated": "2027-01-01T02:13:57Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "stale",
    "scalp_worker": "stale",
-   "okx_trader": "stale",
+   "okx_trader": "ok",
    "pm_trader": "ok"
   }
  },
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2026-12-31T22:49:56Z",
-  "age_s": 11645.0
+  "age_s": 12241.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2026-12-31T23:55:00Z",
-  "age_s": 7741.0
+  "age_s": 8337.0
  },
  "scalp": {
   "done": 2726,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2026-12-31T21:35:59Z",
-  "age_s": 16082.0,
+  "age_s": 16678.0,
   "paper": {
    "equity": 658.35,
    "pnl_pct": -34.17,
@@ -198,20 +198,20 @@
   "open": 4,
   "signals": {
    "BTC-USDT-SWAP": {
-    "price": 49612.0,
-    "atr": 141.792857142856,
+    "price": 49222.5,
+    "atr": 164.70000000000073,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
      "rsi_revert": 0,
      "donchian_break": 0,
-     "sma_revert": 0
+     "sma_revert": -1
     },
     "err": null
    },
    "ETH-USDT-SWAP": {
-    "price": 1608.41,
-    "atr": 5.908571428571463,
+    "price": 1590.5,
+    "atr": 5.793571428571421,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
@@ -222,12 +222,12 @@
     "err": null
    },
    "SOL-USDT-SWAP": {
-    "price": 60.19,
-    "atr": 0.24857142857142886,
+    "price": 59.67,
+    "atr": 0.22357142857142925,
     "sig": {
      "ema_cross": 0,
      "momentum": 0,
-     "rsi_revert": 0,
+     "rsi_revert": 1,
      "donchian_break": 0,
      "sma_revert": 0
     },
@@ -278,8 +278,8 @@
   },
   "live_positions": {},
   "errors": null,
-  "updated": "2026-12-31T22:55:36Z",
-  "age_s": 11305.0
+  "updated": "2027-01-01T02:13:39Z",
+  "age_s": 18.0
  },
  "clob": {
   "mode": "off",
@@ -287,7 +287,7 @@
   "picked": null,
   "order": null,
   "error": null,
-  "updated": "2027-01-01T02:04:01Z",
-  "age_s": 0.0
+  "updated": "2027-01-01T02:13:55Z",
+  "age_s": 2.0
  }
 }
