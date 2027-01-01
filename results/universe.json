@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T09:38:16Z",
+ "updated": "2027-01-01T09:56:19Z",
  "health": {
   "overall": "degraded",
   "modules": {
    "pm_worker": "stale",
    "pm_lab": "stale",
-   "scalp_worker": "stale",
+   "scalp_worker": "ok",
    "okx_trader": "stale",
    "pm_trader": "ok"
   }
@@ -25,7 +25,7 @@
    "acc": 51.2
   },
   "updated": "2027-01-01T03:21:37Z",
-  "age_s": 22599.0
+  "age_s": 23682.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,100 +35,62 @@
   "snaps": 0,
   "golden": [],
   "updated": "2027-01-01T06:46:01Z",
-  "age_s": 10335.0
+  "age_s": 11418.0
  },
  "scalp": {
   "done": 2726,
   "total": 2726,
   "errors": 0,
   "pending": 0,
-  "updated": "2027-01-01T02:14:42Z",
-  "age_s": 26614.0,
+  "updated": "2027-01-01T09:56:09Z",
+  "age_s": 10.0,
   "paper": {
-   "equity": 658.35,
-   "pnl_pct": -34.17,
+   "equity": 656.61,
+   "pnl_pct": -34.34,
    "trades": 300,
-   "winrate": 59.0,
-   "open": 2,
-   "tops": 4
+   "winrate": 58.7,
+   "open": 0,
+   "tops": 3
   },
-  "paper_updated": "2027-01-01T02:14:48Z",
+  "paper_updated": "2027-01-01T09:56:19Z",
   "leaderboard": [
-   {
-    "strategy": "wick_vol",
-    "symbol": "APTUSDT",
-    "tf": "15m",
-    "oos_sharpe": "3.153",
-    "oos_pf": "1.108",
-    "oos_t": "2.9",
-    "trades": "545",
-    "param_stability": "0.32",
-    "is_sharpe_avg": "4.34",
-    "folds": "22",
-    "fee_mode": "maker",
-    "maker_sharpe": "3.152938866195959",
-    "maker_pf": "1.1076152177602225",
-    "daily_pct": "0.002406",
-    "monthly_pct": "0.074747",
-    "trades_per_day": "1.49",
-    "usd_per_month_1000": "74.75"
-   },
-   {
-    "strategy": "wick_vol",
-    "symbol": "AVAXUSDT",
-    "tf": "15m",
-    "oos_sharpe": "2.262",
-    "oos_pf": "1.079",
-    "oos_t": "2.08",
-    "trades": "460",
-    "param_stability": "0.27",
-    "is_sharpe_avg": "4.64",
-    "folds": "22",
-    "fee_mode": "maker",
-    "maker_sharpe": "2.2621642721239774",
-    "maker_pf": "1.0790568246427859",
-    "daily_pct": "0.001614",
-    "monthly_pct": "0.049583",
-    "trades_per_day": "1.26",
-    "usd_per_month_1000": "49.58"
-   },
    {
     "strategy": "funding_revert",
     "symbol": "ARBUSDT",
     "tf": "1m",
-    "oos_sharpe": "2.003",
-    "oos_pf": "1.025",
-    "oos_t": "1.31",
-    "trades": "744",
-    "param_stability": "0.42",
-    "is_sharpe_avg": "3.56",
+    "oos_sharpe": "2.974",
+    "oos_pf": "1.04",
+    "oos_t": "1.94",
+    "trades": "702",
+    "param_stability": "0.48",
+    "is_sharpe_avg": "3.67",
     "folds": "31",
     "fee_mode": "maker",
-    "maker_sharpe": "2.0032354215087476",
-    "maker_pf": "1.0254295691265132",
-    "daily_pct": "0.001508",
-    "monthly_pct": "0.046229",
-    "trades_per_day": "4.13",
-    "usd_per_month_1000": "46.23"
+    "maker_sharpe": "2.974417915591725",
+    "maker_pf": "1.0404473072905729",
+    "daily_pct": "0.002002",
+    "monthly_pct": "0.061842",
+    "trades_per_day": "3.9",
+    "usd_per_month_1000": "61.84"
    },
    {
-    "strategy": "streak_bb",
-    "symbol": "SUIUSDT",
-    "tf": "5m",
-    "oos_sharpe": "1.695",
-    "oos_pf": "1.017",
-    "oos_t": "1.61",
-    "trades": "2424",
-    "param_stability": "0.45",
-    "is_sharpe_avg": "2.66",
-    "folds": "47",
+    "strategy": "wick_vol",
+    "symbol": "APTUSDT",
+    "tf": "15m",
+    "oos_sharpe": "2.623",
+    "oos_pf": "1.087",
+    "oos_t": "2.41",
+    "trades": "544",
+    "param_stability": "0.27",
+    "is_sharpe_avg": "4.49",
+    "folds": "22",
     "fee_mode": "maker",
-    "maker_sharpe": "1.6946336914176234",
-    "maker_pf": "1.0169754310116184",
-    "daily_pct": "0.002307",
-    "monthly_pct": "0.071585",
-    "trades_per_day": "6.64",
-    "usd_per_month_1000": "71.59"
+    "maker_sharpe": "2.6225453107673236",
+    "maker_pf": "1.0868886859999902",
+    "daily_pct": "0.00214",
+    "monthly_pct": "0.066228",
+    "trades_per_day": "1.49",
+    "usd_per_month_1000": "66.23"
    },
    {
     "strategy": "wick_vol",
@@ -150,25 +112,6 @@
     "usd_per_month_1000": "47.77"
    },
    {
-    "strategy": "bb_regime",
-    "symbol": "NEARUSDT",
-    "tf": "1m",
-    "oos_sharpe": "1.628",
-    "oos_pf": "1.01",
-    "oos_t": "1.06",
-    "trades": "2574",
-    "param_stability": "0.23",
-    "is_sharpe_avg": "4.83",
-    "folds": "31",
-    "fee_mode": "maker",
-    "maker_sharpe": "1.628486960380296",
-    "maker_pf": "1.0099989859493155",
-    "daily_pct": "0.002612",
-    "monthly_pct": "0.081388",
-    "trades_per_day": "14.3",
-    "usd_per_month_1000": "81.39"
-   },
-   {
     "strategy": "vol_burst_revert",
     "symbol": "ARBUSDT",
     "tf": "5m",
@@ -186,6 +129,44 @@
     "monthly_pct": "0.062028",
     "trades_per_day": "2.5",
     "usd_per_month_1000": "62.03"
+   },
+   {
+    "strategy": "streak_bb",
+    "symbol": "SUIUSDT",
+    "tf": "5m",
+    "oos_sharpe": "1.479",
+    "oos_pf": "1.015",
+    "oos_t": "1.4",
+    "trades": "2381",
+    "param_stability": "0.47",
+    "is_sharpe_avg": "2.64",
+    "folds": "47",
+    "fee_mode": "maker",
+    "maker_sharpe": "1.478785914777686",
+    "maker_pf": "1.014769347429571",
+    "daily_pct": "0.0021",
+    "monthly_pct": "0.06496",
+    "trades_per_day": "6.52",
+    "usd_per_month_1000": "64.96"
+   },
+   {
+    "strategy": "wick_vol",
+    "symbol": "AVAXUSDT",
+    "tf": "15m",
+    "oos_sharpe": "1.12",
+    "oos_pf": "1.038",
+    "oos_t": "1.03",
+    "trades": "477",
+    "param_stability": "0.23",
+    "is_sharpe_avg": "4.51",
+    "folds": "22",
+    "fee_mode": "maker",
+    "maker_sharpe": "1.1200494785211859",
+    "maker_pf": "1.0377419973300117",
+    "daily_pct": "0.000921",
+    "monthly_pct": "0.027995",
+    "trades_per_day": "1.31",
+    "usd_per_month_1000": "27.99"
    },
    {
     "strategy": "bb_maker",
@@ -298,7 +279,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2027-01-01T03:31:35Z",
-  "age_s": 22001.0
+  "age_s": 23084.0
  },
  "clob": {
   "mode": "off",
@@ -307,6 +288,6 @@
   "order": null,
   "error": null,
   "updated": "2027-01-01T09:38:16Z",
-  "age_s": 0.0
+  "age_s": 1083.0
  }
 }
