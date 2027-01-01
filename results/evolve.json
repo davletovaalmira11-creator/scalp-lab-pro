@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2027-01-01T10:01:31Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2027-01-01T03:45:08Z",
    "best": {},
    "portfolio": [],
@@ -556,30 +563,23 @@
    "portfolio": [],
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-12-25T10:18:40Z",
-   "best": {},
-   "portfolio": [],
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2027-01-01T03:45:08Z",
+ "updated": "2027-01-01T10:01:31Z",
  "best_okx": null,
  "strategy_stats": [
   {
-   "strategy": "rsi_revert",
-   "is_ret": -1.0,
-   "oos_ret": 0.11,
-   "trades": 20,
+   "strategy": "momentum",
+   "is_ret": -5.47,
+   "oos_ret": 4.0,
+   "trades": 29,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
-   "is_ret": -4.59,
-   "oos_ret": 0.06,
-   "trades": 23,
+   "is_ret": -3.19,
+   "oos_ret": -0.45,
+   "trades": 19,
    "portfolio": false
   }
  ],
@@ -587,41 +587,41 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": 0.031,
+   "okx_mom_pct": 0.317,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2027-01-01T03:45:08Z"
+   "ts": "2027-01-01T10:01:31Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -0.092,
+   "okx_mom_pct": 0.766,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2027-01-01T03:45:08Z"
+   "ts": "2027-01-01T10:01:31Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": 0.334,
+   "okx_mom_pct": 0.865,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2027-01-01T03:45:08Z"
+   "ts": "2027-01-01T10:01:31Z"
   }
  ],
  "golden": [
   {
    "src": "walk-forward bt",
-   "name": "wick_vol APTUSDT 15m",
-   "note": "OOS PF 1.108, Sharpe 3.153"
-  },
-  {
-   "src": "walk-forward bt",
-   "name": "wick_vol AVAXUSDT 15m",
-   "note": "OOS PF 1.079, Sharpe 2.262"
-  },
-  {
-   "src": "walk-forward bt",
    "name": "funding_revert ARBUSDT 1m",
-   "note": "OOS PF 1.025, Sharpe 2.003"
+   "note": "OOS PF 1.04, Sharpe 2.974"
+  },
+  {
+   "src": "walk-forward bt",
+   "name": "wick_vol APTUSDT 15m",
+   "note": "OOS PF 1.087, Sharpe 2.623"
+  },
+  {
+   "src": "walk-forward bt",
+   "name": "wick_vol OPUSDT 15m",
+   "note": "OOS PF 1.055, Sharpe 1.67"
   }
  ],
  "error": null
