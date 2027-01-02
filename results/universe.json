@@ -1,21 +1,21 @@
 {
- "updated": "2027-01-01T23:57:31Z",
+ "updated": "2027-01-02T00:36:16Z",
  "health": {
   "overall": "degraded",
   "modules": {
-   "pm_worker": "stale",
-   "pm_lab": "ok",
+   "pm_worker": "ok",
+   "pm_lab": "stale",
    "scalp_worker": "ok",
-   "okx_trader": "ok",
-   "pm_trader": "ok"
+   "okx_trader": "stale",
+   "pm_trader": "stale"
   }
  },
  "pm": {
-  "equity": 4277.05,
-  "pnl_pct": 327.7,
+  "equity": 4276.84,
+  "pnl_pct": 327.68,
   "trades": 132,
   "winrate": 49.2,
-  "open": 0,
+  "open": 1,
   "sht_open": 0,
   "sht_trades": 125,
   "sht_pnl": 3443.21,
@@ -24,8 +24,8 @@
    "brier": 0.2138,
    "acc": 51.2
   },
-  "updated": "2027-01-01T19:01:03Z",
-  "age_s": 17788.0
+  "updated": "2027-01-02T00:36:16Z",
+  "age_s": 0.0
  },
  "pm_lab": {
   "status": "collecting",
@@ -35,7 +35,7 @@
   "snaps": 0,
   "golden": [],
   "updated": "2027-01-01T22:13:52Z",
-  "age_s": 6219.0
+  "age_s": 8544.0
  },
  "scalp": {
   "done": 2726,
@@ -43,7 +43,7 @@
   "errors": 0,
   "pending": 0,
   "updated": "2027-01-01T23:53:53Z",
-  "age_s": 218.0,
+  "age_s": 2543.0,
   "paper": {
    "equity": 657.43,
    "pnl_pct": -34.26,
@@ -268,7 +268,7 @@
   "live_positions": {},
   "errors": null,
   "updated": "2027-01-01T23:57:10Z",
-  "age_s": 21.0
+  "age_s": 2346.0
  },
  "clob": {
   "mode": "off",
@@ -277,6 +277,6 @@
   "order": null,
   "error": null,
   "updated": "2027-01-01T23:57:28Z",
-  "age_s": 3.0
+  "age_s": 2328.0
  }
 }
