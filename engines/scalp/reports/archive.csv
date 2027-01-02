@@ -9,9 +9,9 @@ wick_vol,AVAXUSDT,15m,2.262,1.079,2.08,460,22,0.27,365,,passed
 crash_revert,SUIUSDT,1m,2.26,1.499,1.47,14,31,0.45,180,,filtered
 spike_follow,BTCUSDT,15m,2.258,1.164,2.07,85,22,0.27,365,,filtered
 spike_revert,SUIUSDT,5m,2.251,1.132,2.14,147,47,0.26,365,,filtered
-funding_revert,ARBUSDT,1m,2.204,1.026,1.44,822,31,0.35,180,,passed
 spike_revert,LTCUSDT,15m,2.103,1.121,1.93,122,22,0.23,365,,filtered
 spike_bb,SOLUSDT,5m,2.081,1.123,1.98,129,47,0.19,365,,filtered
+funding_revert,ARBUSDT,1m,2.003,1.025,1.31,744,31,0.42,180,,passed
 spike_bb,BNBUSDT,5m,1.9,1.184,1.8,55,47,0.32,365,,filtered
 squeeze_pop,XRPUSDT,5m,1.88,1.084,1.78,183,47,0.3,365,,filtered
 spike_follow,SOLUSDT,1m,1.878,1.107,1.22,85,31,0.35,180,,filtered
@@ -24,7 +24,6 @@ spike_revert,SUIUSDT,15m,1.68,1.073,1.54,177,22,0.23,365,,filtered
 spike_bb,ADAUSDT,15m,1.679,1.083,1.54,149,22,0.23,365,,filtered
 wick_vol,OPUSDT,15m,1.67,1.055,1.53,504,22,0.36,365,,passed
 spike_bb,LINKUSDT,5m,1.632,1.1,1.55,120,47,0.36,365,,filtered
-bb_regime,NEARUSDT,1m,1.628,1.01,1.06,2574,31,0.23,180,,passed
 crash_revert,SUIUSDT,5m,1.62,1.133,1.54,62,47,0.17,365,,filtered
 spike_revert,PEPEUSDT,1m,1.588,1.059,1.03,129,31,0.23,180,,filtered
 vol_burst_revert,ARBUSDT,5m,1.554,1.023,1.48,912,47,0.28,365,,passed
@@ -201,6 +200,7 @@ bb_vol,LTCUSDT,15m,0.5,1.016,0.46,375,22,0.18,365,,filtered
 streak_bb,FILUSDT,15m,0.493,1.009,0.45,665,22,0.59,365,,filtered
 bb_maker,SOLUSDT,15m,0.489,1.011,0.45,517,22,0.36,365,,filtered
 level_fade,ARBUSDT,15m,0.488,1.01,0.45,979,22,0.32,365,,filtered
+bb_regime,NEARUSDT,1m,0.481,1.003,0.31,2599,31,0.23,180,,filtered
 bollinger_reversion,OPUSDT,1m,0.48,1.003,0.31,5630,31,0.39,180,,filtered
 bb_regime,DOTUSDT,1m,0.477,1.003,0.31,2312,31,0.23,180,,filtered
 streak_bb,UNIUSDT,5m,0.475,1.005,0.45,2720,47,0.36,365,,filtered
@@ -229,7 +229,6 @@ streak_vol,FILUSDT,15m,0.39,1.012,0.36,382,22,0.23,365,,filtered
 streak_bb,APTUSDT,15m,0.39,1.006,0.36,762,22,0.32,365,,filtered
 wick_vol,ATOMUSDT,15m,0.389,1.011,0.36,481,22,0.18,365,,filtered
 bb_maker,LTCUSDT,15m,0.388,1.009,0.36,578,22,0.32,365,,filtered
-vwap_reversion,NEARUSDT,5m,0.387,1.007,0.74,9178,47,0.43,1460,,filtered
 qr_revert,DOTUSDT,1m,0.382,1.002,0.35,10218,31,0.39,360,,filtered
 streak_vol,NEARUSDT,5m,0.379,1.008,0.36,1186,47,0.21,365,,filtered
 bb_maker,APTUSDT,5m,0.374,1.005,0.36,1770,47,0.26,365,,filtered
@@ -633,6 +632,8 @@ squeeze_pop,UNIUSDT,5m,-0.279,0.985,-0.27,120,47,0.38,365,,filtered
 bb_fast,FILUSDT,5m,-0.281,0.996,-0.27,3205,47,0.4,365,,filtered
 bb_maker,ATOMUSDT,5m,-0.285,0.997,-0.27,1777,47,0.26,365,,filtered
 wick_vol,BTCUSDT,5m,-0.289,0.995,-0.27,1251,47,0.23,365,,filtered
+vwap_reversion,NEARUSDT,5m,-0.293,0.995,-0.39,4473,47,0.36,730,,filtered
+spike_revert,NEARUSDT,5m,-0.3,0.984,-0.57,741,47,0.19,1460,,filtered
 flow_fade,SUIUSDT,15m,-0.303,0.992,-0.28,699,22,0.45,365,,filtered
 spike_revert,SOLUSDT,5m,-0.304,0.986,-0.29,165,47,0.26,365,,filtered
 vwap_reversion,UNIUSDT,5m,-0.307,0.995,-0.29,2241,47,0.3,365,,filtered
@@ -711,7 +712,6 @@ spike_follow,BTCUSDT,5m,-0.476,0.974,-0.45,177,47,0.19,365,,filtered
 spike_revert,XRPUSDT,1m,-0.482,0.944,-0.31,27,31,0.39,180,,filtered
 bollinger_reversion,PEPEUSDT,5m,-0.483,0.993,-0.46,3038,47,0.32,365,,filtered
 level_fade,LTCUSDT,15m,-0.486,0.991,-0.45,1035,22,0.32,365,,filtered
-spike_revert,NEARUSDT,5m,-0.486,0.975,-0.65,530,47,0.17,730,,filtered
 qr_revert,OPUSDT,1m,-0.491,0.998,-0.32,5140,31,0.45,180,,filtered
 qr_revert,UNIUSDT,15m,-0.492,0.99,-0.45,641,22,0.5,365,,filtered
 bollinger_reversion,ATOMUSDT,5m,-0.494,0.992,-0.47,1957,47,0.23,365,,filtered
