@@ -1,6 +1,13 @@
 {
  "history": [
   {
+   "ts": "2027-01-02T05:56:34Z",
+   "best": {},
+   "portfolio": [],
+   "golden_n": 3,
+   "err": null
+  },
+  {
    "ts": "2027-01-02T01:56:35Z",
    "best": {},
    "portfolio": [],
@@ -532,60 +539,44 @@
    "portfolio": [],
    "golden_n": 3,
    "err": null
-  },
-  {
-   "ts": "2026-12-26T02:55:45Z",
-   "best": {
-    "ema_fast": 9,
-    "ema_slow": 21,
-    "sl_atr": 1.5,
-    "tp_atr": 2.0,
-    "is_ret": 0.29,
-    "oos_ret": 3.73,
-    "trades": 22,
-    "active_strategies": [
-     "ema_cross",
-     "momentum"
-    ],
-    "updated": "2026-12-26T02:55:44Z"
-   },
-   "portfolio": [
-    "ema_cross",
-    "momentum"
-   ],
-   "golden_n": 3,
-   "err": null
   }
  ],
- "updated": "2027-01-02T01:56:35Z",
+ "updated": "2027-01-02T05:56:34Z",
  "best_okx": null,
  "strategy_stats": [
   {
+   "strategy": "ema_cross",
+   "is_ret": -1.74,
+   "oos_ret": -0.69,
+   "trades": 17,
+   "portfolio": false
+  },
+  {
    "strategy": "momentum",
-   "is_ret": -3.6,
-   "oos_ret": -3.11,
-   "trades": 30,
+   "is_ret": 1.38,
+   "oos_ret": -5.51,
+   "trades": 31,
    "portfolio": false
   },
   {
    "strategy": "rsi_revert",
-   "is_ret": -2.35,
-   "oos_ret": -6.22,
+   "is_ret": 0.47,
+   "oos_ret": -2.01,
    "trades": 22,
    "portfolio": false
   },
   {
    "strategy": "donchian_break",
-   "is_ret": -4.0,
-   "oos_ret": 0.31,
-   "trades": 29,
+   "is_ret": -1.15,
+   "oos_ret": 4.19,
+   "trades": 30,
    "portfolio": false
   },
   {
    "strategy": "sma_revert",
-   "is_ret": -0.27,
-   "oos_ret": -3.23,
-   "trades": 28,
+   "is_ret": -3.16,
+   "oos_ret": -2.99,
+   "trades": 23,
    "portfolio": false
   }
  ],
@@ -593,24 +584,24 @@
  "radar": [
   {
    "coin": "BTC",
-   "okx_mom_pct": -0.823,
+   "okx_mom_pct": -0.642,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2027-01-02T01:56:35Z"
+   "ts": "2027-01-02T05:56:34Z"
   },
   {
    "coin": "ETH",
-   "okx_mom_pct": -0.972,
+   "okx_mom_pct": -1.17,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2027-01-02T01:56:35Z"
+   "ts": "2027-01-02T05:56:34Z"
   },
   {
    "coin": "SOL",
-   "okx_mom_pct": -1.257,
+   "okx_mom_pct": -0.829,
    "pm_p_up": null,
    "divergence": null,
-   "ts": "2027-01-02T01:56:35Z"
+   "ts": "2027-01-02T05:56:34Z"
   }
  ],
  "golden": [
